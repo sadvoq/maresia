@@ -1,5 +1,11 @@
 <p align="center"><img src="imagens/banner.png" alt="Maresia" width="100%"></p>
 
+<p align="center">
+  <a href="https://discord.gg/xvZeXutg7U"><img src="imagens/botao-discord.svg" alt="Discord" width="200" height="48"></a>
+  &nbsp;
+  <a href="https://fluxer.gg/ivai1bRA"><img src="imagens/botao-fluxer.svg" alt="Fluxer" width="200" height="48"></a>
+</p>
+
 # Maresia
 
 **English:** a story mode mod menu for GTA VI on Linux (PengVIn), made for the controller, with a photo of almost every vehicle beside the list. Windows beta through ViceHook. **[Download](https://github.com/sadvoq/maresia/releases/latest)** · [How to use](#english)
@@ -9,6 +15,8 @@
 ![Maresia](imagens/temas.png)
 
 ## Português
+
+**Comunidade:** os servidores no Discord e no Fluxer são para tirar dúvidas, acompanhar as novidades e mandar ideias.
 
 ### Instalar
 
@@ -72,6 +80,8 @@ Os testes (`cargo test`) usam um jogo de mentira: não provam o que acontece no 
 ## English
 
 Maresia is a story mode menu for GTA VI on PengVIn (Linux), built around the controller. Made for game version 1.0.2.1. The menu is in English and Brazilian Portuguese.
+
+**Community:** the Discord and Fluxer servers are for getting help, following the news and sharing ideas.
 
 ### Install
 
