@@ -1,0 +1,1319 @@
+-3450.3|5626.2|0|Counties & Wilderness|Nature & Landmarks|Ambrosia Hill
+-4182.4|3961.5|0|Counties & Wilderness|Transport|Bridge Ridge
+-5650.9|2617.3|0|Counties & Wilderness|Nature & Landmarks|Carousell Hill
+-5691.9|3966.9|0|Counties & Wilderness|Nature & Landmarks|Easy Hill
+-5549.4|2985.6|0|Counties & Wilderness|Nature & Landmarks|Kelly Hill
+-4315.8|3220.5|0|Counties & Wilderness|Nature & Landmarks|Lollipop Ridge
+-4476.2|5312.8|0|Counties & Wilderness|Nature & Landmarks|Mount Mountain
+-5263.4|5579.0|0|Counties & Wilderness|Nature & Landmarks|Mount Waffles
+-5709.8|3553.4|0|Counties & Wilderness|Nature & Landmarks|Starlet Hill
+-3644.0|4661.2|0|Counties & Wilderness|Nature & Landmarks|Thrillbilly Hill
+-4257.0|5549.9|0|Counties & Wilderness|Transport|Airfield
+-4398.4|5579.6|0|Counties & Wilderness|Businesses & Other|Avery Allen & Co. Aviation Services
+-7610.0|1943.3|0|Counties & Wilderness|Businesses & Other|Berth
+-8061.9|2734.6|0|Counties & Wilderness|Nature & Landmarks|Borrachero Sound
+-2639.0|4276.6|0|Counties & Wilderness|Nature & Landmarks|Edge Canal
+-4435.1|1967.1|0|Counties & Wilderness|Nature & Landmarks|Emerald River
+-5800.2|5290.6|0|Counties & Wilderness|Entertainment & Leisure|Farmer Scrumpy's Petting Zoo
+-6761.8|835.4|0|Counties & Wilderness|Businesses & Other|Fort Acid
+-3869.2|5316.9|0|Counties & Wilderness|Food & Drink|Hillside Winery
+-5403.5|1158.0|0|Counties & Wilderness|Homes & Apartments|Hog House
+-4152.6|3566.6|0|Counties & Wilderness|Nature & Landmarks|Kelly River
+-5045.4|1822.2|0|Counties & Wilderness|Emergency & Government|Leonida State Prison
+-4990.3|5126.7|0|Counties & Wilderness|Nature & Landmarks|Manifest Canyon
+-5478.7|4875.9|0|Counties & Wilderness|Nature & Landmarks|Manifest Creek
+-3984.8|4023.8|0|Counties & Wilderness|Industrial & Utilities|McKittrick Farm
+-7555.3|1948.4|0|Counties & Wilderness|Emergency & Government|National Coast Guard
+-3378.0|5357.3|0|Counties & Wilderness|Food & Drink|Paradise Wines Vineyards
+-5831.1|5269.0|0|Counties & Wilderness|Industrial & Utilities|Red Apple Orchard
+-5250.7|3522.2|0|Counties & Wilderness|Food & Drink|Taco Bomb
+-5869.4|5539.0|0|Counties & Wilderness|Nature & Landmarks|The Monument of Leonidan Supremacy
+-4753.1|5471.9|0|Counties & Wilderness|Businesses & Other|Three Needles Recreational Area
+-4006.6|4756.3|0|Counties & Wilderness|Entertainment & Leisure|Thrillbilly Mud Club
+-6499.3|778.5|0|Counties & Wilderness|Industrial & Utilities|Transformer Station
+-3760.0|2952.4|0|Counties & Wilderness|Shops|Tucker's Farmshop
+-7562.9|3276.6|0|Counties & Wilderness|Nature & Landmarks|Wild Hog Point
+-347.3|2584.2|0|Counties & Wilderness|Industrial & Utilities|August Hill Farm
+-1972.2|2611.8|0|Counties & Wilderness|Nature & Landmarks|Belville Canal
+-1265.8|3898.1|0|Counties & Wilderness|Industrial & Utilities|Broadcast Tower
+-424.7|3054.9|0|Counties & Wilderness|Businesses & Other|Crys
+-1975.2|4731.9|0|Counties & Wilderness|Nature & Landmarks|Lake Leonida
+257.2|4140.5|0|Counties & Wilderness|Nature & Landmarks|Leith River
+155.9|5289.8|0|Counties & Wilderness|Nature & Landmarks|Sharktooth Island
+-2410.6|5962.2|0|Counties & Wilderness|Businesses & Other|The Free State of Henry Perculay
+-2730.4|5624.3|0|Counties & Wilderness|Transport|Escher Bridge
+-9113.8|1791.5|0|Counties & Wilderness|Nature & Landmarks|Abandoned Hovercraft
+-2635.5|-4168.6|0|Counties & Wilderness|Emergency & Government|Abandoned Radar Station
+3147.4|1206.8|0|Counties & Wilderness|Nature & Landmarks|Atlantic Ocean
+-3845.4|1432.1|0|Counties & Wilderness|Nature & Landmarks|Buckskin Swamp
+-8048.5|890.5|0|Counties & Wilderness|Nature & Landmarks|Capri Sound
+-4330.9|-482.6|0|Counties & Wilderness|Nature & Landmarks|Caprice City Canal
+-1937.0|5604.7|0|Counties & Wilderness|Industrial & Utilities|Containers
+-138.1|2265.1|0|Counties & Wilderness|Entertainment & Leisure|Giles Hunt Creative Arts Center
+-991.0|-1022.6|0|Counties & Wilderness|Food & Drink|Gino's Nitrogen Ice Cream
+1765.9|863.1|0|Counties & Wilderness|Businesses & Other|Greedy Gary's
+-9832.1|1219.1|0|Counties & Wilderness|Nature & Landmarks|Gulf of Leonida
+-6714.9|-111.6|0|Counties & Wilderness|Shops|Jackson's Barber Shop
+-2609.0|-8000|0|Counties & Wilderness|Nature & Landmarks|Leonida Straits
+-2769.9|2347.4|0|Counties & Wilderness|Nature & Landmarks|Leonisa Canal
+-4933.8|201.3|0|Counties & Wilderness|Nature & Landmarks|Muspachee River
+-1842.7|5649.9|0|Counties & Wilderness|Businesses & Other|One Eyed Willie
+-1199.8|-4093.9|0|Counties & Wilderness|Nature & Landmarks|Peregrine Bay
+1737.6|537.3|0|Counties & Wilderness|Businesses & Other|Perfect Bling
+-1812.0|-2462.6|0|Counties & Wilderness|Shops|Phil's Ammu-Nation
+-1137.1|1650.9|0|Counties & Wilderness|Nature & Landmarks|S-17 Canal
+-315.9|2225.8|0|Counties & Wilderness|Businesses & Other|Santo Capra
+1769.3|912.2|0|Counties & Wilderness|Shops|Secret Stash Cigar & Smoke Shop
+-2022.9|7286.0|0|Counties & Wilderness|Hotels & Motels|Tallaloko Lakeside Resort
+-5298.0|6315.9|0|Counties & Wilderness|Nature & Landmarks|Maple Syrup Hill
+-2560.8|6297.3|0|Counties & Wilderness|Nature & Landmarks|Mount Leonida
+-3020.6|7061.1|0|Counties & Wilderness|Nature & Landmarks|Mount Redhill
+-2817.4|6156.4|0|Counties & Wilderness|Homes & Apartments|Boulder Cabin
+-3651.8|7212.8|0|Counties & Wilderness|Transport|Colton Garage
+-2877.7|6824.3|0|Counties & Wilderness|Industrial & Utilities|Dawson Dam
+-3706.0|6916.8|0|Counties & Wilderness|Homes & Apartments|Elm Cabin
+-3774.8|7089.3|0|Counties & Wilderness|Homes & Apartments|Fig Cabin
+-2772.8|6163.4|0|Counties & Wilderness|Homes & Apartments|Flathead Cabin
+-3611.0|8026.8|0|Counties & Wilderness|Shops|Grady's Store
+-4256.9|7351.6|0|Counties & Wilderness|Hotels & Motels|Grayson Motel
+-5493.5|6774.1|0|Counties & Wilderness|Transport|Grayson Train Station
+-2776.1|6130.1|0|Counties & Wilderness|Homes & Apartments|High Point Cabin
+-2902.0|6720.9|0|Counties & Wilderness|Nature & Landmarks|Kalaga Reservoir
+-2436.4|7531.2|0|Counties & Wilderness|Nature & Landmarks|Kalaga River
+-3054.1|7101.2|0|Counties & Wilderness|Homes & Apartments|Kalaga Watch Tower
+-2788.5|7370.5|0|Counties & Wilderness|Businesses & Other|Killtelligence Provisions
+-2438.8|6484.3|0|Counties & Wilderness|Industrial & Utilities|Land of Plenty Farms
+-3988.3|8616.2|0|Counties & Wilderness|Homes & Apartments|Lighthouse
+-2282.6|6255.9|0|Counties & Wilderness|Nature & Landmarks|Lonely Creek
+-3720.3|7118.5|0|Counties & Wilderness|Homes & Apartments|Mangrove Cabin
+-4577.5|5826.2|0|Counties & Wilderness|Nature & Landmarks|Manifest Reservoir
+-199.4|6840.5|0|Counties & Wilderness|Businesses & Other|Millport Basin
+-2619.2|8236.4|0|Counties & Wilderness|Nature & Landmarks|Moreau River
+-3430.5|6370.6|0|Counties & Wilderness|Nature & Landmarks|Mount Kalaga
+-3233.6|6844.6|0|Counties & Wilderness|Entertainment & Leisure|Mount Kalaga National Park Visitor Center
+-3774.8|7062.3|0|Counties & Wilderness|Homes & Apartments|Oak Cabin
+-4520.8|8752.9|0|Counties & Wilderness|Nature & Landmarks|Okchiloha Bay
+-2161.4|8929.4|0|Counties & Wilderness|Nature & Landmarks|Partridge Bay
+-3746.7|6955.7|0|Counties & Wilderness|Nature & Landmarks|Pike River
+-3687.8|7045.0|0|Counties & Wilderness|Homes & Apartments|Pine Cabin
+-2800.1|6233.1|0|Counties & Wilderness|Businesses & Other|Public Restrooms
+-4023.1|5939.5|0|Counties & Wilderness|Businesses & Other|Purkiss Pool
+-3162.4|6973.1|0|Counties & Wilderness|Gas Stations|Redshaw's Gas & General Store
+-3144.0|6979.9|0|Counties & Wilderness|Gas Stations|Redshaw's Gas Station
+-3162.1|6954.3|0|Counties & Wilderness|Shops|Rusty Willis Jr. Hunting Supplies
+-3157.0|8508.4|0|Counties & Wilderness|Nature & Landmarks|Saint Attaway Islands
+-5782.7|7101.8|0|Counties & Wilderness|Nature & Landmarks|San Malo Bay
+-2806.2|6181.1|0|Counties & Wilderness|Homes & Apartments|Side Hill Cabin
+-4251.4|6544.3|0|Counties & Wilderness|Homes & Apartments|Stone Hills Watch Tower
+-3660.8|7026.0|0|Counties & Wilderness|Homes & Apartments|Sumac Cabin
+-2555.1|6287.4|0|Counties & Wilderness|Homes & Apartments|Switchback Watch Tower
+-1180.1|6827.3|0|Counties & Wilderness|Nature & Landmarks|Tallaloko River
+-1875.7|7993.7|0|Counties & Wilderness|Businesses & Other|The Steel Drop
+-2826.4|6102.8|0|Counties & Wilderness|Homes & Apartments|Trailhead Cabin
+-3712.8|6971.0|0|Counties & Wilderness|Shops|Woodlands Store
+-5282.9|8117.8|0|Counties & Wilderness|Nature & Landmarks|Wreck of the Meerwunder
+-7282.0|-3915.0|0|Counties & Wilderness|Nature & Landmarks|Mariana Island
+-3605.9|-7928.2|0|Counties & Wilderness|Nature & Landmarks|Vake Island
+-4106.5|-2917.1|0|Counties & Wilderness|Transport|Airfield
+-3283.3|-3865.7|0|Counties & Wilderness|Nature & Landmarks|Atlee River
+-5332.8|-1699.8|0|Counties & Wilderness|Businesses & Other|Big Pine
+-4573.7|-2161.8|0|Counties & Wilderness|Nature & Landmarks|Big Pine Creek
+-7239.6|-1321.6|0|Counties & Wilderness|Nature & Landmarks|Bobcat Bight
+-5877.4|-2667.5|0|Counties & Wilderness|Nature & Landmarks|Bobcat Creek
+-2714.0|-4534.7|0|Counties & Wilderness|Nature & Landmarks|Cannon Sound
+-4116.3|-2472.4|0|Counties & Wilderness|Businesses & Other|Cone Castle
+-6981.8|-6593.9|0|Counties & Wilderness|Emergency & Government|Control Tower
+-1254.0|-4532.5|0|Counties & Wilderness|Nature & Landmarks|Corsair Key
+-3480.2|-4788.0|0|Counties & Wilderness|Nature & Landmarks|Cottonmouth Lake
+-4454.7|-3747.7|0|Counties & Wilderness|Entertainment & Leisure|Fracking Site
+-2779.3|-5237.1|0|Counties & Wilderness|Nature & Landmarks|Gambit Bay
+-4771.8|-3263.8|0|Counties & Wilderness|Nature & Landmarks|Gavin's Creek
+-3733.3|-968.6|0|Counties & Wilderness|Industrial & Utilities|Goliath
+-4040.8|-2461.4|0|Counties & Wilderness|Nature & Landmarks|Grassrivers Information & Chamber of Commerce
+-2670.7|-4756.1|0|Counties & Wilderness|Nature & Landmarks|Grassrivers Visitor Center
+-3679.1|-3600.7|0|Counties & Wilderness|Nature & Landmarks|Gullet Marsh
+-4831.6|-1396.4|0|Counties & Wilderness|Businesses & Other|Leonida Industrial Services
+-6054.3|-4910.2|0|Counties & Wilderness|Homes & Apartments|Lighthouse
+-3584.2|-2789.9|0|Counties & Wilderness|Entertainment & Leisure|Marshland Animal Park
+-6193.7|-442.2|0|Counties & Wilderness|Nature & Landmarks|Nehrling River
+-4803.3|-2795.7|0|Counties & Wilderness|Nature & Landmarks|North Heron River
+-3989.9|-2999.2|0|Counties & Wilderness|Transport|Paradise Garage
+-3983.4|-3061.8|0|Counties & Wilderness|Hotels & Motels|Paradise Motel
+-3716.4|-3085.2|0|Counties & Wilderness|Nature & Landmarks|Pelican River
+-5773.6|-6359.9|0|Counties & Wilderness|Nature & Landmarks|Permit Keys
+-6630.1|-6611.9|0|Counties & Wilderness|Emergency & Government|Radar Tower
+-8082.5|-5418.8|0|Counties & Wilderness|Nature & Landmarks|Riquezas Keys
+-4695.2|-3505.3|0|Counties & Wilderness|Nature & Landmarks|Shell Bayou
+-2413.8|-4859.3|0|Counties & Wilderness|Nature & Landmarks|Shoeless Keys
+-4078.5|-2516.5|0|Counties & Wilderness|Businesses & Other|The Cherry Popper
+-3709.8|-3155.3|0|Counties & Wilderness|Entertainment & Leisure|Thorpe Adventures
+-5841.2|-2023.1|0|Counties & Wilderness|Nature & Landmarks|Tola Bay
+-2971.6|-3748.0|0|Counties & Wilderness|Nature & Landmarks|Turkey Creek
+-1999|-6666|0|Counties & Wilderness|Entertainment & Leisure|Underwater Research Station
+-6711.0|-6292.2|0|Counties & Wilderness|Emergency & Government|Weather Radar
+-4381.2|-4770.4|0|Counties & Wilderness|Nature & Landmarks|Wetman Bay
+-279.0|2809.3|0|Counties & Wilderness|Businesses & Other|Billie Bob's
+791.8|928.9|0|Counties & Wilderness|Nature & Landmarks|Blanco Memorial
+-2320.7|-3956.0|0|Counties & Wilderness|Businesses & Other|Bright Maw Pass
+556.0|-139.6|0|Counties & Wilderness|Nature & Landmarks|Catalan Bay
+-2053.3|-2650.3|0|Counties & Wilderness|Nature & Landmarks|Fuzzard Drain Canal
+577.8|2486.7|0|Counties & Wilderness|Entertainment & Leisure|Leaf Links Golf Club
+1094.9|-23.8|0|Counties & Wilderness|Emergency & Government|National Coast Guard
+-1250.5|-3516.1|0|Counties & Wilderness|Businesses & Other|Peregrine Pass
+336.1|-90.0|0|Counties & Wilderness|Transport|Port VC Tunnel
+677.2|186.1|0|Counties & Wilderness|Transport|Star Island Bridge
+2558.8|2094.8|0|Counties & Wilderness|Entertainment & Leisure|Submerged Tank
+445.2|197.6|0|Counties & Wilderness|Entertainment & Leisure|The Savannah
+-173.1|3108.8|0|Counties & Wilderness|Entertainment & Leisure|Vice City Casino
+-4904.5|-7184.4|0|Keys & Islands|Transport|Boat Ramp
+-6408.3|-2478.5|0|Keys & Islands|Nature & Landmarks|Cove
+-309.2|-1865.8|0|Keys & Islands|Entertainment & Leisure|Courtland Park Tennis Complex
+0.3|-1754.0|0|Keys & Islands|Entertainment & Leisure|Vice City Oceanarium
+-7318.6|4847.1|0|Keys & Islands|Transport|Train Station
+409.1|-1962.3|0|Keys & Islands|Food & Drink|Mojito Mae's
+629.6|-2078.8|0|Keys & Islands|Businesses & Other|Public Restrooms
+-6956.5|-6402.9|0|Keys & Islands|Emergency & Government|Mile Zero Air Station
+-4427.0|-6810.3|0|Keys & Islands|Businesses & Other|Thicc Herbie
+-5909.9|-6169.3|0|Keys & Islands|Nature & Landmarks|Beach Party Site
+-5965.1|-6243.7|0|Keys & Islands|Nature & Landmarks|Fingerpost
+-106.5|1067.1|0|Keys & Islands|Transport|Rivo Bridge
+116.0|1140.3|0|Keys & Islands|Transport|Vice Pass
+906.3|661.1|0|Keys & Islands|Homes & Apartments|Vercetti Estate
+-2958.1|4498.4|0|Towns|Emergency & Government|Adams-Olsen Medical Center
+-2735.3|4693.6|0|Towns|Entertainment & Leisure|Allied Crystal Stadium
+-2272.6|3862.6|0|Towns|Emergency & Government|Ambrosia Fire District Mason Porter Station
+-2838.8|4266.2|0|Towns|Emergency & Government|Ambrosia Police Department
+-3156.1|4367.6|0|Towns|Entertainment & Leisure|Ambrosia Rodeo
+-2782.1|4526.5|0|Towns|Hotels & Motels|Big Day Motel
+-2670.0|3984.7|0|Towns|Businesses & Other|Eden Hospice
+-2778.2|3972.9|0|Towns|Industrial & Utilities|Office Building
+-2693.8|3880.5|0|Towns|Industrial & Utilities|Silo
+-3016.5|3346.7|0|Towns|Industrial & Utilities|Sugar Mill
+-2024.6|3904.4|0|Towns|Businesses & Other|The Thirsty Wolf
+-2740.7|4271.9|0|Towns|Industrial & Utilities|W. Blanco's Cuban Foods
+-2351.5|2633.6|0|Towns|Industrial & Utilities|Waste Transfer Services
+-2698.4|4179.4|0|Towns|Gas Stations|Xero Gas Station
+-1236.3|2894.8|0|Towns|Services|A Better You
+-1376.6|2753.5|0|Towns|Nature & Landmarks|Anise Kohl Nutritionist
+-1107.1|2741.9|0|Towns|Businesses & Other|Belville Baseball Field
+-1139.3|2872.3|0|Towns|Nature & Landmarks|Belville Community Recreation Center
+-1451.8|2860.5|0|Towns|Emergency & Government|Belville Police
+-1531.2|2777.1|0|Towns|Shops|Between the Lines Bookstore
+-1247.9|2895.3|0|Towns|Businesses & Other|Breathing Room
+-1225.9|2895.3|0|Towns|Businesses & Other|Brilliant Cuts
+-1214.1|2894.5|0|Towns|Businesses & Other|Business or Pleasure
+-1378.8|2696.5|0|Towns|Emergency & Government|Cecilia Richardson Public Library
+-1421.9|3365.6|0|Towns|Homes & Apartments|Cecilia Richardson's Mansion
+-1272.5|2775.6|0|Towns|Businesses & Other|Cellerica Conference Hall
+-1273.8|2681.6|0|Towns|Businesses & Other|Cellerica Empowerment Center
+-1280.9|2588.5|0|Towns|Hotels & Motels|Chariot Grand Forum Hotel
+-1520.4|2778.9|0|Towns|Nature & Landmarks|Cool Beans-Sweet Thrills
+-1153.1|2804.2|0|Towns|Businesses & Other|CORA Technology
+-1418.0|2873.2|0|Towns|Emergency & Government|Donald West Medical Center
+-1392.9|2791.9|0|Towns|Services|Druthers State Bank
+-1307.5|2893.5|0|Towns|Shops|Empowered
+-1273.7|2881.5|0|Towns|Businesses & Other|Executive Threads
+-1258.6|2894.0|0|Towns|Businesses & Other|First Flush
+-1571.4|2835.7|0|Towns|Hotels & Motels|Genesis Motel
+-1330.7|2894.2|0|Towns|Businesses & Other|Gilded Lilies
+-1391.3|2726.9|0|Towns|Food & Drink|Goode & Wilde Wine Warehouse
+-1318.9|2894.3|0|Towns|Businesses & Other|Health, Self & Happiness
+-1263.0|2880.7|0|Towns|Businesses & Other|Long Stretch
+-1541.9|2774.3|0|Towns|Services|Melinda Goode Divorce Lawyer
+-1104.5|2888.5|0|Towns|Hotels & Motels|Palm Deluxe Motel
+-1066.5|2892.1|0|Towns|Businesses & Other|Paper Boys Paper Company
+-1014.4|2946.4|0|Towns|Homes & Apartments|Paper Boys Paper Company Warehouse
+-1385.3|2879.8|0|Towns|Businesses & Other|Peewees
+-916.6|2840.2|0|Towns|Services|Richard Reynolds DDS
+-1287.6|2893.7|0|Towns|Businesses & Other|Sit Tight
+-1468.6|2788.3|0|Towns|Businesses & Other|The Grain of Truth
+-1390.2|2616.2|0|Towns|Hotels & Motels|The Outen Inn
+-1297.3|2893.9|0|Towns|Businesses & Other|Trash & Burn
+-1533.0|2842.7|0|Towns|Emergency & Government|U.S. National Mail Service
+-3315.2|7999.7|0|Towns|Gas Stations|Derelict Gas Station
+-3830.2|722.3|0|Towns|Entertainment & Leisure|King Gator Adventure Golf
+-4061.6|683.2|0|Towns|Hotels & Motels|Kowaachobee Hotel & Casino
+-3634.4|746.3|0|Towns|Gas Stations|Xero Gas Station
+-6994.8|124.0|0|Towns|Businesses & Other|Amalgam Thermoplastic
+-6909.6|7.5|0|Towns|Businesses & Other|Anna Eckles
+-6862.2|183.2|0|Towns|Shops|Antiques-Captain Bean-??? Realty
+-6868.7|28.3|0|Towns|Businesses & Other|Aurelie Harden Chocolatier
+-6912.5|224.2|0|Towns|Entertainment & Leisure|Beacon Circle Park
+-6927.7|105.5|0|Towns|Entertainment & Leisure|Broken Spines-Hobart Gallery-Eve Tanner
+-6865.3|13.9|0|Towns|Food & Drink|Capri Brasserie
+-6409.2|-210.7|0|Towns|Entertainment & Leisure|Capri City Jackals Stadium
+-6633.5|-136.5|0|Towns|Nature & Landmarks|Capri Classic
+-6953.4|275.5|0|Towns|Entertainment & Leisure|Capri Concert Hall
+-7226.1|151.1|0|Towns|Entertainment & Leisure|Capri Country Club
+-6476.0|112.4|0|Towns|Emergency & Government|Capri Fire Rescue Station 20
+-6694.6|348.9|0|Towns|Services|Capri Insurance Agency
+-6991.5|289.9|0|Towns|Hotels & Motels|Capri Lodge
+-7041.9|192.6|0|Towns|Emergency & Government|Capri Police Station
+-6876.5|-123.4|0|Towns|Emergency & Government|Capri Regional Medical Center
+-6864.3|2.6|0|Towns|Food & Drink|Capri's Corked Wines
+-7010.2|-86.1|0|Towns|Nature & Landmarks|Chariot Capri
+-6847.1|220.5|0|Towns|Food & Drink|Charlie's Kitchen
+-7142.3|304.0|0|Towns|Businesses & Other|Church
+-6738.8|404.0|0|Towns|Services|Cosmetic Surgeon of Capri
+-6878.5|272.3|0|Towns|Entertainment & Leisure|Daydream Designs
+-6971.6|230.4|0|Towns|Services|Dean Taylor & Associates Attorneys
+-6880.3|122.4|0|Towns|Food & Drink|Dr Etna Stewart Optician-Capricorn Cafe-Tarot Gallery-Picturesque
+-7131.0|571.5|0|Towns|Transport|Drawbridge
+-6887.4|145.8|0|Towns|Nature & Landmarks|Elegance
+-6702.1|-115.5|0|Towns|Food & Drink|Florist-Chang Thai & Sushi
+-6573.2|-460.1|0|Towns|Transport|Flying Whale Seaplane Adventures
+-6320.0|275.8|0|Towns|Shops|Fontana Motorsports
+-6839.1|-64.2|0|Towns|Businesses & Other|Gazebo
+-6935.2|281.5|0|Towns|Services|Gibson Brothers Bank
+-6862.9|-11.6|0|Towns|Nature & Landmarks|Groovy Nautical Sports
+-6905.1|284.3|0|Towns|Entertainment & Leisure|Hardin Building
+-6655.4|280.8|0|Towns|Hotels & Motels|King's Crown Hotel
+-7142.9|55.7|0|Towns|Homes & Apartments|La Costa
+-6417.0|278.1|0|Towns|Businesses & Other|La Grenouille
+-6405.4|484.3|0|Towns|Food & Drink|Leonida Brewing Company
+-6882.7|461.4|0|Towns|Businesses & Other|Leonida Credit Union
+-6840.8|450.9|0|Towns|Transport|Leonida Credit Union Car Park
+-6777.0|484.9|0|Towns|Industrial & Utilities|Madewell Lumber
+-6870.8|49.8|0|Towns|Shops|Mary's Books
+-6851.9|234.0|0|Towns|Shops|Miller & Sons Tailor-Victoria Lee Jeweler
+-6976.9|215.0|0|Towns|Shops|Montoya Jewelers
+-7016.3|288.6|0|Towns|Food & Drink|Nellie's Diner-Mulberry Antiques-Chassé
+-6888.9|280.7|0|Towns|Shops|NOLA
+-6659.2|-125.4|0|Towns|Nature & Landmarks|Old Liberty Pizzeria
+-6890.7|602.4|0|Towns|Businesses & Other|Rusty Town
+-6918.6|141.7|0|Towns|Food & Drink|Sacred Cow Ice Cream
+-7191.9|608.8|0|Towns|Homes & Apartments|Splattered House
+-6616.6|245.2|0|Towns|Homes & Apartments|Still Waters
+-6619.3|502.1|0|Towns|Businesses & Other|Temner Technologies
+-6675.7|-125.2|0|Towns|Food & Drink|Top Score Sports Bar & Grill
+-6508.3|341.0|0|Towns|Nature & Landmarks|Tortoise Lake
+-6524.3|507.7|0|Towns|Transport|Train Station
+-6887.0|171.6|0|Towns|Food & Drink|Vivi's Vegan Deli & Bakery-Bobbie's Hobbies
+-6442.0|-55.9|0|Towns|Industrial & Utilities|Water Tank
+-6466.5|-341.2|0|Towns|Nature & Landmarks|Welcome Sign
+-6855.7|248.3|0|Towns|Entertainment & Leisure|Whitehart
+-6869.7|39.6|0|Towns|Food & Drink|Wild Goat Tavern
+-6454.3|214.9|0|Towns|Businesses & Other|Wilma White Center
+-6759.7|-94.4|0|Towns|Shops|Woodhatch Gunsmith
+-6234.5|-763.0|0|Towns|Gas Stations|Xero Gas Station
+-4529.2|2691.2|0|Towns|Nature & Landmarks|Cave
+-3997.5|2123.7|0|Towns|Shops|Emerald Springs Country Store
+-3728.2|2393.4|0|Towns|Industrial & Utilities|Emerald Springs Ranch
+-4080.9|2034.2|0|Towns|Nature & Landmarks|Kudzu House
+-5508.7|6866.8|0|Towns|Nature & Landmarks|Abandoned Church
+-5755.9|6618.1|0|Towns|Gas Stations|Huck's Pump & Go
+-5773.3|6704.8|0|Towns|Shops|Jojo's Bait Shop
+-5758.1|6728.0|0|Towns|Businesses & Other|Seance
+-5706.2|6789.2|0|Towns|Food & Drink|Stone Hill Cafe Shop (abandoned)
+-5649.4|6788.1|0|Towns|Emergency & Government|U.S. National Mail Service
+-5603.9|6865.1|0|Towns|Hotels & Motels|Williams Guest House
+-2221.1|-3214.9|0|Towns|Nature & Landmarks|Welcome to Hamlet" Sign
+-3274.6|-2936.5|0|Towns|Gas Stations|Abandoned Gas Station
+-2594.0|-3152.5|0|Towns|Shops|Al's Food Store
+-2613.0|-3460|0|Towns|Entertainment & Leisure|Beacon
+-2223.7|-3243.9|0|Towns|Food & Drink|Bite
+-3097.1|-3362.1|0|Towns|Entertainment & Leisure|Boone Speedway
+-2551.0|-3380|0|Towns|Shops|Burger Shot
+-2595.6|-3173.7|0|Towns|Businesses & Other|Caminos Associates
+-2856.0|-3208.2|0|Towns|Businesses & Other|Church
+-2584.3|-3186.5|0|Towns|Services|Deandra's Beauty Salon & Spa
+-2668.6|-2816.8|0|Towns|Businesses & Other|Gate Building
+-3224.7|-3080.9|0|Towns|Emergency & Government|Hamlet City Fire Rescue Department
+-2645.9|-3531.3|0|Towns|Emergency & Government|Hamlet Police Department
+-2247.7|-3241.4|0|Towns|Shops|Hamlet Shopping Plaza
+-2981.6|-3083.7|0|Towns|Industrial & Utilities|Hamlet Water Tower
+-2590.6|-3186.0|0|Towns|Services|Hangout Dry Cleaners
+-2594.7|-3159.7|0|Towns|Businesses & Other|Joyería Empeños
+-2573|-3556.5|0|Towns|Services|Kurt's Barber Shop
+-2568.2|-3616.9|0|Towns|Gas Stations|LTD Gas Station
+-2680.9|-2938.9|0|Towns|Emergency & Government|Main Gate
+-2976.0|-2860.5|0|Towns|Emergency & Government|Main Prison Building
+-2595.7|-3180.0|0|Towns|Food & Drink|Mariana's Cafeteria
+-2558.5|-3460|0|Towns|Food & Drink|Mexican Restaurant
+-2546.0|-3326|0|Towns|Shops|Rattlers
+-2554.0|-3414.5|0|Towns|Services|Sara's Unisex Salon
+-3154.2|-2772.9|0|Towns|Industrial & Utilities|Sewage Treatment Plant
+-2591.7|-3879.9|0|Towns|Food & Drink|Skeeter's
+-2569.5|-3532.5|0|Towns|Food & Drink|Te Invito
+-2549.7|-3365.4|0|Towns|Shops|Vinylism
+-2224.0|-3286.3|0|Towns|Businesses & Other|Whiz
+-3280.1|-2993.5|0|Towns|Gas Stations|Xero Gas Station
+-2595.1|-3166.9|0|Towns|Shops|Zekes Gadgets
+-2321.1|-5528.8|0|Towns|Homes & Apartments|House B
+-2200.7|-5443.1|0|Towns|Homes & Apartments|White House
+-1992.7|-5344.9|0|Towns|Shops|24/7 Supermarket
+-2151.5|-5219.0|0|Towns|Gas Stations|Arrow Gas Station
+-2214.8|-5467.3|0|Towns|Homes & Apartments|Bert's House
+-2378.7|-5861.9|0|Towns|Shops|Billie's Key Lento Gift Shop
+-2538.6|-5858.3|0|Towns|Transport|Brian's Boat Works & Marina
+-3256.8|-6557.1|0|Towns|Businesses & Other|Brian's Lockup
+-2484.2|-5856.4|0|Towns|Transport|Brian's Marina Boat Racks
+-2555.9|-5922.0|0|Towns|Transport|Brian's Marina Workshop
+-2974.8|-6654.6|0|Towns|Homes & Apartments|Cal's House
+-2975.6|-6461.5|0|Towns|Shops|Chip's Body Shop
+-2123.9|-5359.9|0|Towns|Emergency & Government|Donovan Roeder Jr. Community Center
+-3400.0|-6839.4|0|Towns|Nature & Landmarks|Fatal Incursion Plaque
+-2694.1|-6147.9|0|Towns|Services|Fleeca Bank
+-2414.8|-5896.6|0|Towns|Shops|Flip Flop House
+-2004.1|-5189.8|0|Towns|Services|Hamilton Private Health Clinic
+-1906.0|-5389.6|0|Towns|Homes & Apartments|Heder's Residence
+-2295.6|-5552.6|0|Towns|Nature & Landmarks|Intersection
+-2005.8|-5709.9|0|Towns|Nature & Landmarks|Island Dreams Boat Charters
+-2351.5|-5530.0|0|Towns|Homes & Apartments|Jason's House
+-1968.4|-5220.7|0|Towns|Emergency & Government|Key Lento Fire Dept
+-2582.2|-5782.2|0|Towns|Entertainment & Leisure|Key Lento Marina Club
+-2207.4|-5453.9|0|Towns|Homes & Apartments|Mandy's House
+-2015.6|-5348.7|0|Towns|Businesses & Other|Marbles
+-2476.5|-5653.0|0|Towns|Food & Drink|Nudist Bar
+-2639.6|-6252.0|0|Towns|Shops|Pawn
+-2318.4|-5488.8|0|Towns|Homes & Apartments|Peggy's House
+-2298.7|-5527|0|Towns|Homes & Apartments|Shirley's House
+-3106.4|-6519.8|0|Towns|Shops|Strip Mall
+-2853.7|-6448.2|0|Towns|Homes & Apartments|Sunshine Sports Bait & Tackle
+-2154.3|-5267.1|0|Towns|Homes & Apartments|The Captain's Cabins
+-2271.6|-5256.9|0|Towns|Food & Drink|The Rusty Anchor
+-2935.6|-6420.5|0|Towns|Shops|Wonder Whale
+-1064.9|6440.4|0|Towns|Businesses & Other|Church
+-1122.0|6446.1|0|Towns|Shops|Groceries Lotto Beer
+-1103.4|6481.4|0|Towns|Food & Drink|Jacob's Tavern Bar
+-1465.1|6521.5|0|Towns|Industrial & Utilities|Ranchers
+-1093.7|6483.6|0|Towns|Shops|Reynold's Pharmacy
+-763.8|6511.7|0|Towns|Industrial & Utilities|Rushwood Logging
+-1132.8|6471.9|0|Towns|Services|The Old Mill Barber Shop
+-1124.5|6474.9|0|Towns|Shops|Trotman's Super Market
+-3844.6|7754.3|0|Towns|Nature & Landmarks|Mount Lummox
+-3792.2|7781.7|0|Towns|Homes & Apartments|Moreau Watch Tower
+-1837.4|-2876.1|0|Towns|Industrial & Utilities|Apollo Aggregates
+-1513.7|-3731.6|0|Towns|Industrial & Utilities|Tortoise Head Power Plant (1)
+-1514.0|-3772.3|0|Towns|Industrial & Utilities|Tortoise Head Power Plant (2)
+-1513.9|-3814.6|0|Towns|Industrial & Utilities|Tortoise Head Power Plant (3)
+-1589.2|-3512.3|0|Towns|Industrial & Utilities|Tortoise Head Power Plant (N)
+-1589.2|-3577.0|0|Towns|Industrial & Utilities|Tortoise Head Power Plant (S)
+-5986.9|2207.4|0|Towns|Nature & Landmarks|Corkscrew Hill
+-6938.2|4476.4|0|Towns|Nature & Landmarks|Bocamar Bay
+-6729.4|4563.3|0|Towns|Transport|Bocamar Bridge
+-6326.4|4159.0|0|Towns|Businesses & Other|C. Vargo Commercial Glass Services
+-6213.7|4372.8|0|Towns|Services|Car Wash
+-6347.6|3784.8|0|Towns|Businesses & Other|Complete Tools
+-6769.4|2104.7|0|Towns|Businesses & Other|Covered Grandstands
+-7751.0|4659.1|0|Towns|Transport|Dry Dock
+-6442.8|3712.4|0|Towns|Homes & Apartments|Dunk's Trailer
+-6113.6|4345.8|0|Towns|Hotels & Motels|Easy Inn Motel
+-6856.1|3823.3|0|Towns|Nature & Landmarks|Fotheringham Inlet
+-6390.0|3632.8|0|Towns|Services|Freedom Tattoo
+-6562.5|3976.6|0|Towns|Entertainment & Leisure|Gellhorn Drive-In Theatre
+-6733.3|2325.4|0|Towns|Entertainment & Leisure|Gellhorn International Raceway
+-6747.5|4031.3|0|Towns|Shops|Gellhorn Outfitters
+-6263.4|3892.5|0|Towns|Homes & Apartments|Gellhorn Roadhouse
+-6288.0|3921.9|0|Towns|Nature & Landmarks|Gellhorn Roadhouse Sign
+-6292.5|4225.0|0|Towns|Services|Gellhorn Taxi
+-6683.2|2465.3|0|Towns|Entertainment & Leisure|Golf Carts
+-6972.5|1960.7|0|Towns|Businesses & Other|Grandstands
+-6381.0|2587.8|0|Towns|Homes & Apartments|Guardhouse
+-6187.6|4527.3|0|Towns|Food & Drink|Hank's Waffles
+-6562.1|3613.2|0|Towns|Food & Drink|Juice Fruit Sign
+-6866.5|3958.5|0|Towns|Hotels & Motels|La Cascara Motel
+-6866.5|3958.5|0|Towns|Hotels & Motels|La Cascara Motel
+-6345.0|3366.5|0|Towns|Shops|Pawn & Gun
+-6293.3|4061.4|0|Towns|Businesses & Other|Port Gellhorn Center of Praise & Purpose
+-6351.3|3405.7|0|Towns|Industrial & Utilities|Port Gellhorn Smokestack
+-6604.8|3593.3|0|Towns|Transport|Port Gellhorn Train Station
+-6279.7|4255.8|0|Towns|Services|Qwick-Fix Autocare
+-6477|3139|0|Towns|Food & Drink|Red Raccoon Diner
+-6713.6|3706.9|0|Towns|Services|Repair & Salvage
+-6319.4|4170.4|0|Towns|Businesses & Other|Rodgers & Evans
+-6202.6|4451.6|0|Towns|Shops|Schlott Construction
+-6523.9|4210.2|0|Towns|Businesses & Other|Seal Solutions Co.
+-6331.3|3059.4|0|Towns|Businesses & Other|The Copperhead
+-6312.9|4520.8|0|Towns|Businesses & Other|Traders Union
+-6799.5|3947.2|0|Towns|Homes & Apartments|Trailer Park
+-6485.0|3509.1|0|Towns|Industrial & Utilities|Transformer Station
+-6693.5|3812.2|0|Towns|Industrial & Utilities|Water Tank
+-6293.0|2851.5|0|Towns|Nature & Landmarks|Welcome to Port Gellhorn Sign
+-7335.1|3252.5|0|Towns|Transport|Wild Hog Airfield
+-7514.5|3241.3|0|Towns|Emergency & Government|Wild Hog Point Radar Base
+-6410.6|-6345.5|0|Towns|Shops|Ammu Nation
+-6353.1|-6474.8|0|Towns|Food & Drink|Bushy-Tails-Linda's Coffee Shop
+-6360.5|-6458.5|0|Towns|Shops|Fanny's Liquor Barn
+-6297.0|-6582.6|0|Towns|Shops|Marque Hopper Hobby Store
+-6380.7|-6268.4|0|Towns|Industrial & Utilities|Shoreman Shipbuilding & Boatyard
+-6390.0|-6237.1|0|Towns|Businesses & Other|Shoreman Ships
+-6363.7|-6313.6|0|Towns|Businesses & Other|Shoreman's Ship Co.
+-6425.9|-6308.5|0|Towns|Shops|Strip Mall
+-6455.0|-6396.8|0|Towns|Shops|The Chow Mart
+-6322.6|-6543.9|0|Towns|Food & Drink|Tiki Bar
+-6378.2|-6399.7|0|Towns|Gas Stations|Xero Gas Station
+-303.9|4201.5|0|Towns|Gas Stations|Arrow Gas Station
+130.9|4160.5|0|Towns|Food & Drink|Billie Bob's
+-502.4|4867.8|0|Towns|Hotels & Motels|Chariot Hotel and Resort
+448.8|4194.6|0|Towns|Businesses & Other|Dwindle Wood
+-333.5|4052.1|0|Towns|Shops|Evergreen Mall
+-556.1|4068.9|0|Towns|Nature & Landmarks|Evergreen Mall Sign
+-462.4|4790.1|0|Towns|Shops|Galaxy Mall
+47.6|3511.9|0|Towns|Nature & Landmarks|Lake Bonner
+-817.3|4359.7|0|Towns|Transport|Sundown Private Airfield
+-129.1|4242.1|0|Towns|Entertainment & Leisure|Thundergolf (under construction)
+144.2|4109.0|0|Towns|Emergency & Government|Waning Sands Police Department
+171.2|4020.9|0|Towns|Gas Stations|Xero Gas Station
+-4913.3|-3389.0|0|Towns|Shops|Angel Wings Emporium-Deshay's Classic Cutz
+-4960.1|-3396.3|0|Towns|Shops|Antiques
+-4898.4|-3398.0|0|Towns|Businesses & Other|Antiqui-Tease
+-4950.9|-3342.5|0|Towns|Shops|Arts & Antiques
+-5186.4|-3223.4|0|Towns|Food & Drink|Back Paddlers Raw Bar
+-5213.0|-3124.9|0|Towns|Food & Drink|Bassrivers Seafood Market
+-4920.7|-3381.8|0|Towns|Shops|Bayside Fashion
+-4999.4|-3295.1|0|Towns|Food & Drink|Beachie's Bar
+-5255.1|-3389.6|0|Towns|Food & Drink|Bitehouse
+-5236.7|-3447.4|0|Towns|Transport|Captain's Pier
+-4989.0|-3375.9|0|Towns|Emergency & Government|City Hall & Police Dept
+-4953.5|-3459.8|0|Towns|Services|Donnie's Auto Repair
+-5253.9|-2951.3|0|Towns|Hotels & Motels|Eberstark Inn & Eatery
+-4950.6|-3417.4|0|Towns|Emergency & Government|Go Postal
+-5070.2|-3343.7|0|Towns|Shops|Hardware Store
+-5905.5|-2468.1|0|Towns|Transport|Henry J Edwards Airport
+-4941.4|-3347.2|0|Towns|Services|Lori Scott Hair & Beauty
+-5154.2|-3197.5|0|Towns|Shops|Mini Mart
+-4989.9|-3435.8|0|Towns|Food & Drink|Ol' Smokey's Seafood Market
+-4088.0|-2424.2|0|Towns|Transport|Paradise Garage
+-5168.6|-3168.6|0|Towns|Food & Drink|Paul Fisher & Sons Seafood
+-5025.5|-3255.3|0|Towns|Hotels & Motels|Pearl Hotel & Restaurant
+-5133.6|-3145.2|0|Towns|Hotels & Motels|Plaza Island Motel
+-4930.0|-3429.9|0|Towns|Shops|Poppers Convenience Store
+-4835.9|-3388.8|0|Towns|Gas Stations|Randy's Big Gas Mart
+-4568.6|-3299.9|0|Towns|Transport|Royal Bay Marina
+-4807.6|-3453.8|0|Towns|Shops|Seabreeze Building Supplies & Hardware
+-5057.9|-3281.3|0|Towns|Businesses & Other|Shorefront
+-5270.6|-2959.2|0|Towns|Businesses & Other|Sloppy Molly's
+-4518.3|-3303.1|0|Towns|Businesses & Other|Stiff Tips Pizzeria
+-5049.7|-3363.9|0|Towns|Businesses & Other|The Beat
+-4717.3|-3380.2|0|Towns|Food & Drink|The Flying Fish Cafe
+-4891.0|-3406.6|0|Towns|Services|The Parker's Law Firm of Watson Bay
+-4753.5|-3401.6|0|Towns|Food & Drink|Tiptop Seafood
+-4996.3|-3361.3|0|Towns|Shops|Watson Bay Antiques
+-5006.5|-3284.9|0|Towns|Shops|Watson Bay Emporium
+-5033.3|-3320.9|0|Towns|Hotels & Motels|Watson Bay Motel
+-5009.3|-3344.7|0|Towns|Nature & Landmarks|Watson Bay Visitor Center
+-5019.5|-3398.9|0|Towns|Emergency & Government|Watson Bay Volunteer Fire Rescue
+-4914.7|-3241.4|0|Towns|Industrial & Utilities|Watson Bay Water Tower
+-7238.2|3412.5|0|Towns|Transport|Wild Hog Airfield ATC Tower
+22.8|1198.5|0|Vice Beach|Hotels & Motels|Redwood Suites
+1768.9|905.8|0|Vice Beach|Services|AC PC Computer Repair
+1965.9|-292.3|0|Vice Beach|Hotels & Motels|Acai Dreams
+1763.5|-155.9|0|Vice Beach|Shops|Adelphila? Jewelry
+1645.7|194.9|0|Vice Beach|Food & Drink|Al Dente's Cucina italiana
+1713.8|-148.6|0|Vice Beach|Services|Alpha
+1813.8|1305.5|0|Vice Beach|Shops|Alpha Sports
+1720.7|1181.1|0|Vice Beach|Shops|Alpha Sports
+1681.2|485.7|0|Vice Beach|Services|Amber's Beauty Salon
+1845.3|-245.4|0|Vice Beach|Hotels & Motels|Annabelle Hotel
+1752.0|-199.9|0|Vice Beach|Homes & Apartments|Annabelle Tower
+1910.5|395.6|0|Vice Beach|Hotels & Motels|Atlantis Hotel
+1564.3|511.9|0|Vice Beach|Businesses & Other|Aural Expert
+1657.8|1344.8|0|Vice Beach|Shops|Ayoka Jewelers
+1641.3|942.8|0|Vice Beach|Food & Drink|Barilotti Cucina Italiana
+2053.0|1042.9|0|Vice Beach|Hotels & Motels|Bayfront Heights
+1751.9|1264.8|0|Vice Beach|Shops|Beach Fashion
+1572.0|1304.8|0|Vice Beach|Shops|Beach Please
+1764.3|842.2|0|Vice Beach|Entertainment & Leisure|Beach Style
+2023.9|337.8|0|Vice Beach|Entertainment & Leisure|Beach Volleyball
+1632.6|469.9|0|Vice Beach|Food & Drink|Bean Machine
+1788.6|1306.4|0|Vice Beach|Shops|Beta Audio and Electronics
+1686.4|1216.3|0|Vice Beach|Businesses & Other|Big Smoke Cigar Co.
+1935.0|564.9|0|Vice Beach|Hotels & Motels|Boardwalk
+1926.9|421.0|0|Vice Beach|Shops|Bobby Hurricane's
+1836.2|1179.3|0|Vice Beach|Businesses & Other|Borrachas
+1936.6|958.6|0|Vice Beach|Businesses & Other|Bull & Buck
+1774.6|1007.2|0|Vice Beach|Businesses & Other|Bunditos
+1827.0|1395.9|0|Vice Beach|Food & Drink|Cafe Doppio
+1703.9|1128.9|0|Vice Beach|Food & Drink|Cafe Orquídea Cuban Restaurant
+1780.9|658.1|0|Vice Beach|Businesses & Other|Cart Blanche 24 Hour Convenience
+1774.7|1016.1|0|Vice Beach|Businesses & Other|Casa de Empeño
+1600.5|1368.3|0|Vice Beach|Food & Drink|Cassava Cuban Cuisine
+1759.9|754.2|0|Vice Beach|Businesses & Other|Cazzotto
+1642.8|909.2|0|Vice Beach|Businesses & Other|Che Cavolo
+1647.4|1343.4|0|Vice Beach|Food & Drink|Chido!
+1724.4|845.6|0|Vice Beach|Food & Drink|Chihuahua Hotdogs
+1702.6|-30.7|0|Vice Beach|Businesses & Other|Chou Chou
+1976.5|806.2|0|Vice Beach|Hotels & Motels|Cirque de Cuisine
+1753.3|1257.0|0|Vice Beach|Businesses & Other|City Digital
+1684.6|603.5|0|Vice Beach|Emergency & Government|City Hall
+1761.3|1216.8|0|Vice Beach|Shops|City Picnic Market
+1720.1|1201.3|0|Vice Beach|Food & Drink|Cluckin' Bell
+1734.8|412.5|0|Vice Beach|Food & Drink|Colette French Bakery
+1613.7|-180.6|0|Vice Beach|Homes & Apartments|Condatis
+1689.8|457.1|0|Vice Beach|Shops|Copy Shop
+1914.8|352.8|0|Vice Beach|Hotels & Motels|Cordelia
+1729.0|1013.0|0|Vice Beach|Food & Drink|Corked Wine Bank
+1683.4|387.0|0|Vice Beach|Services|Coronet Beauty Salon
+1600.8|636.5|0|Vice Beach|Food & Drink|Cortado Cuban Cuisine
+1915.0|435.3|0|Vice Beach|Hotels & Motels|Cortez Hotel
+1634.8|1352.0|0|Vice Beach|Food & Drink|Crikey Steakhouse
+1775.8|990.7|0|Vice Beach|Entertainment & Leisure|Culture Skateboarding
+1688.8|441.3|0|Vice Beach|Businesses & Other|Currency Exchange
+1774.9|1060.2|0|Vice Beach|Food & Drink|Daily Grind Coffee House
+1765.4|857.8|0|Vice Beach|Food & Drink|Deliziosa
+1718.4|1259.4|0|Vice Beach|Services|Dentist
+1895.3|1159.6|0|Vice Beach|Food & Drink|Diangelo Italian Bakery
+1725.3|1153.9|0|Vice Beach|Businesses & Other|Digital Den
+1963.9|-193.5|0|Vice Beach|Homes & Apartments|Dimension on Ocean Beach
+1734.2|384.8|0|Vice Beach|Businesses & Other|DIV Hicksonian
+1600.2|1244.3|0|Vice Beach|Businesses & Other|Dix
+2001.1|908.2|0|Vice Beach|Hotels & Motels|Dominion Hotel
+1724.1|1170.8|0|Vice Beach|Businesses & Other|Doodads
+1640.6|967.7|0|Vice Beach|Shops|Dream Shoes
+1718.3|1249.5|0|Vice Beach|Shops|Dream Shoes
+1729.0|1035.5|0|Vice Beach|Businesses & Other|Dribble
+1814.5|1394.6|0|Vice Beach|Entertainment & Leisure|Dystopia Gallery
+1836.7|1199.5|0|Vice Beach|Shops|Easy Electronics
+1798.4|1352.9|0|Vice Beach|Food & Drink|Ed's Pizza
+1983.5|1091.5|0|Vice Beach|Hotels & Motels|Eden Grove
+1480.5|1337.2|0|Vice Beach|Food & Drink|Effluvia
+1758.3|1386.5|0|Vice Beach|Food & Drink|El Cubano Café
+1723.7|880.1|0|Vice Beach|Businesses & Other|El Poblano Mexican Street Food
+1678.8|732.9|0|Vice Beach|Entertainment & Leisure|Electrical
+1754.8|1248.5|0|Vice Beach|Businesses & Other|Electrotoke
+1754.8|1248.5|0|Vice Beach|Businesses & Other|Electrotoke
+1685.4|402.2|0|Vice Beach|Food & Drink|Elements Bar & Lounge
+2010.0|605.3|0|Vice Beach|Entertainment & Leisure|Elliott Design Museum
+1734.8|429.3|0|Vice Beach|Businesses & Other|Endzone
+1690.2|196.9|0|Vice Beach|Services|Escalera Rent-a-Car
+1764.9|852.6|0|Vice Beach|Shops|EVR Pharmacy
+1756.2|1371.5|0|Vice Beach|Food & Drink|Faba Falafel
+1718.6|1133.2|0|Vice Beach|Businesses & Other|Fahringer Building
+1728.9|1023.2|0|Vice Beach|Businesses & Other|Fancy That
+1756.1|1241.7|0|Vice Beach|Shops|Fashion Flare
+1723.6|-148.7|0|Vice Beach|Food & Drink|Fate's Brew Coffee House
+1585.4|1305.9|0|Vice Beach|Food & Drink|Ferruccio Tucci
+1725.9|868.1|0|Vice Beach|Food & Drink|Flamingo's Ice Cream
+1704.2|58.0|0|Vice Beach|Shops|Fleeca
+1612.1|113.5|0|Vice Beach|Shops|Food Mart
+1687.3|184.3|0|Vice Beach|Food & Drink|Forno Italiano Italian Bakery
+1636.2|1307.5|0|Vice Beach|Food & Drink|Friars Cafe
+1593.3|548.0|0|Vice Beach|Shops|Frills & Fancy Costume Shop
+1725.4|863.8|0|Vice Beach|Food & Drink|Fro Yo & Mo'
+1932.5|454.8|0|Vice Beach|Businesses & Other|Fruitshots
+1840.9|1137.3|0|Vice Beach|Food & Drink|Fuji Kitchen
+1774.6|1021.7|0|Vice Beach|Businesses & Other|Fuki Japanese Buffet
+1957.9|715.8|0|Vice Beach|Hotels & Motels|Glamis
+1612.0|1453.5|0|Vice Beach|Homes & Apartments|Glasshouse
+1740.2|608.7|0|Vice Beach|Businesses & Other|Glazed & Confused Artisanal Baked Goods
+1580.0|606.4|0|Vice Beach|Services|Global Travel Agency
+1431.5|1208.3|0|Vice Beach|Emergency & Government|Go Postal Office
+1728.9|1041.9|0|Vice Beach|Entertainment & Leisure|Green Bowl
+1744.8|-147.9|0|Vice Beach|Food & Drink|Grubbies
+1769.9|919.3|0|Vice Beach|Food & Drink|Happy Juice Juice Bar
+1728.2|998.1|0|Vice Beach|Businesses & Other|Happy Patties
+1951.6|697.0|0|Vice Beach|Hotels & Motels|Harlequin
+1970.8|110.5|0|Vice Beach|Homes & Apartments|Hathaway Apartments
+1643.6|982.3|0|Vice Beach|Businesses & Other|Heavenly Holes
+1639.3|869.3|0|Vice Beach|Food & Drink|Heavenly Holes Coffee & Donuts
+1638.8|1289.2|0|Vice Beach|Food & Drink|Hens Pecs Cahun Chicken Restaurant
+1982.3|-328.7|0|Vice Beach|Hotels & Motels|High Life Hotel
+1597.6|604.9|0|Vice Beach|Shops|Holden Food Store
+1729.0|1047.4|0|Vice Beach|Businesses & Other|Home Slice
+1418.8|1267.0|0|Vice Beach|Food & Drink|Homeslice
+1650.9|-45.8|0|Vice Beach|Food & Drink|Honfleur Restaurant Français
+1960.2|742.4|0|Vice Beach|Hotels & Motels|Hotel Dixon
+1754.7|560.1|0|Vice Beach|Hotels & Motels|Hotel Lewinsky
+1887.2|242.3|0|Vice Beach|Nature & Landmarks|Iguana
+1876.1|218.2|0|Vice Beach|Hotels & Motels|Imperial
+1687.1|420.3|0|Vice Beach|Services|Ink Again Tattoo Studio
+1929.6|-269.7|0|Vice Beach|Businesses & Other|Janus
+1836.7|1169.7|0|Vice Beach|Services|JiffiRent
+1748.5|661.4|0|Vice Beach|Businesses & Other|Jollies
+1641.1|957.8|0|Vice Beach|Businesses & Other|Josefina
+1775.2|997.7|0|Vice Beach|Businesses & Other|Josefina
+1556.3|1279.8|0|Vice Beach|Entertainment & Leisure|Juxta Gallery
+1708.4|1219.0|0|Vice Beach|Shops|Kaimana Surf & Skate Shop
+1954.4|972.4|0|Vice Beach|Businesses & Other|Kimberley
+1899.5|655.7|0|Vice Beach|Hotels & Motels|Kington Hotel
+1775.7|975.1|0|Vice Beach|Businesses & Other|Knockout
+1728.9|1006.4|0|Vice Beach|Businesses & Other|Korma Koma
+1592.6|543.7|0|Vice Beach|Food & Drink|La Dama Pintada Mexican Restaurant
+1775.5|983.1|0|Vice Beach|Food & Drink|Lantau Chinese Restaurant
+1840.8|1303.6|0|Vice Beach|Shops|Larry's Lagoon
+1626.8|1367.8|0|Vice Beach|Food & Drink|Laurie's Cocktail Lounge
+1706.7|1360.8|0|Vice Beach|Services|Leonida National Bank
+1558.3|1265.6|0|Vice Beach|Businesses & Other|Lickety Split
+1687.8|427.6|0|Vice Beach|Shops|Life's a Beach Gift Store
+1751.0|1308.8|0|Vice Beach|Services|Lombank
+1744.8|477.8|0|Vice Beach|Food & Drink|Lou's Diner
+1628.0|130.2|0|Vice Beach|Gas Stations|LTD Gas Station
+1566.1|1245.3|0|Vice Beach|Businesses & Other|Luna
+1728.5|909.5|0|Vice Beach|Businesses & Other|Malecón
+1808.5|-105.3|0|Vice Beach|Businesses & Other|Malibu
+1677.5|1346.5|0|Vice Beach|Food & Drink|Mamma Cita's Cafe
+1774.5|1027.6|0|Vice Beach|Services|Mantra Tattoo
+1707.2|1093.8|0|Vice Beach|Shops|Marian's Fashion
+1790|1074.5|0|Vice Beach|Shops|Mart Nouveau
+1675.5|1316.8|0|Vice Beach|Food & Drink|Marzoli Italian Cafe
+1728.2|918.8|0|Vice Beach|Businesses & Other|Massimo's Fine Italian
+1763.6|-147.4|0|Vice Beach|Shops|Master Jeweler
+1602.6|1356.3|0|Vice Beach|Food & Drink|McNeil's Cafe & Deli
+1596.8|1309.8|0|Vice Beach|Food & Drink|Mezzasega Espresso
+1737.3|528.6|0|Vice Beach|Shops|Miasma Vape & Smoke Shop
+1822.5|1353.3|0|Vice Beach|Food & Drink|Milk King
+1666.9|489.5|0|Vice Beach|Shops|Misty's Boutique
+1767.8|799.1|0|Vice Beach|Businesses & Other|Mrs B's
+2021.7|388.1|0|Vice Beach|Entertainment & Leisure|Muscle Sands
+1561.8|608.1|0|Vice Beach|Food & Drink|Nail Bar
+1639.1|859.3|0|Vice Beach|Food & Drink|Nery's Taqueria Mexican Food
+1729.5|928.2|0|Vice Beach|Food & Drink|Ningyo Authentic American Sushi
+1754.6|-147.7|0|Vice Beach|Shops|Nola
+1561.2|625.5|0|Vice Beach|Services|OB Cleaners
+1867.2|-113.7|0|Vice Beach|Homes & Apartments|Ocala Court Apartments
+2038.2|973.5|0|Vice Beach|Hotels & Motels|Ocean Bay Apartments
+1584.3|522.0|0|Vice Beach|Entertainment & Leisure|Ocean Beach Apartments
+1730.5|956.2|0|Vice Beach|Shops|Ocean Beach Convenience Store
+1684.3|392.8|0|Vice Beach|Shops|Ocean Beach Liquor
+1649.8|1280.1|0|Vice Beach|Entertainment & Leisure|Ocean Beach Offices
+1749.8|1292.0|0|Vice Beach|Shops|Ocean Beach Pharmacy
+1774.5|1052.9|0|Vice Beach|Shops|Ocean Beach Souvenirs & Gifts
+1945.8|649.1|0|Vice Beach|Hotels & Motels|Ocean View Hotel
+1755.7|1355.2|0|Vice Beach|Nature & Landmarks|Oceanside Style
+1750.7|678.7|0|Vice Beach|Businesses & Other|OG Sports
+1781.2|1392.0|0|Vice Beach|Shops|One Stop Liquor
+1726.6|1127.8|0|Vice Beach|Businesses & Other|Out of Towners
+1802.0|1307.5|0|Vice Beach|Food & Drink|Overboard Board Game Cafe
+1690.2|465.2|0|Vice Beach|Food & Drink|Pablo's Tacos
+1775.5|1308.5|0|Vice Beach|Businesses & Other|Pagonis
+1761.6|772.3|0|Vice Beach|Food & Drink|Palm Leaf Cafe
+1626.7|62.9|0|Vice Beach|Industrial & Utilities|Palometa Seafood Restaurant
+1651.6|46.8|0|Vice Beach|Food & Drink|Palometa Seafood Restaurant
+1760.7|762.4|0|Vice Beach|Businesses & Other|Pan Nuestro
+1603.8|1344.3|0|Vice Beach|Food & Drink|Papa Pretzels
+1740.3|613.6|0|Vice Beach|Businesses & Other|Paper Trail
+1724.5|1165.4|0|Vice Beach|Services|Paragon Tattoo
+1947.9|680.4|0|Vice Beach|Hotels & Motels|Paramour Hotel
+1774.6|1035.0|0|Vice Beach|Shops|Pawn Shop
+1642.7|883.4|0|Vice Beach|Food & Drink|Paño Rojo Tapas
+1765.4|1354.6|0|Vice Beach|Businesses & Other|Pharaoh
+1450.1|488.8|0|Vice Beach|Shops|Pharmacy
+1642.3|924.0|0|Vice Beach|Businesses & Other|Phuket Palace
+1730.2|941.8|0|Vice Beach|Food & Drink|Pizza
+1737.1|518.6|0|Vice Beach|Food & Drink|Pizza Stop
+1751.5|688.8|0|Vice Beach|Food & Drink|Pizza This
+1751.5|688.8|0|Vice Beach|Food & Drink|Pizza This
+1805.6|1353.4|0|Vice Beach|Businesses & Other|Play
+1766.3|873.7|0|Vice Beach|Businesses & Other|Pleasure Parlor
+1603.2|1350.6|0|Vice Beach|Businesses & Other|Plex Studios
+1743.9|544.2|0|Vice Beach|Food & Drink|Promenade Bistro
+1730.4|951.6|0|Vice Beach|Businesses & Other|Psychic Readings
+1588.2|605.9|0|Vice Beach|Shops|Quick Pawn
+1690.3|473.1|0|Vice Beach|Shops|Quick Stop Convenience Store
+1723.5|841.0|0|Vice Beach|Food & Drink|Ramen Sushi Bar & Hot Meals
+1923.8|525.8|0|Vice Beach|Hotels & Motels|Rice City
+1604.5|1338.4|0|Vice Beach|Businesses & Other|Rimmers
+1792.4|1392.7|0|Vice Beach|Businesses & Other|Rinkydink
+1767.9|659.6|0|Vice Beach|Businesses & Other|Rococo Rich
+1998.7|-64.5|0|Vice Beach|Food & Drink|Romeo Cole
+1942.9|-8.5|0|Vice Beach|Businesses & Other|Rosa Luna
+1570.9|606.8|0|Vice Beach|Services|Royal Hair
+1556.6|1297.4|0|Vice Beach|Businesses & Other|Royals
+1601.7|1362.2|0|Vice Beach|Food & Drink|Rusty Brown's Ring Donuts
+1598.7|1254.1|0|Vice Beach|Businesses & Other|Sage Mango
+1737.2|523.7|0|Vice Beach|Services|Saint Ink Tattoo Studio
+1701.6|1092.9|0|Vice Beach|Services|Salon Celosa Hair & Nail
+1771.0|1370.2|0|Vice Beach|Shops|Sandeep Plaza
+1710.8|-31.5|0|Vice Beach|Businesses & Other|Savoy Faire
+1910.4|372.7|0|Vice Beach|Entertainment & Leisure|Seahorse
+1916.9|452.5|0|Vice Beach|Hotels & Motels|Seashell Hotel
+1770.7|931.1|0|Vice Beach|Food & Drink|Seaway Café
+1946.9|597.9|0|Vice Beach|Food & Drink|Seven Seas Seafood
+1836.2|1188.9|0|Vice Beach|Businesses & Other|ShadeShack
+1717.8|1282.4|0|Vice Beach|Businesses & Other|Shameless Plugs
+1932.3|594.0|0|Vice Beach|Hotels & Motels|Sherman
+1573.1|515.7|0|Vice Beach|Shops|Shoe Box Outlet
+1752.3|695.4|0|Vice Beach|Shops|Shoe Box Outlet
+1769.5|1147.6|0|Vice Beach|Businesses & Other|ShoreFront
+1623.8|258.4|0|Vice Beach|Businesses & Other|Sixth & Harper
+1766.2|878.8|0|Vice Beach|Services|Skin Sin Tattoo
+1757.0|731.8|0|Vice Beach|Businesses & Other|Slice City
+1666.9|1346.2|0|Vice Beach|Shops|Slinger
+1688.2|434.2|0|Vice Beach|Businesses & Other|Smoker's Paradise
+1837.2|1209.1|0|Vice Beach|Businesses & Other|Sneaker Vault
+1833.9|1223.5|0|Vice Beach|Businesses & Other|Steal the Style
+1736.4|443.7|0|Vice Beach|Businesses & Other|Steal the Style
+1926.1|413.5|0|Vice Beach|Hotels & Motels|Sunlite Motel
+1803.7|1393.4|0|Vice Beach|Businesses & Other|Sunsetters
+1554.8|507.4|0|Vice Beach|Food & Drink|Sunshine Coffee
+1728.7|1052.6|0|Vice Beach|Food & Drink|Taco Jonudo Mexican Cafe
+2162.1|-30.3|0|Vice Beach|Businesses & Other|Tamarro
+1985.0|856.2|0|Vice Beach|Hotels & Motels|The Alvaro
+1997.7|1016.8|0|Vice Beach|Food & Drink|The Amalfi
+1707.0|12.9|0|Vice Beach|Businesses & Other|The Anderson
+1957.4|1136.6|0|Vice Beach|Hotels & Motels|The Atoll
+2093.2|1153.5|0|Vice Beach|Food & Drink|The Atoll Bar & Grill
+1924.2|492.5|0|Vice Beach|Food & Drink|The Banana Hole
+1866.5|180.4|0|Vice Beach|Hotels & Motels|The Buckingham
+1930.2|813.9|0|Vice Beach|Businesses & Other|The Calique
+1812.5|1352.3|0|Vice Beach|Transport|The Dock
+1728.7|1058.8|0|Vice Beach|Businesses & Other|The Emerald
+1693.8|211.8|0|Vice Beach|Hotels & Motels|The Garnet Hotel
+1774.7|1046.4|0|Vice Beach|Businesses & Other|The Happy Hippy
+1929.5|539.4|0|Vice Beach|Hotels & Motels|The Neptune
+1726.0|1095.9|0|Vice Beach|Shops|The Prawn Shop
+1770.5|925.2|0|Vice Beach|Shops|The Sandbox Souvenir Shop
+1991.3|878.8|0|Vice Beach|Hotels & Motels|The Shores
+1982.3|838.5|0|Vice Beach|Hotels & Motels|The Snowbird
+1970.2|8.1|0|Vice Beach|Hotels & Motels|The Sumerian Hotel
+1726.4|1140.3|0|Vice Beach|Businesses & Other|Thigh Pit
+1428.5|1233.3|0|Vice Beach|Businesses & Other|Third Eye
+1748.9|577.6|0|Vice Beach|Shops|This / That
+1566.4|134.2|0|Vice Beach|Nature & Landmarks|Timber Key
+1738.2|464.5|0|Vice Beach|Entertainment & Leisure|Tingle Ocean Beach
+1602.2|1234.3|0|Vice Beach|Shops|Tootsie Katz Gift Shop
+1417.4|1274.7|0|Vice Beach|Food & Drink|Torreri Bread
+1729.7|961.7|0|Vice Beach|Businesses & Other|Tortelli's Italian
+1686.3|411.8|0|Vice Beach|Shops|Touch Wood Skate Store
+1602.7|1288.4|0|Vice Beach|Entertainment & Leisure|Trinity Theater
+1737.3|454.6|0|Vice Beach|Businesses & Other|Tropical Detours
+1561.2|616.2|0|Vice Beach|Businesses & Other|Tropical Tan
+1665.7|542.3|0|Vice Beach|Emergency & Government|U.S. National Mail Service
+1724.8|853.7|0|Vice Beach|Businesses & Other|Vapeamin
+1561.2|634.4|0|Vice Beach|Businesses & Other|VC Bartending School
+1766.0|869.0|0|Vice Beach|Shops|VC Gifts
+1727.9|1067.5|0|Vice Beach|Businesses & Other|Vespers
+1356.7|-111.9|0|Vice Beach|Transport|Vice Beach Marina
+1494.9|400.2|0|Vice Beach|Emergency & Government|Vice Beach Police Department
+1730.5|947.0|0|Vice Beach|Services|Vice City Travel & Tours
+1717.8|1271.8|0|Vice Beach|Food & Drink|Vice Fried Chicken
+1774.5|1040.6|0|Vice Beach|Shops|Vice Gifts
+1591.3|538.6|0|Vice Beach|Businesses & Other|Vice Ices
+1588.3|527.9|0|Vice Beach|Services|Vice Ink Tattoos
+1776.1|-147.5|0|Vice Beach|Food & Drink|Vineology Wine Merchants
+1737.4|532.2|0|Vice Beach|Businesses & Other|Visionary Slacks
+1639.3|864.2|0|Vice Beach|Food & Drink|Viva Spanish Cuisine
+1567.2|1231.9|0|Vice Beach|Businesses & Other|Void
+1748.4|619.9|0|Vice Beach|Businesses & Other|Wendy Hart Liberty City
+1666.3|369.1|0|Vice Beach|Businesses & Other|William's Sportswear
+1687.2|481.5|0|Vice Beach|Shops|Wipeout Surf Store
+1772.3|941.7|0|Vice Beach|Businesses & Other|WOFL
+1750.1|594.9|0|Vice Beach|Businesses & Other|X
+1794.8|1099.2|0|Vice Beach|Shops|Yoyo
+1758.8|746.4|0|Vice Beach|Food & Drink|Yuma Taco
+1544.8|502.7|0|Vice Beach|Food & Drink|Zakaya Authentic Japanese Cuisine
+1722.7|836.1|0|Vice Beach|Food & Drink|Zoom Burger
+1878.2|163.0|0|Vice Beach|Businesses & Other|Zun Zún
+1689.0|-148.7|0|Vice Beach|Businesses & Other|Üder Milkén
+1439.1|1662.3|0|Vice Beach|Homes & Apartments|Grand View
+1659.7|1832.6|0|Vice Beach|Hotels & Motels|Hotel Sapphire
+1420.2|1766.1|0|Vice Beach|Services|Ajax Gym
+1446.2|1765.9|0|Vice Beach|Services|Catalyst Realty
+1511.3|1759.3|0|Vice Beach|Shops|Diamond Dawgs
+1929.9|1147.2|0|Vice Beach|Businesses & Other|Doigt d'Or
+1477.1|2099.8|0|Vice Beach|Businesses & Other|Expanse Building
+1494.7|1761.7|0|Vice Beach|Shops|Eye & Dry
+1698.8|1672.9|0|Vice Beach|Shops|Firefly Plaza
+1506.0|1812.0|0|Vice Beach|Shops|Fleeca
+1473.0|1807.5|0|Vice Beach|Businesses & Other|Glazin' Glory
+1463.0|1764.4|0|Vice Beach|Shops|Hobbs Milford
+1795.9|1613.4|0|Vice Beach|Hotels & Motels|Hotel Valetta
+1647.6|1713.6|0|Vice Beach|Services|Injury Attorney
+1562.3|-309.0|0|Vice Beach|Nature & Landmarks|Large Lure
+1629.8|36.8|0|Vice Beach|Services|Lombank
+1432.2|1766.4|0|Vice Beach|Businesses & Other|Lulu
+1495.2|1743.6|0|Vice Beach|Shops|Papasco's
+1816.6|1562.5|0|Vice Beach|Businesses & Other|Paradiso
+1653.3|1704.9|0|Vice Beach|Food & Drink|Piesces Fish Restaurant
+1036.6|2105.6|0|Vice Beach|Emergency & Government|St. Vitus Medical Center
+1408.3|1764.9|0|Vice Beach|Entertainment & Leisure|Washington Beach Welcome Mural
+1821.0|1746.3|0|Vice Beach|Homes & Apartments|101 Atlantic Ave
+1842.3|1763.8|0|Vice Beach|Homes & Apartments|201 Atlantic Ave
+1491.6|2633.3|0|Vice Beach|Homes & Apartments|Aichi
+1964.6|1815.0|0|Vice Beach|Hotels & Motels|Albany Hotel
+1881.5|1752.9|0|Vice Beach|Homes & Apartments|Amphitrite Apartments
+1884.6|1351.5|0|Vice Beach|Food & Drink|Bean Machine
+1541.9|2562.9|0|Vice Beach|Hotels & Motels|Brandy Carmine
+1835.4|1826.3|0|Vice Beach|Nature & Landmarks|Canale Apts
+1828.4|1477.0|0|Vice Beach|Entertainment & Leisure|Crayshaw Park
+1621.9|2511.4|0|Vice Beach|Homes & Apartments|Crimson Palms Condominiums
+1985.1|1361.3|0|Vice Beach|Hotels & Motels|Crystal Beach Club
+1888.2|1299.9|0|Vice Beach|Businesses & Other|Dollar Pills
+1883.2|1372.2|0|Vice Beach|Businesses & Other|Endzone
+1572.3|2226.5|0|Vice Beach|Nature & Landmarks|Fifty Fifty
+1964.6|1865.1|0|Vice Beach|Hotels & Motels|High Tide Hotel
+1888.2|1281.9|0|Vice Beach|Businesses & Other|In Bread
+1763.6|2161.1|0|Vice Beach|Homes & Apartments|Jiā
+1879.0|1935.6|0|Vice Beach|Homes & Apartments|La Vilette
+1979.5|1926.5|0|Vice Beach|Services|Lampedusa
+1673.9|2402.8|0|Vice Beach|Homes & Apartments|Maison Estaque
+1292.0|2739.4|0|Vice Beach|Nature & Landmarks|Neptune Rises
+1529.3|2361.2|0|Vice Beach|Homes & Apartments|Palus Apartments
+2033.9|1436.2|0|Vice Beach|Businesses & Other|Public Restrooms
+1953.5|1283.3|0|Vice Beach|Hotels & Motels|Sachem
+1866.6|1679.4|0|Vice Beach|Homes & Apartments|Seville Tower
+1887.8|1265.7|0|Vice Beach|Businesses & Other|Shoreside Chic
+1801.2|2120.8|0|Vice Beach|Homes & Apartments|The Azure
+1956.4|1223.5|0|Vice Beach|Homes & Apartments|The Edwardian
+1871.2|1804.4|0|Vice Beach|Hotels & Motels|The Egret Hotel
+1722.0|2186.0|0|Vice Beach|Hotels & Motels|The Wash Haus
+1850.6|2053.8|0|Vice Beach|Homes & Apartments|The Zaffre
+1383.1|2579.0|0|Vice Beach|Emergency & Government|Vice Beach Police
+1792|1474|0|Vice Beach|Entertainment & Leisure|Vice Museum of Art
+1830.5|1446.2|0|Vice Beach|Nature & Landmarks|Vice Museum of Art Sculpture
+1409.4|2803.2|0|Vice Beach|Hotels & Motels|Vice Regal Hotel
+1958.1|1590.8|0|Vice Beach|Hotels & Motels|Y Vice City
+1535.9|2085.7|0|Vice Beach|Shops|Caliber Watches & Jewelry
+1540.9|2088.7|0|Vice Beach|Services|Dr. John Shunk M.D. Cosmetic Surgeon
+1530.7|2082.7|0|Vice Beach|Entertainment & Leisure|Void Gallery
+-2147.0|-475.7|0|Vice City|Transport|Allied Air Hangar
+-2682.1|-83.9|0|Vice City|Businesses & Other|Autograph
+-2426.1|-111.4|0|Vice City|Transport|Autograph Flight Support Building
+-2604.3|-74.8|0|Vice City|Transport|Autograph Hangar 1
+-2508.1|-92.2|0|Vice City|Transport|Autograph Hangar 2
+-2896.3|-1325.9|0|Vice City|Transport|Hangars
+-2860.3|-273.3|0|Vice City|Transport|Runway
+-1895.8|-1555.3|0|Vice City|Businesses & Other|Service Gate
+-2881.7|-18.7|0|Vice City|Businesses & Other|VCAR
+-2382.9|-775.3|0|Vice City|Transport|VCIA Control Tower
+-3767.2|-462.0|0|Vice City|Nature & Landmarks|Vice City Sign
+-2525.6|610.2|0|Vice City|Services|Buddy's Auto Scrap
+-1923.0|730.3|0|Vice City|Transport|Docks
+-2243.9|287.8|0|Vice City|Services|Lowballers Customs
+-2447.2|385.5|0|Vice City|Entertainment & Leisure|Merlin's Palace Casino
+-2206.4|668.1|0|Vice City|Transport|Railyard
+-448.6|868.9|0|Vice City|Homes & Apartments|Aida Towers
+-467.1|1145.3|0|Vice City|Homes & Apartments|Archipelago Apartments (N)
+-435.9|1118.3|0|Vice City|Homes & Apartments|Archipelago Apartments (S)
+-517.1|812.3|0|Vice City|Businesses & Other|Cospace
+-396.9|1266.8|0|Vice City|Homes & Apartments|Crescent Apartments
+-398.6|1304.0|0|Vice City|Food & Drink|Filo Kitchen
+-513.9|724.4|0|Vice City|Entertainment & Leisure|Galina Ballet Opera House
+-307.5|950.7|0|Vice City|Homes & Apartments|Gemini Tower
+-381.8|717.3|0|Vice City|Entertainment & Leisure|Genesis Harlan Concert Hall
+-416.7|1334.3|0|Vice City|Businesses & Other|Ortega Architects
+-464.9|687.4|0|Vice City|Nature & Landmarks|Palaestra Tower
+-242.5|687.0|0|Vice City|Entertainment & Leisure|Panos Plaza
+-390.0|1066.8|0|Vice City|Entertainment & Leisure|The Shore Club
+-290.1|833.8|0|Vice City|Hotels & Motels|The Sumerian
+-399.9|1254.8|0|Vice City|Shops|Uncle Jack's Liquor
+-428.4|1636.1|0|Vice City|Shops|247 Supermarket
+-391.4|1622.1|0|Vice City|Businesses & Other|Al Dentes
+-446.7|1604.0|0|Vice City|Hotels & Motels|Allure Resort Services
+-411.1|1639.7|0|Vice City|Food & Drink|Bean Machine
+-624.2|718.1|0|Vice City|Homes & Apartments|Big House
+-358.5|1571.4|0|Vice City|Shops|Bruiser? Skate Shop
+-634.4|1294.9|0|Vice City|Businesses & Other|Cappo Appliances
+-827.6|932.6|0|Vice City|Businesses & Other|Carnicero
+-639.4|1490.0|0|Vice City|Businesses & Other|Going Spare
+-705.1|778.2|0|Vice City|Emergency & Government|J.C. Anglin United States Courthouse
+-363.6|1560.6|0|Vice City|Shops|Josefina
+-671.1|1372.1|0|Vice City|Industrial & Utilities|Kirkwood Distribution
+-670.3|1347.1|0|Vice City|Industrial & Utilities|Kirkwood Distribution
+-658.9|1209.7|0|Vice City|Shops|Liquor Store
+-648.3|664.6|0|Vice City|Hotels & Motels|Marbelle Hotel
+-699.8|717.5|0|Vice City|Entertainment & Leisure|Melody Theater
+-699.2|991.5|0|Vice City|Transport|Metro Station
+-612.5|1033.6|0|Vice City|Food & Drink|Neveah's Bakery & Cafe
+-494.7|1541.5|0|Vice City|Services|Nirvana Spa
+-498.2|1520.1|0|Vice City|Hotels & Motels|Ozius Hotel
+-370.3|1549.4|0|Vice City|Shops|Perkins Deli
+-440.1|1521.2|0|Vice City|Nature & Landmarks|Pfister Design
+-870.0|972.5|0|Vice City|Shops|Rideout Customs
+-661.6|1431.1|0|Vice City|Businesses & Other|Shunters
+-561.9|1467.3|0|Vice City|Shops|Status Auto Imports
+-829.6|963.3|0|Vice City|Food & Drink|The Flamingrill
+-660|1162.5|0|Vice City|Shops|Vice City Pawn
+-424.0|1593.3|0|Vice City|Shops|Vice City Shopping Plaza
+-659.8|1273.5|0|Vice City|Businesses & Other|What's Cooking
+-223.3|2211.6|0|Vice City|Businesses & Other|Aiongold
+-246.0|2318.5|0|Vice City|Businesses & Other|Andrius
+-184.2|2268.8|0|Vice City|Businesses & Other|Anna Ackles
+-341.1|2110.8|0|Vice City|Businesses & Other|Bargueño
+-194.1|2121.4|0|Vice City|Businesses & Other|Blaguers
+-284.5|2229.6|0|Vice City|Businesses & Other|Blanc & Giroud
+-261.0|2171.4|0|Vice City|Businesses & Other|Brandwagon
+-236.0|2066.2|0|Vice City|Businesses & Other|Broker
+-325.3|2225.4|0|Vice City|Businesses & Other|Bull
+-275.8|2303.4|0|Vice City|Businesses & Other|Ca Ca
+-210.2|2234.8|0|Vice City|Shops|Callus Footwear
+-284.5|2183.7|0|Vice City|Food & Drink|Cazzotto Espresso Bar
+-216.8|2321.7|0|Vice City|Businesses & Other|Cimicino
+-170.2|2118.5|0|Vice City|Businesses & Other|Coil
+-323.2|2309.7|0|Vice City|Businesses & Other|Coiro
+-320.0|2169.0|0|Vice City|Shops|Creative Market
+-173.8|2160.0|0|Vice City|Businesses & Other|Crespi Italia
+-212.6|2201.1|0|Vice City|Businesses & Other|Crowex
+-322.0|2253.4|0|Vice City|Businesses & Other|de Koch
+-178.2|2068.4|0|Vice City|Businesses & Other|Del Perro
+-188.2|2236.1|0|Vice City|Businesses & Other|Didiersachs
+-132.2|2130.0|0|Vice City|Businesses & Other|Dimlit Designer Lighting
+-228.8|2039.4|0|Vice City|Nature & Landmarks|Doodlesack Graphic Design
+-385.6|2175.0|0|Vice City|Businesses & Other|Effete
+-346.3|2223.7|0|Vice City|Shops|Enema
+-424.9|2174.7|0|Vice City|Entertainment & Leisure|Etna Gallery
+-189.0|2319.3|0|Vice City|Businesses & Other|Eve Tanner
+-355.0|2061.9|0|Vice City|Entertainment & Leisure|Fake Tunnel Mural
+-244.9|2211.5|0|Vice City|Shops|Ferruccio Tucci
+-328.9|2116.4|0|Vice City|Businesses & Other|Floozi
+-225.7|2234.1|0|Vice City|Businesses & Other|Flying Bravo
+-336.2|2224.1|0|Vice City|Shops|Fufu
+-234.0|2210.4|0|Vice City|Businesses & Other|Gaulle
+-115.1|2025.8|0|Vice City|Nature & Landmarks|Gimme All Your Oil
+-300.7|2228.2|0|Vice City|Businesses & Other|Guido Zenitalia
+-199.7|2322.4|0|Vice City|Businesses & Other|Gussét
+-153.7|2309.9|0|Vice City|Businesses & Other|Hello Vice City
+-264.1|2032.5|0|Vice City|Businesses & Other|Hivemind Behavioral Center
+-384.5|2127.3|0|Vice City|Businesses & Other|Immaginazione Customized Italian Interiors
+-148.5|2274.6|0|Vice City|Businesses & Other|Imogen's Whisper
+-235.4|2033.8|0|Vice City|Homes & Apartments|In House
+-388.0|2201.7|0|Vice City|Homes & Apartments|Infinity Tower
+-125.6|2181.6|0|Vice City|Businesses & Other|Irradiate
+-210.2|2265.4|0|Vice City|Businesses & Other|Judith Mantovani
+-135.8|2201.8|0|Vice City|Shops|Kanu Kanu Furniture
+-296.8|2256.7|0|Vice City|Businesses & Other|Kronos
+-270.3|2230.4|0|Vice City|Businesses & Other|Le Chien
+-156.8|2325.6|0|Vice City|Businesses & Other|Mangia Italian Dining
+-337.6|2082.6|0|Vice City|Businesses & Other|Mezzasega
+-377.1|2104.2|0|Vice City|Businesses & Other|Moretti Homes
+-202.9|2158.1|0|Vice City|Nature & Landmarks|Mural
+-352.8|2304.3|0|Vice City|Businesses & Other|Naxos
+-240.2|2172.3|0|Vice City|Shops|Nola
+-136.9|2213.7|0|Vice City|Businesses & Other|Novella
+-118.9|2075.6|0|Vice City|Businesses & Other|Palazzo
+-331.9|2252.3|0|Vice City|Businesses & Other|Pendulus
+-309.8|2255.8|0|Vice City|Businesses & Other|Perseus
+-115.2|2103.6|0|Vice City|Shops|Porcelain Boutique Bathrooms
+-286.0|2259.5|0|Vice City|Businesses & Other|Quincy Biro
+-295.1|2307.7|0|Vice City|Businesses & Other|Rimmers
+-246.4|2066.0|0|Vice City|Businesses & Other|Ripley
+-226.2|2271.5|0|Vice City|Businesses & Other|Rossi
+-342.1|2251.6|0|Vice City|Shops|Roval
+-256.7|2066.3|0|Vice City|Businesses & Other|Sand Castle
+-348.9|2212.7|0|Vice City|Businesses & Other|Sebastian Dix
+-179.8|2236.5|0|Vice City|Businesses & Other|Sessanta Nove
+-331.8|2308.9|0|Vice City|Food & Drink|Sipster
+-263.6|2074.3|0|Vice City|Businesses & Other|Slab
+-339.3|2093.7|0|Vice City|Businesses & Other|Slinger
+-40.0|2019.9|0|Vice City|Entertainment & Leisure|State Gallery
+-155.7|2347.3|0|Vice City|Shops|Süperfluous Store
+-236.1|2320.1|0|Vice City|Shops|This / That
+-198.1|2235.5|0|Vice City|Businesses & Other|Tim Vapid
+-207.6|2322.8|0|Vice City|Businesses & Other|TSLC
+-246.2|2228.7|0|Vice City|Industrial & Utilities|Têtes à Claques
+-236.5|2117.8|0|Vice City|Emergency & Government|U.S. National Mail Service
+-249.9|2265.9|0|Vice City|Industrial & Utilities|Ushero
+-352.4|2254.9|0|Vice City|Businesses & Other|Val-de-Grace
+-276.1|2260.3|0|Vice City|Businesses & Other|Vangelico
+-427.8|2121.4|0|Vice City|Services|Vice Decor District Optometrist
+-284.8|2307.0|0|Vice City|Food & Drink|Vice Fine Art
+-193.9|2030.3|0|Vice City|Entertainment & Leisure|Vice Noveltease
+-293.8|2102.5|0|Vice City|Businesses & Other|Vontasha Cherie
+-312.0|2307.4|0|Vice City|Businesses & Other|Wags to Riches
+-338.4|2088.0|0|Vice City|Businesses & Other|Wendy Hart Liberty City
+-380.9|2092.0|0|Vice City|Businesses & Other|Williams + Whittaker
+-249.1|2172.5|0|Vice City|Businesses & Other|Winfrey Castiglione
+-256.7|2318.4|0|Vice City|Food & Drink|WYWH Craft and Bakery
+-157.2|2080.6|0|Vice City|Businesses & Other|Yeti
+-220.5|2191.5|0|Vice City|Businesses & Other|Île de Stylo
+-561.4|123.0|0|Vice City|Homes & Apartments|Arcadia Towers (N)
+-620.7|78.6|0|Vice City|Homes & Apartments|Arcadia Towers (S)
+-660.2|-601.9|0|Vice City|Homes & Apartments|bam1 Condominiums
+-568.9|-174.8|0|Vice City|Shops|Bartons Department Store
+-475.8|316.0|0|Vice City|Hotels & Motels|Break Inn
+-851.0|-115.5|0|Vice City|Businesses & Other|CBA Independent
+-488.6|-84.4|0|Vice City|Hotels & Motels|Chariot Empire Suites
+-895.5|57.1|0|Vice City|Emergency & Government|Charles J. Trowell Center
+-271.8|-500.7|0|Vice City|Hotels & Motels|Clarissa Hotel
+-458.5|-340.2|0|Vice City|Shops|Copyshop
+-524.8|-339.2|0|Vice City|Businesses & Other|Diangelo
+-626.0|353.3|0|Vice City|Transport|Downtown Metro Station
+-696.1|-164.2|0|Vice City|Homes & Apartments|Driscoll Tower
+-418.8|-619.3|0|Vice City|Homes & Apartments|Eclipse House
+-912.9|-247.6|0|Vice City|Transport|Excavator Parking Lot
+-652.6|-614.5|0|Vice City|Businesses & Other|Guilty
+-823.0|-664.7|0|Vice City|Hotels & Motels|Hamlet Renaissance
+-886.3|313.3|0|Vice City|Emergency & Government|Harrelson Building
+-801.1|-433.7|0|Vice City|Homes & Apartments|Heath Tower
+-744.0|264.3|0|Vice City|Emergency & Government|Kensinger Tower
+-525.8|-292.9|0|Vice City|Services|Leonida National Bank
+-469.4|-242.3|0|Vice City|Nature & Landmarks|Leonida Point
+-870.8|-630.5|0|Vice City|Businesses & Other|Lexicon Center
+-887.3|-138.1|0|Vice City|Services|Limit HQ
+-537.5|198.2|0|Vice City|Services|Lucretia Law Group
+-515.3|-470.2|0|Vice City|Food & Drink|Mammacita's
+-470.3|-303.3|0|Vice City|Homes & Apartments|Megamundo
+-519.3|-4.4|0|Vice City|Transport|Metro Station
+-850.8|-538.2|0|Vice City|Homes & Apartments|Moon
+-474.7|-167.7|0|Vice City|Shops|New Quay Plaza
+-679.5|482.7|0|Vice City|Entertainment & Leisure|NINE1NINE
+-491.2|-475.3|0|Vice City|Businesses & Other|Piker Financial Center
+-640.3|-458.5|0|Vice City|Businesses & Other|PJ Putlin Baron
+-572.6|-560.3|0|Vice City|Hotels & Motels|Rico Huxley Hotels
+-506.8|-489.3|0|Vice City|Food & Drink|Roasters Coffee Cafe
+-398.9|-513.5|0|Vice City|Businesses & Other|ShoreFront
+-459.1|-218.1|0|Vice City|Businesses & Other|Spicy Mermaid
+-547|-25.1|0|Vice City|Businesses & Other|Suburban
+-649.1|-111.8|0|Vice City|Shops|Sun International Mall
+-911.2|137.9|0|Vice City|Businesses & Other|The Edgy Veggie
+-468.8|-339.4|0|Vice City|Businesses & Other|The Grain of Truth
+-774.3|467.3|0|Vice City|Entertainment & Leisure|The Vault
+-557.2|768.6|0|Vice City|Transport|Vice City Arts Center Metro Station
+-1012.5|1421.7|0|Vice City|Shops|Aline's Thrift Store
+-989.3|1405.1|0|Vice City|Businesses & Other|Auntie's Place
+-1129.6|1199.3|0|Vice City|Shops|Auto Shop
+-1010.9|1363.4|0|Vice City|Services|Barbers Cut & Shave
+-1097.6|1202.8|0|Vice City|Shops|Blessed Food Market
+-1046.6|1603.3|0|Vice City|Food & Drink|Calypso's Crab House
+-952.2|1554.2|0|Vice City|Shops|Conch King
+-1303.6|1183.7|0|Vice City|Shops|Defeeted-Fashion Boutik
+-1125.5|1266.4|0|Vice City|Shops|Emmanuel's Auto Body Shop
+-782.7|1739.7|0|Vice City|Emergency & Government|Fire Station
+-843.4|1712.6|0|Vice City|Businesses & Other|Fwo A Botanica
+-1171.4|1176.2|0|Vice City|Shops|Jenniflore Bags-La Perle Coin Laundry
+-941.8|1545|0|Vice City|Shops|Jeudy's Food Depot
+-879.2|1678.7|0|Vice City|Services|Junior's Storage & Shipping
+-1060.4|1382.6|0|Vice City|Shops|Keekah's Furniture Store
+-1249.2|1228.7|0|Vice City|Businesses & Other|Kerven's Building & Home Supply
+-1264.1|1172.9|0|Vice City|Food & Drink|Leon's Wholesale Shoes-???-Keziah's Beauty Salon-Darnell's-Chez Lovelie Restaurant
+-1060.8|1420.9|0|Vice City|Shops|Lokal Market
+-1212.6|1177.5|0|Vice City|Shops|Marie Jewelry Shop
+-1077.3|1239.7|0|Vice City|Shops|Meli Melo Mini Market
+-1058.7|1401.9|0|Vice City|Shops|Oma Ponya Tattoo-Matheo's Jewelry-Variety Store
+-1079.1|1264.2|0|Vice City|Shops|Palmis Liquor
+-1011.0|1373.7|0|Vice City|Services|Patrice Legal Service
+-1077.5|1136.8|0|Vice City|Shops|Peterson's Autoshop
+-1010.8|1355.7|0|Vice City|Shops|Prince Mini Market
+-959.2|1216.9|0|Vice City|Businesses & Other|RES TRADE PAINT
+-1066.4|1354.1|0|Vice City|Food & Drink|Restaurant Anel & Farah Market
+-999.4|1311.6|0|Vice City|Services|Ricardo's Tires
+-1126.5|1220.9|0|Vice City|Shops|Ronald's Auto Repair & Body Shop
+-616.7|1916.3|0|Vice City|Shops|Ruth & Tamar's Market-Ewo A Botanica
+-1031.8|1225.2|0|Vice City|Services|Saul's Transmission Specialist
+-1054.3|1165.7|0|Vice City|Shops|Simon's Tires
+-1067.1|1336.9|0|Vice City|Shops|Ti Bibliyotek Bookstore
+-1009.1|1347.9|0|Vice City|Shops|Tropical Thrift
+-1007.1|1496.9|0|Vice City|Shops|Vetiver Minimarket
+-1112.2|1176.9|0|Vice City|Shops|Vice City 99c Store
+-1042.2|1190.2|0|Vice City|Services|Victor's Autocare
+-939.7|1268.1|0|Vice City|Food & Drink|Vivaneau Seafood
+-1079.4|1226.4|0|Vice City|Businesses & Other|Woz Kayen Botanica
+-1119.1|1320.3|0|Vice City|Shops|Zenon's Pawn Shop
+-1021.1|1272.7|0|Vice City|Shops|Ziggy's Auto Body Shop
+-1233.5|216.5|0|Vice City|Food & Drink|Ajeja's Cafe
+-1216.5|89.0|0|Vice City|Services|Backyard Barbers
+-1220.3|-4.4|0|Vice City|Food & Drink|Café Coyote
+-1163.5|110.7|0|Vice City|Entertainment & Leisure|Calle Creativa
+-1131.9|-39.2|0|Vice City|Businesses & Other|El Gabeto Center
+-1182.2|118.3|0|Vice City|Businesses & Other|El Gato
+-1144.3|214.2|0|Vice City|Homes & Apartments|El Lado Soleado Condominiums
+-1182.7|102.8|0|Vice City|Shops|El Lienzo Art Supplies
+-1166.9|16.9|0|Vice City|Businesses & Other|El Rincón Notorio
+-1164.0|-119.0|0|Vice City|Services|Euroform Automotive
+-1207.8|-41.7|0|Vice City|Shops|Farmacia
+-1216.1|24.2|0|Vice City|Businesses & Other|La Vaca Sabrush
+-1017.0|148.7|0|Vice City|Food & Drink|Las Palomas Restaurant
+-1219.3|14.9|0|Vice City|Shops|Little Cuba Souvenir Shop
+-1216.1|148.1|0|Vice City|Businesses & Other|Little Cuba Visitors Center
+-1214.6|36.1|0|Vice City|Entertainment & Leisure|Matador Park
+-1210.2|-128.5|0|Vice City|Services|Riverbank
+-1216.6|97.4|0|Vice City|Businesses & Other|Sliders & Sneakers
+-1182.5|107.3|0|Vice City|Services|Solana Beauty Salon
+-1225.6|65.5|0|Vice City|Entertainment & Leisure|Spire Theatre
+-1182.5|63.8|0|Vice City|Businesses & Other|The Bandana
+-1216.5|105.5|0|Vice City|Food & Drink|Yuma's Restaurant
+-1705.4|-816.8|0|Vice City|Hotels & Motels|Banner Hotel & Spa
+-1575.5|-653.0|0|Vice City|Transport|Bus Parking Lot
+-505.7|-675.1|0|Vice City|Transport|Catalan Boulevard Bridge
+-1725.7|-1687.4|0|Vice City|Nature & Landmarks|Elysian Creek
+-1325.4|712.8|0|Vice City|Homes & Apartments|Parlor Apartments Rockridge
+-1363.1|-2404.9|0|Vice City|Nature & Landmarks|Pavo Canal
+284.7|246.5|0|Vice City|Transport|Port Vice City Tunnel
+-284.1|158.7|0|Vice City|Shops|Shoreline Market
+-3935.8|-360.5|0|Vice City|Nature & Landmarks|Three Toe Lake
+-1216.5|82.4|0|Vice City|Shops|Vape & Smoke Shop
+-1265.6|-224.0|0|Vice City|Nature & Landmarks|Vice City River
+-1753.8|-506.5|0|Vice City|Hotels & Motels|X Hotel
+-1737.0|-461.0|0|Vice City|Hotels & Motels|X Hotel Parking Lot
+-1193.9|-1742.1|0|Vice City|Services|Au Courant Unisex Hair Salon
+-1102.0|-1600.0|0|Vice City|Homes & Apartments|Bayview Apartments
+-844.1|-2069.7|0|Vice City|Food & Drink|Bull & Buck Steakhouse
+-1187.6|-1752.6|0|Vice City|Food & Drink|Convincing Korean BBQ
+-1199.1|-1692.4|0|Vice City|Businesses & Other|Dark & Stormy
+-1204.2|-1723.5|0|Vice City|Shops|Donovan Banks & Co.
+-1253.4|-1506.0|0|Vice City|Transport|Metro Station
+-1360.1|-2172.7|0|Vice City|Homes & Apartments|Peacock Bay Luxury Condominiums
+-1317.6|-1910.5|0|Vice City|Food & Drink|Pompano Bistro
+-958.5|-2187.7|0|Vice City|Emergency & Government|Vice City Hall
+-1026.4|-2676.2|0|Vice City|Homes & Apartments|Gil Reynold's Residence
+511.3|-649.4|0|Vice City|Transport|Tunnel Entrance
+-1202.9|1120.2|0|Vice City|Services|Andre's Auto Repairs
+-1260.4|1118.0|0|Vice City|Shops|Aniela Fashions
+-1083.7|796.6|0|Vice City|Services|Bailey's Bail Bonds
+-1376.9|782.4|0|Vice City|Food & Drink|Bite
+-1378.7|795.6|0|Vice City|Shops|Bump & Grind
+-1356.8|784.5|0|Vice City|Shops|Cipher Mall
+-1359.7|801.6|0|Vice City|Shops|Core Software
+-1248.6|1003.8|0|Vice City|Food & Drink|Cornerback Sports Bar & Grill
+-1275.2|1052.0|0|Vice City|Food & Drink|Dannel Bakery & Cafe-Lisette's Food Store
+-1390.4|835.8|0|Vice City|Shops|Diaz Dollar Store-J&M Multi Services-Liquor
+-1217.0|1053.1|0|Vice City|Shops|Discount Pharmacy
+-1084.7|1027.2|0|Vice City|Businesses & Other|Double Cross Rehabilitation Center
+-1257.4|627.1|0|Vice City|Businesses & Other|Drift Auto Parts
+-1126.4|1116.5|0|Vice City|Services|Duke's Iron Boxing Gym
+-1100.8|724.0|0|Vice City|Services|Emilio's Auto Center
+-1219.5|1117.8|0|Vice City|Shops|Fabiola's
+-1605.6|1038.3|0|Vice City|Entertainment & Leisure|Fleeca Field
+-1531.5|1178.1|0|Vice City|Transport|Fleeca Field Metro Station
+-1393.0|1082.2|0|Vice City|Transport|Fleeca Field Parking Garage
+-1242.1|630.9|0|Vice City|Services|Fuentes Travel
+-1290.6|603.0|0|Vice City|Emergency & Government|Go Postal
+-1216.5|678.0|0|Vice City|Services|Grasshook Tattoo
+-1370.9|802.4|0|Vice City|Shops|Harmon & Fenix
+-1504.7|890.8|0|Vice City|Emergency & Government|Harper Simmons Legal Services
+-1182.4|1121.5|0|Vice City|Food & Drink|Hookah Lounge-Cell Center-Tattoo-Money Shift
+-1154.9|1015.4|0|Vice City|Businesses & Other|Joyeria Empenos
+-1208.2|685.9|0|Vice City|Food & Drink|La Madre Cafeteria
+-1312.0|918.9|0|Vice City|Food & Drink|Lou's Restaurant
+-1165.6|1123.9|0|Vice City|Businesses & Other|Paraiso de los Jugos
+-1165.4|1108.0|0|Vice City|Shops|Pawn Shop White Sand Jewelry
+-1339.0|521.7|0|Vice City|Businesses & Other|Peewees
+-1197.5|1065.3|0|Vice City|Businesses & Other|quokka
+-1409.0|833.8|0|Vice City|Businesses & Other|Rewind Video
+-1385.8|740.2|0|Vice City|Emergency & Government|Rockridge Blood Center
+-1109.6|1121.8|0|Vice City|Businesses & Other|Shoot-Out Recording Studio
+-1347.4|801.4|0|Vice City|Shops|ShoreFront
+-1276.8|1119.8|0|Vice City|Businesses & Other|Sunrise
+-1133.7|736.6|0|Vice City|Businesses & Other|Superior Auto Parts
+-1190.2|989.5|0|Vice City|Shops|Synergy Plaza
+-1292.9|911.9|0|Vice City|Industrial & Utilities|The All American Thrift Store
+-1260.7|1057.7|0|Vice City|Food & Drink|The Juice Jam-El Chavalo
+-1246.9|971.0|0|Vice City|Businesses & Other|Ticket Time
+-1420.4|589.7|0|Vice City|Industrial & Utilities|Vanaro Shipping Terminal
+-1237.9|601.9|0|Vice City|Shops|VCA Motorsports
+-1323.0|636.9|0|Vice City|Homes & Apartments|Venture Apartments
+-1245.8|1116.9|0|Vice City|Shops|Vice Business Solutions
+-1278.5|913.6|0|Vice City|Businesses & Other|Vice City Community Arts Project
+-1252.1|641.9|0|Vice City|Shops|Vice City Gun & Pawn
+-1151.9|1003.9|0|Vice City|Services|Video Forever
+-1176.5|1070.5|0|Vice City|Emergency & Government|Wellbeing Medical Center
+-1305.1|993.9|0|Vice City|Gas Stations|Xero Gas Station
+-1153.8|1010.1|0|Vice City|Shops|Zeke's Gadgets
+-1680.1|-695.5|0|Vice City|Transport|Banner Parking Garage
+-1260.5|-747.1|0|Vice City|Services|Betsy's Laundry Service
+-1922.5|29.7|0|Vice City|Hotels & Motels|Break Inn
+-1400.2|-1107.5|0|Vice City|Transport|Car Park
+-1382.8|-990.0|0|Vice City|Businesses & Other|Church
+-1550.5|98.8|0|Vice City|Emergency & Government|City of Vice Fire Rescue Station
+-1490.0|-1325.3|0|Vice City|Shops|Coconut Thrift Store
+-2108.2|4.0|0|Vice City|Hotels & Motels|Congress Inn
+-1510.8|154.6|0|Vice City|Industrial & Utilities|DJB Shipyard
+-1565.0|-90.6|0|Vice City|Shops|Food Mart
+-1609.9|-994.3|0|Vice City|Businesses & Other|G. Hanson
+-1284.2|-883.0|0|Vice City|Businesses & Other|Lucky Plucker
+-2212.0|141.0|0|Vice City|Transport|Metro Mover Station
+-1357.6|-685.7|0|Vice City|Businesses & Other|Partytown USA
+-1448.1|-606.2|0|Vice City|Shops|Pawn Shop
+-1762.3|101.4|0|Vice City|Entertainment & Leisure|Ride & Glide
+-1713.2|-104.9|0|Vice City|Services|Superior Rent-A-Car
+-1555.4|-291.0|0|Vice City|Transport|VCIA Metro Mover Station
+-1531.3|-238.9|0|Vice City|Transport|VCIA Metro Station
+-1506.5|-222.6|0|Vice City|Transport|VCIA Train Station
+-1275.3|-712.8|0|Vice City|Shops|Vice City Megamart
+-1558.4|-65.3|0|Vice City|Gas Stations|Xero Gas Station
+23.7|128.0|0|Vice City|Entertainment & Leisure|Dock Ring
+-306.9|451.0|0|Vice City|Entertainment & Leisure|Sahara Arena
+-106.1|-9.6|0|Vice City|Entertainment & Leisure|V-Rock Café
+-132.5|153.5|0|Vice City|Transport|Vice City Marina
+-1679.7|-2092.4|0|Vice City|Shops|A1 Fashions
+-1716.5|-2289.4|0|Vice City|Emergency & Government|Brooks Health Care
+-1968.5|-1929.3|0|Vice City|Services|Cash For Scrap Scrapyard
+-1762.9|-2514.4|0|Vice City|Food & Drink|Chacey's
+-1921.9|-1982.9|0|Vice City|Businesses & Other|Church
+-1828.7|-2443.2|0|Vice City|Shops|Gator Plaza
+-1953.1|-2581.5|0|Vice City|Shops|Gator Plaza Sign
+-1963.6|-2256.1|0|Vice City|Businesses & Other|Juicy Joes
+-1685.2|-2099.9|0|Vice City|Shops|Mami's Grocery Market
+-1631.7|-1750.6|0|Vice City|Shops|Marlin Motors
+-2037.1|-2207.7|0|Vice City|Businesses & Other|Mattress Madness
+-1652.2|-2373.1|0|Vice City|Food & Drink|Peewees
+-1714.1|-1826.0|0|Vice City|Shops|PTT YOUNGIN$ Illegal Goods Store
+-2021.8|-2055.0|0|Vice City|Industrial & Utilities|Schlott Construction
+-1943.6|-2482.6|0|Vice City|Businesses & Other|Spender's
+-1662.5|-2085.6|0|Vice City|Shops|Strip Mall
+-1606.4|-1873.5|0|Vice City|Shops|Ubermacht Dealership
+-1987.5|-2339.1|0|Vice City|Shops|Vapid Dealership
+-1558.5|-1630.9|0|Vice City|Shops|Wholesale Furniture Outlet
+-2099.1|-2004.0|0|Vice City|Emergency & Government|WLC Community Centre
+-480.2|1716.8|0|Vice City|Shops|Archez
+-343.8|1894.8|0|Vice City|Shops|Arrest Records
+-349.8|1776.9|0|Vice City|Shops|Bao Hound
+-338.1|1907.3|0|Vice City|Businesses & Other|Behind Bars
+-356.4|1839.0|0|Vice City|Shops|Block Books
+-369.9|1742.9|0|Vice City|Businesses & Other|Bohemia
+-288.4|1966.9|0|Vice City|Businesses & Other|Creps Inc.
+-419.1|1723.0|0|Vice City|Businesses & Other|Deadzombie
+-378.6|1839.6|0|Vice City|Services|Electric Fang Tattoo
+-425.6|1709.5|0|Vice City|Businesses & Other|Evoke
+-348.8|1715.8|0|Vice City|Food & Drink|Fresco
+-436.6|1695.7|0|Vice City|Shops|Glamour Clothing
+-339.2|1901.4|0|Vice City|Businesses & Other|Hurricane
+-270.1|1831.6|0|Vice City|Shops|Iron & Oak
+-356.4|1881.6|0|Vice City|Businesses & Other|Lârss & Elbö
+-468.9|1709.6|0|Vice City|Shops|Marco Wholesale Footwear
+-359.2|1657.6|0|Vice City|Food & Drink|Meltdown Grilled Cheese
+-333.9|1923.8|0|Vice City|Businesses & Other|Palate Events Catering
+-367.6|1839.7|0|Vice City|Entertainment & Leisure|Redford Gallery
+-337.7|1914.4|0|Vice City|Food & Drink|Rosa's Cocktail Bar
+-387.3|1722.0|0|Vice City|Businesses & Other|Rulo
+-309.5|1838.5|0|Vice City|Food & Drink|Spiral Cafe
+-343.3|1770.6|0|Vice City|Shops|Stock 305
+-241.5|1953.8|0|Vice City|Services|Stockyard Speedshop
+-294.6|1757.8|0|Vice City|Businesses & Other|Stockyard Walls
+-386.3|1840.0|0|Vice City|Entertainment & Leisure|The Hub Gallery
+-283.5|1743.1|0|Vice City|Businesses & Other|The Stockyard Collective
+-381.0|1669.1|0|Vice City|Shops|Vice Vinyl
+-348.7|1654.9|0|Vice City|Businesses & Other|Wonderland
+-650.2|-804.1|0|Vice City|Homes & Apartments|Aurum Condominiums
+-1039.1|-963.4|0|Vice City|Businesses & Other|Basix
+-812.7|-899.8|0|Vice City|Businesses & Other|Bed Head
+-902.3|-1060.0|0|Vice City|Food & Drink|Cafe Carraway
+-934.4|-1169.4|0|Vice City|Food & Drink|Cafe Sorrento
+-674.5|-791.6|0|Vice City|Food & Drink|Café Figaroa
+-1194.2|-1410.4|0|Vice City|Homes & Apartments|Eternity Apartments
+-981.7|-1321.8|0|Vice City|Businesses & Other|Extremadura
+-628.7|-929.9|0|Vice City|Shops|Fenestra Plaza
+-803.4|-1218.1|0|Vice City|Transport|Fircroft Capital Garage
+-945.5|-1088.0|0|Vice City|Services|Fleeca
+-1073.8|-1358.0|0|Vice City|Food & Drink|Full Plate Brasserie
+-1060.5|-1312.5|0|Vice City|Hotels & Motels|Grand Majestic Aparthotel
+-955.1|-1510.5|0|Vice City|Emergency & Government|Harrison B. Copeland Community Center
+-1013.0|-887.2|0|Vice City|Businesses & Other|Hobbs Milford
+-1000.9|-1383.6|0|Vice City|Businesses & Other|International Online Unlimited
+-1111.8|-1461.7|0|Vice City|Services|Lombank
+-862.3|-511.1|0|Vice City|Businesses & Other|Mending Touch
+-825.8|-811.2|0|Vice City|Transport|Metro Station
+-901.9|-1089.2|0|Vice City|Food & Drink|Mezzasega Espresso
+-1176.5|-1441.7|0|Vice City|Businesses & Other|Mugaku
+-867.3|-812.3|0|Vice City|Homes & Apartments|Neo Paloma Apartments
+-841.5|-983.8|0|Vice City|Food & Drink|Neptune Garden Restaurant
+-837.9|-1298.1|0|Vice City|Hotels & Motels|One Stracathro Tower
+-880.9|-1305.6|0|Vice City|Hotels & Motels|Opium Nights Hotel
+-757.9|-1257.9|0|Vice City|Hotels & Motels|Penny Haus
+-755.3|-876.6|0|Vice City|Nature & Landmarks|Pixel Fountain
+-919.0|-1040.0|0|Vice City|Shops|Plush
+-912.0|-1017.0|0|Vice City|Shops|Podium Sports
+-797.6|-1125.9|0|Vice City|Businesses & Other|Sahara
+-848.6|-892.3|0|Vice City|Businesses & Other|Saul's Dry Cleaning
+-558.7|-865.5|0|Vice City|Emergency & Government|Shaw Community Hall
+-886.6|-1033.8|0|Vice City|Shops|Slinger
+-640.2|-775.5|0|Vice City|Businesses & Other|Slippery Tipple
+-918.5|-1067.9|0|Vice City|Food & Drink|Tasty Temaki
+-681.9|-839.8|0|Vice City|Shops|Tech Point
+-962.1|-841.0|0|Vice City|Nature & Landmarks|Temple Parks Offices
+-913.8|-1517.3|0|Vice City|Businesses & Other|Tequesta Community Outreach Project
+-833.1|-1465.0|0|Vice City|Businesses & Other|Tequesta East
+-732.7|-779.1|0|Vice City|Nature & Landmarks|Tequesta on the Water
+-898.5|-1213.7|0|Vice City|Transport|Tequesta Station
+-466.3|-824.1|0|Vice City|Hotels & Motels|Tequesta Tides Hotel & Spa
+-841.6|-1545.7|0|Vice City|Homes & Apartments|The Borough Condominiums
+-850.8|-513.3|0|Vice City|Entertainment & Leisure|The Moorhouse Gallery
+-567.8|-728.7|0|Vice City|Businesses & Other|The Place
+-1152.9|-928.5|0|Vice City|Hotels & Motels|Velvet Palm Executive Motel
+-1252.6|-1412.4|0|Vice City|Emergency & Government|Vice City Police Department
+-858.6|-935.0|0|Vice City|Businesses & Other|Vice Framers
+-1039.9|-1009.0|0|Vice City|Homes & Apartments|Vice Seven Condominiums
+-1015.7|-999.7|0|Vice City|Services|Vice Seven Condominiums Gym
+-459.8|-1097.4|0|Vice City|Transport|Tequesta Retreat Bridge
+-352.3|-1302.5|0|Vice City|Entertainment & Leisure|Tequesta Retreat Park

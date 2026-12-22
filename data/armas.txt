@@ -1,0 +1,130 @@
+63701876|0|Duke 1922
+29EB8AE0|0|Fairview Kalinga .50
+362C337E|0|Girardi ES9
+B46F4EFE|0|Girardi ES18
+5875B5DC|0|Klose K17
+58A6DAA2|0|Klose K17 MCD
+9FCAD864|0|Schlamm DRX
+A0F6D6A7|0|Scorpio Nipper .38
+63900E61|1|Duke Mustang .357
+B0942FB7|1|Hawk & Little .38
+796A1F2A|1|Hawk & Little Morgan
+A96D4140|1|Scorpio Akulus
+40C2BFB8|1|Wortham WCR1
+78F78BAD|2|AdB PD-90
+5EA6E528|2|BZI Vatra
+3B209582|2|Deever Tech DSG
+42A2194A|2|Schlamm DW-9
+9B877501|2|Vom Feuer VF5
+EDDA1BF8|2|Vom Feuer VF5C
+241C85A2|2|Wortham W-10
+817F229B|2|Zhang Wu Type 9
+D20C3144|3|AdB FRA
+298D4E30|3|Duke 556
+1CDD313E|3|Hillinger Heathen
+01B42DD9|3|Kozlov Hind
+5DD5E66D|3|Kozlov KZ-59
+B371B958|3|Vom Feuer VF-G1
+E685E32F|4|Hawk & Little Mediator
+ACBF3E81|4|Hillinger M306
+CF339C0D|4|Hillinger M306 TMR
+77080F3E|4|Wortham W-14
+5694B416|4|Wortham W-22
+73C0E6BD|5|Fortune & Son Gorse 425
+F238661C|5|Fortune & Son Moreland 850
+2E40179C|5|Girardi AZ1200
+A4C51AAE|5|Girardi Super400
+218CBD7D|5|Girardi Verro
+8A47693C|5|Goodwin Comshot 12
+62315124|5|Kozlov KVGA-12
+6EE185AC|5|Mason & Keen Longshot
+DD26FA33|5|Mason & Keen Shortstraw
+3A7F4DE1|5|Shrewsbury Drifter
+F6A49C8C|5|Shrewsbury Hobo
+F6F083A9|6|Fairview FF-50
+2F824957|6|Fairview FF-SR
+13A8DC79|6|Fortune & Son Laird 350
+3DB03763|6|Shrewsbury SM-69
+C4E9D4ED|6|Shrewsbury SMS-01
+D1882243|7|AdB M350
+F2FB85F4|7|Goodwin LMG 6
+7115D13A|8|Deever Tech GLR40
+1FEF3CBD|8|Hauners H-AT
+9A605B86|8|Hillinger Boomer
+9C7767FE|9|Arras Bullhead
+CECD88AB|9|Arras Flasher
+F591E1D5|9|Coil Shocker
+82ACE2D4|10|Flash Grenade
+C24E18BF|10|Frag Grenade
+517AB3F0|10|Molotov
+25EAE03C|10|Sticky Bomb
+8D6185FC|11|Bushcraft Knife
+98E79C22|11|Chef's Knife
+D5B28DE0|11|Cleaver
+4969611C|11|Combat Knife
+EC26DA4A|11|Diving Knife
+BB98E9A9|11|EDC Knife
+1F1A340C|11|Fillet Knife
+6B992EEE|11|Hunting Knife
+ED6E6008|11|Machete
+A17B7528|11|Survival Knife
+3DEF9F33|11|Switchblade
+8A545EC9|11|Vegetable Knife
+A856495A|12|Aluminum Bat
+29E48687|12|Baseball Bat
+304358ED|12|Baton
+E9578D10|12|Brass Knuckles
+3BB4EDF6|12|Claw Hammer
+573FE73A|12|Claw Hammer #2
+F59F9D17|12|Claw Hammer #3
+92B24A47|12|Club Hammer
+D39BACD9|12|Crowbar
+72E7B75C|12|Mallet
+2EDAFB4B|12|Pipe
+2ADA4BA0|12|Pipe Wrench
+DC972F17|12|Pipe Wrench #2
+25DCBACC|12|Pool Cue
+FB1F3128|12|Shovel
+57DF654F|12|Shovel #2
+CD41EFD4|12|Shovel #3
+027DF103|12|Sledgehammer
+44B3E022|12|Spade
+C64CC482|12|Torque Wrench
+535741A4|12|Wrench
+6531E559|12|Wrench #2
+665A20B5|13|Basketball
+B77A8708|13|Easter Egg
+300AEA9F|13|Football
+0208AC5F|13|Golf Club (Driver)
+2B14D923|13|Golf Club (Iron)
+74FBF8D2|13|Golf Club (Mini Putter)
+1D1EABBB|13|Golf Club (Putter)
+6D3C24F6|13|Golf Club (Wedge)
+9BFBEA47|13|Mini Football
+7B806ACE|13|Tennis Racket
+C35C9BF1|13|Volleyball
+48281305|13|Wheee Disc
+9B1C613C|14|Binoculars
+A120AF7B|14|Binoculars #2
+A6023444|14|Camera
+CCCA787D|14|Fishing Rod
+EBA4BBDE|14|Flashlight
+A2FB1CAE|14|Gas Can
+D17E2826|14|Metal Detector
+A13BCF8E|15|Assault Rifle (Story Version)
+5DDF8E20|15|Hauners H-AT (Story Version)
+7F0243FE|15|Pistol (Story Version)
+E33BF980|15|Shotgun (Story Version)
+117C38E9|16|Unarmed Variant 1
+36570765|16|Unarmed Variant 2
+49D27B05|16|Unarmed Variant 3
+51F46B13|16|Unarmed Variant 4
+7CE5574E|16|Unarmed Variant 5
+AA9A07A0|16|Unarmed Variant 6
+CA18897A|16|Unarmed Variant 7
+D09C7B82|16|Unarmed Variant 8
+E55C5763|16|Unarmed Variant 9
+E7A06CE9|16|Unarmed Variant 10
+ED1CDFF9|16|Unarmed Variant 11
+F0C8AEDA|16|Unarmed Variant 12
+7834603F|16|Unnamed Throwable

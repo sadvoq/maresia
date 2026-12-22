@@ -1,0 +1,25 @@
+# Maresia no Windows: o mesmo mod, ligado ao ViceHook em vez do PengVIn.
+[package]
+name = "maresia-windows"
+version = "2.4.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+name = "maresia_windows"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+maresia = { path = ".." }
+pengvin-mod = { path = "../../PengVIn/crates/pengvin-mod" }
+pengvin-canvas = { path = "../../PengVIn/crates/pengvin-canvas" }
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+[profile.release]
+strip = "symbols"
+
+[profile.dev]
+opt-level = 2
+
+[workspace]

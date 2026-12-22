@@ -1,0 +1,30 @@
+# Maresia: menu de mods para GTA VI no PengVIn (ABI v1).
+[package]
+name = "maresia"
+version = "2.4.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+name = "maresia"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+pengvin-mod = { path = "../PengVIn/crates/pengvin-mod" }
+ab_glyph_rasterizer = "0.1.10"
+ttf-parser = "0.25.1"
+jpeg-encoder = { version = "0.7", default-features = false, features = ["std"] }
+bcpack-rs = { git = "https://github.com/Ahmet-Dedeler/bcpack-rs", rev = "95da8ca0e27cba836b1d87df919f654d7476692a", default-features = false, features = ["ttpf"] }
+zune-jpeg = { version = "0.5", default-features = false, features = ["std"] }
+
+[dev-dependencies]
+pengvin-canvas = { path = "../PengVIn/crates/pengvin-canvas" }
+
+[profile.release]
+strip = "debuginfo"
+
+[workspace]
+
+[profile.dev]
+opt-level = 2

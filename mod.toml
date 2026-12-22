@@ -1,0 +1,6 @@
+name = "Maresia"
+version = "2.4.0"
+author = "SAD"
+description = "Menu de mods em português e inglês: dinheiro, voar, armas, carros, guarda-costas, teleporte, mundo e bagunça. Abre com F6, ou RB + setinha direita no controle. / Mod menu in English and Portuguese. Opens with F6, or RB + D-pad right on a controller."
+library = "libmaresia.so"
+enabled = false
