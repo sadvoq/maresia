@@ -8,107 +8,56 @@
 
 # Maresia
 
-**English:** a story mode mod menu for GTA VI on Linux (PengVIn), made for the controller, with a photo of almost every vehicle beside the list. Windows beta through ViceHook. **[Download](https://github.com/sadvoq/maresia/releases/latest)** · [How to use](#english)
+**A story mode menu for GTA VI, made for the controller.** Linux (PengVIn), with a Windows beta (ViceHook). English and Portuguese.
 
-**Português:** menu de mods do modo história para GTA VI no Linux (PengVIn), feito para o controle, com a foto de quase todos os veículos ao lado da lista. Beta para Windows pelo ViceHook. **[Baixar](https://github.com/sadvoq/maresia/releases/latest)** · [Como usar](#português)
+**[Download](https://github.com/sadvoq/maresia/releases/latest)** · [English](#english) · [Português](#português)
 
-![Maresia](imagens/temas.png)
-
-## Português
-
-**Comunidade:** os servidores no Discord e no Fluxer são para tirar dúvidas, acompanhar as novidades e mandar ideias.
-
-### Instalar
-
-Ponha a pasta `maresia` do arquivo baixado na pasta de mods do PengVIn, ligue na aba Mods e abra o jogo de novo.
-
-Menu de mods em português e inglês para GTA VI no PengVIn (Linux). Feito para a versão 1.0.2.1 do jogo.
-
-### Abrir e usar
-
-| Controle | Teclado | O que faz |
-| --- | --- | --- |
-| RB + setinha direita, LB + setinha direita ou RB + View | F6 | Abre e fecha. A ordem dos botões não importa |
-| Setinhas | Setas | Anda no menu. Esquerda e direita mudam a opção ou pulam uma tela |
-| A | Enter | Escolhe |
-| B | Backspace | Volta |
-| LB e RB (toque curto) | Page Up e Page Down | Passa para a categoria do lado |
-| | F7 | Turbo no veículo |
-| | F8 | Pulo do carro |
-
-F6, F7 e F8 podem ser trocadas na aba Mods do PengVIn.
-
-Voando: analógico esquerdo anda, RT sobe, LT desce e RB acelera (W A S D, espaço, Ctrl e Shift no teclado).
-
-### Bom saber
-
-- Treino, perfil criminal, relação, dinheiro e mapa revelado ficam salvos no jogo. Guarde uma cópia do save antes, se ele for importante.
-- A carteira vai até 20 mil, o limite do jogo. O banco vai até o limite da sua parte da história.
-- "Lembrar opções", em Aparência, liga de novo o que estava ligado. Voo e bagunça nunca voltam sozinhos.
-- Não ligue o Cheat Menu junto: os dois mexem na velocidade a pé.
-
-### Windows (beta)
-
-O mesmo menu roda no Windows com o [ViceHook](https://github.com/0x000NULL/vicehook) 0.28.1 ou mais novo. **Ainda não foi testado no jogo de verdade no Windows**: conte o que achar nas Issues.
-
-1. Instale o ViceHook e abra o jogo uma vez com ele.
-2. Baixe `maresia-...-windows-vicehook.zip` e copie `Maresia.asi` e a pasta `Maresia` para a pasta onde está o `ViceHook.dll`.
-3. Abra o jogo. F6 ou RB + setinha direita abre o menu. Se não abrir, veja o `ViceHook.log`, na mesma pasta.
-
-Diferenças: com o menu aberto o jogo ainda recebe LB, RB, gatilhos e analógicos, porque o ViceHook só segura o direcional, A e B. As opções ficam em `%LOCALAPPDATA%\Maresia`.
-
-### Fotos dos veículos
-
-Ao escolher um veículo em Criar veículo, a foto dele aparece ao lado do menu. São as fotos que já vêm no seu jogo: ninguém precisa tirar nada, e elas não vão junto com o mod. No jogo 1.0.2.1, 279 dos 327 veículos têm foto; quase todos os que faltam são trens e reboques.
-
-Para os que faltam, se quiser: vá a pé para um lugar aberto e plano e escolha Veículos > "Fotografar os que faltam". O mod cria cada um, fotografa e apaga. Abrir o menu para, e da próxima vez ele continua. Essas ficam na pasta de dados do mod, em `fotos`.
-
-### Visual
-
-- Português ou inglês em Aparência > Idioma / Language. Muda na hora. Na primeira vez, o menu segue o idioma do sistema.
-- Quatro temas em Aparência > Cores, e "Hora do jogo", que troca sozinho: dia, pôr do sol e noite.
-- Lado da tela e três tamanhos. Tudo é desenhado no tamanho exato da sua tela.
-- `src/tinta.rs` é o motor de desenho, `src/cena.rs` pinta a paisagem do topo e `src/draw.rs` monta o menu, os avisos e o velocímetro.
-
-### Compilar
-
-Precisa do Rust e do código do PengVIn 0.3.1 numa pasta chamada `PengVIn`, ao lado desta.
-
-`cargo build --release`, e copie `target/release/libmaresia.so` com o `mod.toml` para `~/.local/share/PengVIn/mods/maresia/`.
-Os testes (`cargo test`) usam um jogo de mentira: não provam o que acontece no jogo.
+![Maresia 3.0](imagens/highlights.png)
 
 ## English
 
-Maresia is a story mode menu for GTA VI on PengVIn (Linux), built around the controller. Made for game version 1.0.2.1. The menu is in English and Brazilian Portuguese.
+### What it does
 
-**Community:** the Discord and Fluxer servers are for getting help, following the news and sharing ideas.
+- **Movie director:** films your driving with automatic cuts, then gives the camera back.
+- **Graded getaway:** lose the police and a card grades your escape, from D to S.
+- **Race yourself:** set a start and a finish, then race the ghost of your best run.
+- **Ready-made scenes:** ten setups with place, time, weather, car and people in one button. Save your own too.
+- **Challenge of the day:** the same car and course for everyone, new every day, no internet needed.
+- **Living chase, stunt retry and crash replay:** weather that builds with your stars, the same jump again, and your last crash in slow motion.
+- **The essentials:** vehicles with photos, tuning, garage, weapons and parts, teleport, flying, free camera, bodyguards, people, animals, objects, weather and time.
+- **Your menu:** ten animated themes (a Christmas one included), search, favorites, profiles and shortcuts.
+
+The new features are together in **Highlights**, the second row of the menu.
+
+![Graded getaway](imagens/getaway.png)
 
 ### Install
 
-Put the `maresia` folder from the download in your PengVIn mods folder, switch it on in the Mods tab and start the game again.
+Put the `maresia` folder from the download in your PengVIn mods folder, switch it on in the Mods tab and start the game again. Made for PengVIn 0.3.1 and game version 1.0.2.1.
 
 ### Controls
 
 | Controller | Keyboard | What it does |
 | --- | --- | --- |
-| RB + D-pad right, LB + D-pad right or RB + View | F6 | Opens and closes the menu, in any order |
+| RB + D-pad right, or RB + View | F6 | Opens and closes the menu |
 | D-pad | Arrow keys | Moves. Left and right change an option or jump a page |
 | A | Enter | Selects |
 | B | Backspace | Goes back |
+| X | | Search |
+| Y | | Favorite. Hold it to set a shortcut |
 | LB and RB (short tap) | Page Up and Page Down | Previous and next category |
 | | F7 | Vehicle boost |
 | | F8 | Vehicle jump |
 
-F6, F7 and F8 can be changed in PengVIn's Mods tab.
-
-Flying: left stick moves, RT goes up, LT goes down and RB speeds up (W A S D, Space, Ctrl and Shift on a keyboard).
+F6, F7 and F8 can be changed in PengVIn's Mods tab. Flying: left stick moves, RT goes up, LT goes down and RB speeds up.
 
 ### Good to know
 
-- Change the language in Appearance > Idioma / Language. The first time, the menu follows your system language.
-- Training, criminal profile, relationship, money and the revealed map are written to your save. Back it up first if it matters to you.
-- The wallet holds up to 20,000, the game's own limit. The bank accepts up to the limit of your part of the story.
-- Do not run it together with PengVIn's Cheat Menu: both change your speed on foot.
+- **Story mode only.**
+- 3.0 is a big update. It passes its automatic tests, but some new features still need more time in the real game. Tell us what you find in Issues or on Discord.
+- Back up your save first. Money, training, criminal profile, relationship, custom weapon parts and the revealed map are written to it.
+- Do not save the game while you are playing as someone else, and undo a scene before starting a mission.
+- Do not run it together with PengVIn's Cheat Menu.
 
 ### Windows (beta)
 
@@ -132,6 +81,76 @@ You need Rust and the PengVIn 0.3.1 source in a folder called `PengVIn` next to 
 
 For Windows, apply `windows/pengvin.patch` to that PengVIn folder (`patch -p1`), then run `cargo build --release --target x86_64-pc-windows-gnu` inside `windows` and rename `maresia_windows.dll` to `Maresia.asi`. `cargo test` there runs the whole mod against a fake ViceHook.
 
-### Credits and license
+## Português
+
+**Um menu do modo história para o GTA VI, feito para o controle.** Linux (PengVIn), com beta para Windows (ViceHook).
+
+![Maresia 3.0](imagens/destaques.png)
+
+### O que ele faz
+
+- **Diretor de cinema:** filma você dirigindo, com cortes automáticos, e devolve a câmera.
+- **Fuga com nota:** despiste a polícia e um cartão dá a nota da fuga, de D a S.
+- **Corrida contra você:** marque largada e chegada e corra contra o fantasma da sua melhor volta.
+- **Cenas prontas:** dez montagens com lugar, hora, clima, carro e gente num botão só. Dá para guardar as suas.
+- **Desafio do dia:** o mesmo carro e percurso para todo mundo, novo a cada dia, sem internet.
+- **Perseguição viva, dublê e reprise:** o clima piora com as estrelas, o mesmo salto de novo e a última batida em câmera lenta.
+- **O essencial:** veículos com foto, oficina, garagem, armas e peças, teleporte, voo, câmera livre, guarda-costas, pessoas, animais, objetos, clima e hora.
+- **Do seu jeito:** dez temas animados (com um de Natal), busca, favoritos, perfis e atalhos.
+
+As novidades ficam juntas em **Destaques**, a segunda linha do menu.
+
+### Instalar
+
+Ponha a pasta `maresia` do arquivo baixado na pasta de mods do PengVIn, ligue na aba Mods e abra o jogo de novo. Feito para o PengVIn 0.3.1 e a versão 1.0.2.1 do jogo.
+
+### Controles
+
+| Controle | Teclado | O que faz |
+| --- | --- | --- |
+| RB + setinha direita, ou RB + View | F6 | Abre e fecha o menu |
+| Setinhas | Setas | Anda no menu. Esquerda e direita mudam a opção ou pulam uma tela |
+| A | Enter | Escolhe |
+| B | Backspace | Volta |
+| X | | Busca |
+| Y | | Favorito. Segure para criar um atalho |
+| LB e RB (toque curto) | Page Up e Page Down | Passa para a categoria do lado |
+| | F7 | Turbo no veículo |
+| | F8 | Pulo do carro |
+
+F6, F7 e F8 podem ser trocadas na aba Mods do PengVIn. Voando: analógico esquerdo anda, RT sobe, LT desce e RB acelera.
+
+### Bom saber
+
+- **Só modo história.**
+- A 3.0 é uma atualização grande. Ela passa nos testes automáticos, mas algumas novidades ainda precisam de mais tempo no jogo de verdade. Conte o que achar nas Issues ou no Discord.
+- Guarde uma cópia do save antes. Dinheiro, treino, perfil criminal, relação, peças de arma e mapa revelado ficam gravados nele.
+- Não salve o jogo enquanto estiver no corpo de outra pessoa, e desfaça a cena antes de começar uma missão.
+- Não ligue o Cheat Menu do PengVIn junto.
+
+### Windows (beta)
+
+O mesmo menu roda no Windows com o [ViceHook](https://github.com/0x000NULL/vicehook) 0.28.1 ou mais novo. **Ainda não foi testado no jogo de verdade no Windows**: conte o que achar nas Issues.
+
+1. Instale o ViceHook e abra o jogo uma vez com ele.
+2. Baixe `maresia-...-windows-vicehook.zip` e copie `Maresia.asi` e a pasta `Maresia` para a pasta onde está o `ViceHook.dll`.
+3. Abra o jogo. F6 ou RB + setinha direita abre o menu. Se não abrir, veja o `ViceHook.log`, na mesma pasta.
+
+Diferenças: com o menu aberto o jogo ainda recebe LB, RB, gatilhos e analógicos, porque o ViceHook só segura o direcional, A e B. As opções ficam em `%LOCALAPPDATA%\Maresia`.
+
+### Fotos dos veículos
+
+Ao escolher um veículo em Criar veículo, a foto dele aparece ao lado do menu. São as fotos que já vêm no seu jogo: ninguém precisa tirar nada, e elas não vão junto com o mod. No jogo 1.0.2.1, 279 dos 327 veículos têm foto; quase todos os que faltam são trens e reboques.
+
+Para os que faltam, se quiser: vá a pé para um lugar aberto e plano e escolha Veículos > "Fotografar os que faltam". O mod cria cada um, fotografa e apaga. Abrir o menu para, e da próxima vez ele continua. Essas ficam na pasta de dados do mod, em `fotos`.
+
+### Compilar
+
+Precisa do Rust e do código do PengVIn 0.3.1 numa pasta chamada `PengVIn`, ao lado desta.
+
+`cargo build --release`, e copie `target/release/libmaresia.so` com o `mod.toml` para `~/.local/share/PengVIn/mods/maresia/`.
+Os testes (`cargo test`) usam um jogo de mentira: não provam o que acontece no jogo.
+
+## Credits and license
 
 Based on Kerosene (ACDevkit, MIT) and PengVIn (GPL-3.0-or-later). Full credits in [CREDITOS.md](CREDITOS.md). License: GPL-3.0-or-later.
