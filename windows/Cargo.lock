@@ -165,7 +165,7 @@ checksum = "a0370574b86f7eca156b9f298392b5e69a23f8c86f3f865add60bbc2e79467a6"
 
 [[package]]
 name = "maresia"
-version = "2.4.0"
+version = "3.0.0"
 dependencies = [
  "ab_glyph_rasterizer",
  "bcpack-rs",
@@ -177,7 +177,7 @@ dependencies = [
 
 [[package]]
 name = "maresia-windows"
-version = "2.4.0"
+version = "3.0.0"
 dependencies = [
  "image",
  "maresia",

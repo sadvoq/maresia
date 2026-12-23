@@ -103,3 +103,27 @@ unsafe extern "C" {
 pub fn tls_array() -> usize {
     unsafe { fake_tls_array() }
 }
+
+/// `blockGamePad`: esconde do jogo qualquer botão. Ainda não existe no ViceHook 0.28.1.
+pub type PadHold = unsafe extern "C" fn(*mut c_void, *const c_char, u32) -> i32;
+
+#[cfg(windows)]
+pub fn pad_hold() -> Option<PadHold> {
+    #[link(name = "kernel32")]
+    unsafe extern "system" {
+        fn GetModuleHandleA(name: *const c_char) -> *mut c_void;
+        fn GetProcAddress(module: *mut c_void, name: *const c_char) -> *mut c_void;
+    }
+    static FOUND: std::sync::OnceLock<Option<PadHold>> = std::sync::OnceLock::new();
+    *FOUND.get_or_init(|| {
+        // SAFETY: a assinatura é a de `main.h` do ViceHook, que já está carregado.
+        unsafe {
+            let at = GetProcAddress(GetModuleHandleA(c"ViceHook.dll".as_ptr()), c"blockGamePad".as_ptr());
+            (!at.is_null()).then(|| std::mem::transmute::<*mut c_void, PadHold>(at))
+        }
+    })
+}
+#[cfg(not(windows))]
+pub fn pad_hold() -> Option<PadHold> {
+    None
+}

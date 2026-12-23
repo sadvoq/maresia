@@ -6,7 +6,7 @@
 
 use std::collections::HashMap;
 use std::path::{Path, PathBuf};
-use std::sync::OnceLock;
+use std::sync::{Arc, Mutex, OnceLock};
 
 use bcpack::bc1::{QuadTable, Window};
 use bcpack::ttpf::{Store, Texture};
@@ -48,21 +48,31 @@ pub static ELSEWHERE: OnceLock<fn() -> Vec<PathBuf>> = OnceLock::new();
 #[derive(Default)]
 pub struct Shelf {
     game: PathBuf,
-    pool: OnceLock<Option<Pool>>,
+    /// Vazio antes da primeira foto; `None` dentro, se o jogo não tem o arquivo.
+    pool: Mutex<Option<Option<Arc<Pool>>>>,
 }
 
 impl Shelf {
     pub fn new(game: impl Into<PathBuf>) -> Self {
-        Self { game: game.into(), pool: OnceLock::new() }
+        Self { game: game.into(), pool: Mutex::default() }
     }
 
-    fn pool(&self) -> Option<&Pool> {
-        self.pool.get_or_init(|| {
+    /// Solta o índice das fotos; a próxima abre o arquivo de novo. Não espera quem estiver usando.
+    pub fn rest(&self) {
+        if let Ok(mut pool) = self.pool.try_lock()
+            && matches!(*pool, Some(Some(_)))
+        {
+            *pool = None;
+        }
+    }
+
+    fn pool(&self) -> Option<Arc<Pool>> {
+        self.pool.lock().unwrap_or_else(|e| e.into_inner()).get_or_insert_with(|| {
             let store = Store::open(&find(&self.game)?).ok()?;
             let pictures = store.textures().ok()?.into_iter().map(|t| (t.hash, t)).collect();
-            Some(Pool { store, pictures, window: Window::default_table(), quads: QuadTable::default_table() })
+            Some(Arc::new(Pool { store, pictures, window: Window::default_table(), quads: QuadTable::default_table() }))
         })
-        .as_ref()
+        .clone()
     }
 
     pub fn has(&self, v: &Vehicle) -> bool {

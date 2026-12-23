@@ -22,7 +22,7 @@ use pengvin_mod::events::EventFn;
 use pengvin_mod::input::{
     PAD_A, PAD_B, PAD_DPAD_DOWN, PAD_DPAD_LEFT, PAD_DPAD_RIGHT, PAD_DPAD_UP, PAD_LEFT_SHOULDER,
     PAD_LEFT_THUMB, PAD_MENU, PAD_RIGHT_SHOULDER, PAD_RIGHT_THUMB, PAD_VIEW, PAD_X, PAD_Y, Pad,
-    VK_BACK, VK_DOWN, VK_LEFT, VK_NEXT, VK_PRIOR, VK_RETURN, VK_RIGHT, VK_UP,
+    VK_BACK,
 };
 use pengvin_mod::{ModCallbacks, Utf8};
 
@@ -36,8 +36,15 @@ const MODEL_LOADED: u64 = maresia::game::id::MODEL_LOADED;
 const LOAD_MODEL: u64 = maresia::game::id::LOAD_MODEL;
 const FORGET_MODEL: u64 = 0xD742_B065_B526_9106;
 const LOAD_TIME: Duration = Duration::from_secs(8);
-/// Teclas do menu: o jogo não as vê enquanto ele está aberto.
-const MENU_KEYS: [u8; 8] = [VK_UP, VK_DOWN, VK_LEFT, VK_RIGHT, VK_RETURN, VK_BACK, VK_PRIOR, VK_NEXT];
+/// Do Backspace até antes dos botões do controle; as teclas do menu mudam com a página e os atalhos.
+const KEYS: std::ops::Range<u8> = VK_BACK..0xC3;
+/// Os botões do controle: o número do XInput e o do PengVIn.
+const BITS: [(u16, u32); 14] = [
+    (0x0001, PAD_DPAD_UP), (0x0002, PAD_DPAD_DOWN), (0x0004, PAD_DPAD_LEFT), (0x0008, PAD_DPAD_RIGHT),
+    (0x0010, PAD_MENU), (0x0020, PAD_VIEW), (0x0040, PAD_LEFT_THUMB), (0x0080, PAD_RIGHT_THUMB),
+    (0x0100, PAD_LEFT_SHOULDER), (0x0200, PAD_RIGHT_SHOULDER),
+    (0x1000, PAD_A), (0x2000, PAD_B), (0x4000, PAD_X), (0x8000, PAD_Y),
+];
 
 struct Action {
     vk: u8,
@@ -165,6 +172,10 @@ fn start() -> bool {
         log(&format!("não criei a pasta das opções: {e}"));
     }
     tell_language();
+    // O ViceHook 0.28.1 só esconde do jogo o direcional, A e B.
+    maresia::pessoal::XY.store(vh::pad_hold().is_some(), Ordering::Relaxed);
+    // O ViceHook não segura uma falha dentro das funções internas: oficina lida e conta-giros ficam desligados.
+    maresia::game::GUARDED.store(false, Ordering::Relaxed);
     let _ = maresia::fotos::ELSEWHERE.set(pasta::places);
     let table = table::build(&data, &mod_folder());
     let mut callbacks = ModCallbacks::default();
@@ -208,13 +219,19 @@ fn tick(frame: u32, dt: f64) {
     if let Some(on_gamepad) = mod_.on_gamepad {
         let (connected, mut pad) = read_pad();
         // SAFETY: o mod está vivo até `unload`.
-        if unsafe { on_gamepad(mod_.user, 0, connected, &raw mut pad) } != 0 {
+        let mask = unsafe { on_gamepad(mod_.user, 0, connected, &raw mut pad) };
+        if mask != 0 {
             unsafe { vh::blockGameInput(vh::BLOCK_PAD_NAV) };
+            if let Some(hold) = vh::pad_hold() {
+                // O Menu (Start) o ViceHook nunca segura.
+                let bits = BITS.iter().filter(|b| mask & b.1 != 0 && b.1 != PAD_MENU).fold(0, |all, b| all | u32::from(b.0));
+                unsafe { hold(BRIDGE.module.load(Ordering::Relaxed), c"Maresia".as_ptr(), bits) };
+            }
         }
     }
     if let Some(on_key) = mod_.on_key {
-        // Soltar uma tecla não faz nada no menu, mas a resposta diz se ele está aberto.
-        for vk in MENU_KEYS.into_iter().filter(|&vk| unsafe { on_key(mod_.user, vk, false, 0, 0) }) {
+        // Soltar uma tecla não faz nada no menu, mas a resposta diz se ela é dele agora.
+        for vk in KEYS.filter(|&vk| unsafe { on_key(mod_.user, vk, false, 0, 0) }) {
             unsafe { vh::blockGameKey(i32::from(vk)) };
         }
     }
@@ -319,12 +336,6 @@ fn window_size() -> (u32, u32) {
 }
 
 fn read_pad() -> (bool, Pad) {
-    const BITS: [(u16, u32); 14] = [
-        (0x0001, PAD_DPAD_UP), (0x0002, PAD_DPAD_DOWN), (0x0004, PAD_DPAD_LEFT), (0x0008, PAD_DPAD_RIGHT),
-        (0x0010, PAD_MENU), (0x0020, PAD_VIEW), (0x0040, PAD_LEFT_THUMB), (0x0080, PAD_RIGHT_THUMB),
-        (0x0100, PAD_LEFT_SHOULDER), (0x0200, PAD_RIGHT_SHOULDER),
-        (0x1000, PAD_A), (0x2000, PAD_B), (0x4000, PAD_X), (0x8000, PAD_Y),
-    ];
     let mut p = vh::VhPad::default();
     let connected = unsafe { vh::getPadState(&raw mut p) } != 0;
     let axis = |v: i16| (f32::from(v) / 32767.0).max(-1.0);

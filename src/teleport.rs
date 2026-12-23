@@ -28,6 +28,10 @@ pub struct Teleport {
     name: &'static str,
     since: u32,
     step: Step,
+    /// Quem está indo.
+    who: Entity,
+    /// Carregou no meio: conferir se ainda é a mesma pessoa, no mesmo carro.
+    check: bool,
 }
 
 /// Quem fica sem tomar dano por causa de um teleporte, e até quando.
@@ -95,7 +99,7 @@ impl Teleport {
             request(g, at);
             Step::Seek
         };
-        Ok(Self { at, home, name, since: 0, step })
+        Ok(Self { at, home, name, since: 0, step, who: me, check: false })
     }
 
     fn fly(&mut self, g: &Game, to: [f32; 3], ladder: Option<usize>, last: bool) {
@@ -104,11 +108,36 @@ impl Teleport {
         self.step = flight(to, ladder, last);
     }
 
+    /// Sem jogador: espera ele voltar. Largar aqui deixaria alguém congelado no ar.
+    pub fn lost(&mut self) {
+        self.check = true;
+    }
+
+    /// Já não é a mesma pessoa no mesmo carro: solta quem ficou parado.
+    fn let_go(&self, g: &Game) -> String {
+        match &self.step {
+            Step::Land { moved, .. } if g.exists(*moved) => {
+                g.place(*moved, self.home);
+                g.on(id::FREEZE, *moved, &[0]);
+            }
+            Step::Flight { held: true, .. } if g.exists(self.who) => {
+                g.on(id::FREEZE, self.who, &[0]);
+            }
+            _ => {}
+        }
+        "O teleporte parou em outro lugar".into()
+    }
 
     /// `Some(aviso)` quando acabou.
     pub fn tick(&mut self, g: &Game, safe: &mut Safe) -> Option<String> {
         self.since += 1;
         let me = g.player();
+        if std::mem::take(&mut self.check) {
+            let seated = !matches!(&self.step, Step::Land { moved, .. } if g.vehicle(me) != *moved);
+            if me != self.who || !seated {
+                return Some(self.let_go(g));
+            }
+        }
         let [x, y, _] = self.at;
         match &mut self.step {
             Step::Seek => {

@@ -1,0 +1,3583 @@
+L
+F5352DC23||Aluminum
+F87437E6F||Antique
+F3DCAF696||Battleship
+F68644323||Brick
+F37A91679||Cobalt
+F0C869DF3||Coyote
+F8890F5AD||Dark Bronze
+F1376C388||Dirt
+F592967D3||Dune
+F0578E2CA||Engine
+F1C97D981||Foliage
+F22486EE9||Galaxy
+F3466FEB4||Glacier
+FFB2DC9AE||Gull
+FCC9B220F||Iron
+FA5E689E6||Lake
+F3E042C7E||Light Bronze
+F938C431A||Militar|Military
+F920E9E16||Panther
+F3A6A8843||Plum
+FA45EC106||Ranger
+FB6030DA8||Raspberry
+F7C020E78||Red Fox
+F9E8F6CE4||Sapphire
+F06306A30||Shark
+F25DFEFF0||Sierra
+F2738DBD3||Stealth
+F25E3E860||Sunset
+F7C86E3B2||Teal
+F2E0E2B96||Titanium
+FE5D8CED5||Tungsten
+F76F34984||Wasabi
+FA511190F||Woodland
+F008774E1|B01030|Carmim|Crimson
+F02608144|E06080|Rosa antigo|Rose
+F052C89D6|808080|Cinza|Gray
+F058F9326|B8A878|Cáqui|Khaki
+F09AE3AFB|0F3F22|Verde escuro|Dark Green
+F0ABA8531|A97142|Bronze|Bronze
+F0B2AEFF3|2850E0|Azul royal|Royal Blue
+F0E049F84|142650|Azul-marinho|Navy
+F0E9B2B22|36454F|Carvão|Charcoal
+F1428AA15|C8A878|Areia|Tan
+F14F514C1|38D0C8|Turquesa|Turquoise
+F15DEEFA9|2050C8|Azul|Blue
+F178C6C40|F08020|Laranja|Orange
+F18FC0046|98E8C0|Verde-menta|Mint
+F194EF2B3|9CAF88|Verde-sálvia|Sage
+F19CA8726|454545|Cinza escuro|Dark Gray
+F1D345BA1|F0D020|Amarelo|Yellow
+F1D602487|BF5700|Laranja queimado|Burnt Orange
+F1ED23F7D|D02020|Vermelho|Red
+F2207406F|D4AF37|Dourado|Gold
+F231598B5|C0C4C8|Prata|Silver
+F23433DAF|161616|Preto|Black
+F2EB55FCA|6B4423|Marrom|Brown
+F2F52CCA5|6A1020|Bordô|Maroon
+F36A6F6B3|C4C4C4|Cinza claro|Light Gray
+F3FA3CA59|4B2C9A|Índigo|Indigo
+F44A0EAF5|7A30B0|Roxo|Purple
+F5C10241C|3F2A1A|Marrom escuro|Dark Brown
+F5D68B00D|6E2A58|Ameixa|Plum
+F6433DA90|E8DCC0|Bege|Beige
+F6D011079|FFBF00|Âmbar|Amber
+F74C1B99D|5A6030|Verde-oliva|Olive Drab
+F7562F7B8|708090|Ardósia|Slate
+FB1BB907B|FF4FA8|Rosa-choque|Hot Pink
+FBA13C263|B87333|Cobre|Copper
+FBAFB012E|F4A0C0|Rosa|Pink
+FBDC4AC54|A8E020|Verde-limão|Lime
+FC69066C9|1F5A32|Verde floresta|Forest Green
+FCA8DC554|F4F4F4|Branco|White
+FD55FBC77|108080|Verde-petróleo|Teal
+FDC12575D|20C8D8|Ciano|Cyan
+FDCA66E47|2E9E44|Verde|Green
+FDF0E08D8|78B8E8|Azul-celeste|Sky Blue
+FE2D62022|D020B0|Magenta|Magenta
+FEAD61F43|4682B4|Azul-aço|Steel Blue
+L
+F7C395AEC||Aluminum
+F451DAE37||Antique
+FB3FA38E5||Battleship
+F57DD623B||Brick
+F50763450||Cobalt
+F2516C51A||Coyote
+F66C46719||Dark Bronze
+F627920EB||Dirt
+F00C68EDE||Dune
+F34863EFC||Engine
+FB7AAF019||Foliage
+F60C8AF3E||Galaxy
+F6F0E68D7||Glacier
+F811F19B9||Gull
+F74082171||Iron
+F9FC59D0D||Lake
+FB2CB95F1||Light Bronze
+F524CC7E1||Militar|Military
+F4893E3A9||Panther
+FB5D0133D||Plum
+F90A5FF66||Ranger
+FA7C66592||Raspberry
+F1BB8FDC2||Red Fox
+F91E0C62A||Sapphire
+F7AA81557||Shark
+F2E50EE7C||Sierra
+FE969D86D||Stealth
+FEB0AA4EF||Sunset
+FC734E3D2||Teal
+FB2A3996C||Titanium
+FEAC27450||Tungsten
+F2CB9F5C5||Wasabi
+FF8F44060||Woodland
+F053E0018|808080|Cinza|Gray
+F09F94B65|B8A878|Cáqui|Khaki
+F0AB24290|98E8C0|Verde-menta|Mint
+F0BA9DF96|36454F|Carvão|Charcoal
+F0C25C57E|C0C4C8|Prata|Silver
+F0DA041DF|BF5700|Laranja queimado|Burnt Orange
+F0EA8FDCB|6A1020|Bordô|Maroon
+F1399D390|3F2A1A|Marrom escuro|Dark Brown
+F1684B15E|161616|Preto|Black
+F171E830A|E06080|Rosa antigo|Rose
+F190F5AAE|D4AF37|Dourado|Gold
+F1D7345A0|4B2C9A|Índigo|Indigo
+F1E023EAE|6B4423|Marrom|Brown
+F2085868C|7A30B0|Roxo|Purple
+F22A5D422|D02020|Vermelho|Red
+F240313FE|5A6030|Verde-oliva|Olive Drab
+F28869171|2050C8|Azul|Blue
+F290FBD9D|C4C4C4|Cinza claro|Light Gray
+F291CA933|38D0C8|Turquesa|Turquoise
+F2C6093DB|B01030|Carmim|Crimson
+F2C626639|454545|Cinza escuro|Dark Gray
+F2DEC683F|F0D020|Amarelo|Yellow
+F2E24309D|20C8D8|Ciano|Cyan
+F3DFE4820|A97142|Bronze|Bronze
+F40B1443B|9CAF88|Verde-sálvia|Sage
+F43225C23|F08020|Laranja|Orange
+F452D1F61|6E2A58|Ameixa|Plum
+F53BB7CC3|0F3F22|Verde escuro|Dark Green
+F55EE02A4|E8DCC0|Bege|Beige
+F5A68B230|2E9E44|Verde|Green
+F5DA95E3D|78B8E8|Azul-celeste|Sky Blue
+F60E37EC0|A8E020|Verde-limão|Lime
+F6C2D040B|708090|Ardósia|Slate
+F7012ED35|142650|Azul-marinho|Navy
+F734E28CB|FF4FA8|Rosa-choque|Hot Pink
+F8D349DF4|C8A878|Areia|Tan
+F913B8333|4682B4|Azul-aço|Steel Blue
+F9ACC18BA|F4F4F4|Branco|White
+FB8368735|B87333|Cobre|Copper
+FBE7D484F|1F5A32|Verde floresta|Forest Green
+FCCE6E627|108080|Verde-petróleo|Teal
+FD3D0A1A8|2850E0|Azul royal|Royal Blue
+FEB683225|FFBF00|Âmbar|Amber
+FF5454229|D020B0|Magenta|Magenta
+FFF615DBF|F4A0C0|Rosa|Pink
+L
+FE8BD15D8||Aluminum
+FC2224362||Antique
+F408D132D||Battleship
+F4BE59DFE||Brick
+FC45805D5||Cobalt
+F2ED4E036||Coyote
+F8355A9A7||Dark Bronze
+F93EA76B5||Dirt
+FB7875FA7||Dune
+FB3E64C55||Engine
+FD90682DB||Foliage
+F2C783514||Galaxy
+F5A55B18D||Glacier
+FCB4A9415||Gull
+F5AE70E85||Iron
+F1040C434||Lake
+FD655021E||Light Bronze
+F0051BD75||Militar|Military
+F060D3680||Panther
+F0159C9E4||Plum
+F59AC8777||Ranger
+FA63A0714||Raspberry
+FF15B1469||Red Fox
+F8B76DF25||Sapphire
+F4FA9D7E4||Shark
+FF10DDA39||Sierra
+F8E7D08D1||Stealth
+FD5F0575D||Sunset
+F899492AE||Teal
+F775C6DBD||Titanium
+F963F0C86||Tungsten
+F8EE411BB||Wasabi
+F983ABA6D||Woodland
+F02070417|5A6030|Verde-oliva|Olive Drab
+F0420C298|B8A878|Cáqui|Khaki
+F04A7ACB8|36454F|Carvão|Charcoal
+F05515947|D02020|Vermelho|Red
+F05EE656F|0F3F22|Verde escuro|Dark Green
+F0690AFC0|E8DCC0|Bege|Beige
+F069DDB98|C8A878|Areia|Tan
+F0878789F|78B8E8|Azul-celeste|Sky Blue
+F09403630|9CAF88|Verde-sálvia|Sage
+F10AD4AC9|708090|Ardósia|Slate
+F147F2D2D|6A1020|Bordô|Maroon
+F19AA637D|108080|Verde-petróleo|Teal
+F19F80E56|D4AF37|Dourado|Gold
+F1B4CC2F8|C0C4C8|Prata|Silver
+F202A2BA7|B87333|Cobre|Copper
+F204D4D8C|808080|Cinza|Gray
+F22C05450|142650|Azul-marinho|Navy
+F2CA1E5D0|F0D020|Amarelo|Yellow
+F3823D40B|6E2A58|Ameixa|Plum
+F3B1D8314|E06080|Rosa antigo|Rose
+F3E97EA41|454545|Cinza escuro|Dark Gray
+F4129E371|A97142|Bronze|Bronze
+F46FC696C|FFBF00|Âmbar|Amber
+F4BB968F3|2E9E44|Verde|Green
+F4E239D2D|3F2A1A|Marrom escuro|Dark Brown
+F50BE3678|C4C4C4|Cinza claro|Light Gray
+F5D495F74|6B4423|Marrom|Brown
+F62658244|98E8C0|Verde-menta|Mint
+F634B7913|7A30B0|Roxo|Purple
+F674B90F0|BF5700|Laranja queimado|Burnt Orange
+F68800205|A8E020|Verde-limão|Lime
+F6B386B95|161616|Preto|Black
+F6E743BC7|B01030|Carmim|Crimson
+F70149BC3|38D0C8|Turquesa|Turquoise
+F790D36D6|20C8D8|Ciano|Cyan
+F7A934B20|D020B0|Magenta|Magenta
+F7BDCB5D7|FF4FA8|Rosa-choque|Hot Pink
+F7FD124BD|F4F4F4|Branco|White
+F857AE93D|1F5A32|Verde floresta|Forest Green
+F94BFBA13|4B2C9A|Índigo|Indigo
+F980CFAA5|F08020|Laranja|Orange
+FA642EC0F|2050C8|Azul|Blue
+FCF97922E|4682B4|Azul-aço|Steel Blue
+FDEFF95FA|F4A0C0|Rosa|Pink
+FF2737F9E|2850E0|Azul royal|Royal Blue
+L
+F1FF63D70||Aluminum
+F4381DE55||Antique
+F1C2650D9||Battleship
+F2B920CC3||Brick
+F9F64B113||Cobalt
+FE331D53C||Coyote
+F04443666||Dark Bronze
+F4EE535EE||Dirt
+F9C9CA07A||Dune
+F51459CB0||Engine
+F38CE2D36||Foliage
+F63621413||Galaxy
+FA438E347||Glacier
+FD171D05C||Gull
+F2A149939||Iron
+F3786C95E||Lake
+FCEE3900D||Light Bronze
+F87BBB301||Militar|Military
+F962344D2||Panther
+F28E135C4||Plum
+FD1764B08||Ranger
+FA20E9486||Raspberry
+FC9BB6DF1||Red Fox
+F86C3DF45||Sapphire
+F2A9F35F0||Shark
+F85D3F618||Sierra
+F57EDE785||Stealth
+FCAA89C5E||Sunset
+F776308A1||Teal
+FEF2C5137||Titanium
+F700223C8||Tungsten
+F81B889C5||Wasabi
+F5AF87F19||Woodland
+F017CA280|E06080|Rosa antigo|Rose
+F0411FC47|454545|Cinza escuro|Dark Gray
+F06335EF5|38D0C8|Turquesa|Turquoise
+F0D4DDE77|1F5A32|Verde floresta|Forest Green
+F0EC3C8DA|3F2A1A|Marrom escuro|Dark Brown
+F0F1927BF|D02020|Vermelho|Red
+F0FC05A9E|A97142|Bronze|Bronze
+F0FC8DF1A|161616|Preto|Black
+F13C41979|6A1020|Bordô|Maroon
+F1412C7D3|FFBF00|Âmbar|Amber
+F186967A5|36454F|Carvão|Charcoal
+F1AC31B82|C0C4C8|Prata|Silver
+F266D74EF|5A6030|Verde-oliva|Olive Drab
+F29774814|6B4423|Marrom|Brown
+F2AFBA96B|B01030|Carmim|Crimson
+F331BD6C4|F08020|Laranja|Orange
+F40181195|0F3F22|Verde escuro|Dark Green
+F423E3647|B87333|Cobre|Copper
+F438A4FF0|142650|Azul-marinho|Navy
+F496C0668|808080|Cinza|Gray
+F4AB67755|708090|Ardósia|Slate
+F545A0895|B8A878|Cáqui|Khaki
+F568EF692|C4C4C4|Cinza claro|Light Gray
+F5A18B10E|BF5700|Laranja queimado|Burnt Orange
+F5DE0587B|FF4FA8|Rosa-choque|Hot Pink
+F5DF48EC4|4682B4|Azul-aço|Steel Blue
+F69258335|9CAF88|Verde-sálvia|Sage
+F6A525C4A|2050C8|Azul|Blue
+F79594E0C|E8DCC0|Bege|Beige
+F8A9C3396|7A30B0|Roxo|Purple
+F906B8D74|A8E020|Verde-limão|Lime
+F90D7EE2B|D4AF37|Dourado|Gold
+F9122D9F7|4B2C9A|Índigo|Indigo
+F9E4FBDD4|F4F4F4|Branco|White
+FA40A8F05|D020B0|Magenta|Magenta
+FA8442202|2E9E44|Verde|Green
+FA8653141|C8A878|Areia|Tan
+FB4066AF1|78B8E8|Azul-celeste|Sky Blue
+FB54F2C22|6E2A58|Ameixa|Plum
+FBA7DD420|108080|Verde-petróleo|Teal
+FBC0C1411|98E8C0|Verde-menta|Mint
+FDDC5DC2E|2850E0|Azul royal|Royal Blue
+FDF5233F1|F0D020|Amarelo|Yellow
+FE8C6505F|F4A0C0|Rosa|Pink
+FE90C781B|20C8D8|Ciano|Cyan
+L
+F7803709A||Aluminum
+FF8A11653||Antique
+FE177AB10||Battleship
+FA4585FEA||Brick
+F5030FAA2||Cobalt
+F489BCFE8||Coyote
+FF81FD966||Dark Bronze
+F15964FAB||Dirt
+F33B3F374||Dune
+F92B61A2A||Engine
+FC6E507EC||Foliage
+F5DC4A1F7||Galaxy
+FEB2BA08F||Glacier
+FBE8A71BB||Gull
+F97F92D22||Iron
+FEE48331D||Lake
+FD19A8C5C||Light Bronze
+F0C4397B7||Militar|Military
+FEE29EF74||Panther
+F885F0F4F||Plum
+F52D8BAA6||Ranger
+F1E06C480||Raspberry
+F8AB15019||Red Fox
+F1154FDF5||Sapphire
+FFEE792EA||Shark
+F0FA18AA1||Sierra
+F6BA1F186||Stealth
+F18542E92||Sunset
+F816592E1||Teal
+FD38CA639||Titanium
+F783C72B1||Tungsten
+FDBA6B85B||Wasabi
+F8201864A||Woodland
+F01965722|454545|Cinza escuro|Dark Gray
+F02F9AC63|2050C8|Azul|Blue
+F04416F5B|808080|Cinza|Gray
+F047BE0F8|B01030|Carmim|Crimson
+F059E0AE7|C0C4C8|Prata|Silver
+F06AC79F3|5A6030|Verde-oliva|Olive Drab
+F073DE598|6A1020|Bordô|Maroon
+F08D1BBB7|E8DCC0|Bege|Beige
+F0A5CDB19|C4C4C4|Cinza claro|Light Gray
+F0CE8AE56|3F2A1A|Marrom escuro|Dark Brown
+F0E26AA34|D020B0|Magenta|Magenta
+F0E78A888|F0D020|Amarelo|Yellow
+F137F44EC|161616|Preto|Black
+F14D02C11|F08020|Laranja|Orange
+F1C0E9CDE|36454F|Carvão|Charcoal
+F1E8E05B2|C8A878|Areia|Tan
+F234B4132|142650|Azul-marinho|Navy
+F245D41D0|E06080|Rosa antigo|Rose
+F2947D41C|7A30B0|Roxo|Purple
+F2CD8708E|20C8D8|Ciano|Cyan
+F311591E5|9CAF88|Verde-sálvia|Sage
+F31727082|B8A878|Cáqui|Khaki
+F3393A6E5|BF5700|Laranja queimado|Burnt Orange
+F3E4D6E8E|6B4423|Marrom|Brown
+F3F2783E9|A8E020|Verde-limão|Lime
+F41079146|708090|Ardósia|Slate
+F43320972|2E9E44|Verde|Green
+F4379C93E|B87333|Cobre|Copper
+F50EA8715|FFBF00|Âmbar|Amber
+F56D2BC74|4B2C9A|Índigo|Indigo
+F600AAA2F|2850E0|Azul royal|Royal Blue
+F694F94D7|78B8E8|Azul-celeste|Sky Blue
+F73E0ED0F|0F3F22|Verde escuro|Dark Green
+F7A9A3326|A97142|Bronze|Bronze
+F8453EC00|1F5A32|Verde floresta|Forest Green
+F9449922E|38D0C8|Turquesa|Turquoise
+F98973F58|108080|Verde-petróleo|Teal
+F9CF74A45|F4F4F4|Branco|White
+FA60D963A|6E2A58|Ameixa|Plum
+FB5A2365A|D02020|Vermelho|Red
+FB9BEC56A|D4AF37|Dourado|Gold
+FC30D76C7|F4A0C0|Rosa|Pink
+FC362F7BA|98E8C0|Verde-menta|Mint
+FD7FF7A6D|4682B4|Azul-aço|Steel Blue
+FFE642CB6|FF4FA8|Rosa-choque|Hot Pink
+L
+F4883B236||Aluminum
+F01C4A3C6||Antique
+FB6AF465D||Battleship
+F4DD1A703||Brick
+FC6778481||Cobalt
+F47E84D4C||Coyote
+FD54E3A06||Dark Bronze
+FAD40141C||Dirt
+F95FD457E||Dune
+FA437E753||Engine
+FBBD4DBF3||Foliage
+F175581D8||Galaxy
+F65A41768||Glacier
+FBC3998EF||Gull
+FA1C542E0||Iron
+FCF8398CC||Lake
+F4DDC42D6||Light Bronze
+F1141D5D3||Militar|Military
+FC0102AEE||Panther
+F398446E0||Plum
+F32FE37CE||Ranger
+FCF773D47||Raspberry
+FFC96CD68||Red Fox
+FBD3269A2||Sapphire
+F865C9DA7||Shark
+F5BC86DE3||Sierra
+FF435BE65||Stealth
+F5D1DE56F||Sunset
+F0C923005||Teal
+FC01F61CA||Titanium
+F1C970640||Tungsten
+F591F5B96||Wasabi
+F55456BE8||Woodland
+F07412F25|6A1020|Bordô|Maroon
+F07BDA5BB|6B4423|Marrom|Brown
+F099FD852|36454F|Carvão|Charcoal
+F0B20E1AC|4682B4|Azul-aço|Steel Blue
+F0C864089|454545|Cinza escuro|Dark Gray
+F0CBA0D68|708090|Ardósia|Slate
+F0DE2B5E5|F0D020|Amarelo|Yellow
+F0E8142A3|BF5700|Laranja queimado|Burnt Orange
+F0F01C819|A8E020|Verde-limão|Lime
+F0F406A9A|F4A0C0|Rosa|Pink
+F0F69976B|A97142|Bronze|Bronze
+F0FCA74AA|D4AF37|Dourado|Gold
+F10451440|F08020|Laranja|Orange
+F108972AE|808080|Cinza|Gray
+F15AA00CC|142650|Azul-marinho|Navy
+F162FF7DD|7A30B0|Roxo|Purple
+F1AC08FF6|3F2A1A|Marrom escuro|Dark Brown
+F1C3AE8B8|D02020|Vermelho|Red
+F1C7D118D|E06080|Rosa antigo|Rose
+F27B045BC|B87333|Cobre|Copper
+F2F35AF27|78B8E8|Azul-celeste|Sky Blue
+F34CB6A4E|B8A878|Cáqui|Khaki
+F36452274|B01030|Carmim|Crimson
+F38150BC7|C0C4C8|Prata|Silver
+F3CCF96AB|C8A878|Areia|Tan
+F47C8B0B4|2850E0|Azul royal|Royal Blue
+F4E5FB392|9CAF88|Verde-sálvia|Sage
+F4FFBA3DE|0F3F22|Verde escuro|Dark Green
+F5342D503|2E9E44|Verde|Green
+F5432FAB3|108080|Verde-petróleo|Teal
+F54FF1B9D|161616|Preto|Black
+F5F736427|C4C4C4|Cinza claro|Light Gray
+F60CFB491|2050C8|Azul|Blue
+F63480A70|5A6030|Verde-oliva|Olive Drab
+F65C75A49|1F5A32|Verde floresta|Forest Green
+F67CACD3C|38D0C8|Turquesa|Turquoise
+F72B79385|6E2A58|Ameixa|Plum
+F77257836|4B2C9A|Índigo|Indigo
+F7A6C95CA|D020B0|Magenta|Magenta
+F8A259667|E8DCC0|Bege|Beige
+F9B03F2C9|FF4FA8|Rosa-choque|Hot Pink
+FADB713C3|98E8C0|Verde-menta|Mint
+FC9B6CC1A|20C8D8|Ciano|Cyan
+FE48FD33D|F4F4F4|Branco|White
+FFE2C83DA|FFBF00|Âmbar|Amber
+L
+F3176642C||Abstract Paint Job
+FC9025D7B||American Angels
+FD4093504||American Frontier
+F171B255E||Autumn Stencil Camo
+F17F101FB||Back to Basics
+F6482F2D3||Badlands
+FF9F8C9A8||Bang Bang
+F61C632F9||Battle Storm
+F615FA19E||Behind Bars
+F3DCAE48B||Black Dazzle
+F1D27EDA6||Black Woodland Camo
+FA05055A1||Blood Marks
+FB4E1BD58||Blood Moon
+FFB999718||Blue Hexagon Camo
+F94D1F448||Born to be Free
+F71D31CC7||Bottom Feeder
+F199C3CE8||Bullet Proof
+F057B156D||Caution Tape
+F2A799672||Chalk Stripes
+F971F7709||Classic Jungle Camo
+FDE512F86||Classic Urban Camo
+F37B73160||Cobweb
+F6BFD15E7||Coniferous Forest
+F7A62A2BF||Cottonmouth
+F5398317B||Dazzle Me
+F366141E6||Dead Candy Fish
+F7559677A||Deepwater Camo
+F870D5079||Defenders
+F8A32E454||Desert Camo
+FC96B59B5||Digital Desert Camo
+F1EC03237||Disco Cat
+F3978368D||Dragon Skin
+F1578B627||Duck Hunter Camo
+FB2CB6230||Dune Camo
+FD310A2DA||Dusk Camo
+F140DC3A7||Earned Stripes
+FEF91C010||Electric Cheetah
+FC500917D||Elite Force
+F3F79B8DD||Fallout Forest Camo
+F885A869F||Fashion Camo
+FC7CF8F17||Game Room
+FB04FC8DF||Geometric Camo
+F34A03261||Giraffe Print
+FAA5BFA2D||Gold Topo Map
+F7ADAAC20||Gritty Camo
+FC3675F0F||Hexagons
+FF5148F3F||Huntsman
+F18004190||Infected
+F2D08A2B5||Into The Wild
+FBFA9183E||Jaguar
+FFEB456F6||Jungle Camo
+F28FDC528||Jungle Fever
+FE366E1DD||Jungle Party
+F5D66D9FB||Kaleidoscope
+F989BEC6A||Leaf Stencil
+F2C070B41||Leonida Watersnake
+F45EF99DB||Manatees
+FEA8565E9||Marsh Hunter
+F86D41F9A||Maze
+F0F72B7F9||Midnight Camo
+FB74B315E||Midnight City Camo
+FA59F591A||Midwestern Forest
+F79A59198||Mono Dusk Camo
+F52403813||Mono Flecktarn
+FFB6570E7||Mono Tiger Stripe Camo
+FB4750076||Motherland
+F03D9110C||Multitarn Camo
+F5CB72230||Muted Fashion Camo
+FE77EE430||Narcos
+F02800726||Neon Burst
+FA4DC89F1||Neon Pop
+F05F32784||Night Camo
+F5A9458B8||Oasis
+FB655039B||Off-Road
+F0787790C||Orange Urban Camo
+F9D9B5556||ORCA
+FF859EDEE||Pink Camo
+F5A8C52F0||Pink Classic Camo
+F043DEDD7||Pink Topo Map
+FD85CE02C||Prestige
+F25E97D42||Protecting Your Rights
+F875D429F||Ragged Camo
+FAFE7220A||Ratface
+F039F5507||Raven
+FBFEAD64C||Restless
+FC954D7D0||Rugged Geometry
+F1C522540||Safari Camo
+F5CE5ADBB||Sandy Storm
+F5A99C8D6||Santo Capra
+FC7ADD0E4||Sea Krait
+FC1F292C3||Seaweed Camo
+F487A6752||Serpent
+F772A31F1||Sessanta Nove
+FBDF84EB6||Sharp Lines
+F9492BE29||Splinter Camo
+FCCBB0055||Spot On
+FE62F53EC||Spring is Coming
+F8118FF86||Star Camo
+FE8C6107B||Stencil Camo
+FB142F523||Sticky
+F4244F3C6||Summer Stencil Camo
+F21168E37||Summer Woodland Camo
+F0101EAFB||Swamp Camo
+F62BC7807||Tagged
+F60B03D92||The OG
+F83CB5017||Thrillbilly
+F8AE2284F||To Space and Beyond
+F2087F778||Transparent Camo
+FF3C67773||Transparent Hacked
+FF9D69413||Transparent Mischief
+F4C6FB916||Transparent Tropical
+F51B9222F||Triggered
+F36122A02||Tropical
+F89E405E7||Two-Tone Urban Camo
+FA3E0DEC4||Underground Camo
+F34D873F6||Urban Camo
+F87908951||Urban Legend
+F9D42C684||Urban Zebra
+F42197B1D||Veg Patch
+FFC63052B||Vice City Sunset
+F06270B67||Vintage Floral
+FC7469A6F||We Bite Back
+F62FAED88||We The People
+F7F22329D||Wildwood
+F89B9EBED||Woodland Camo
+F4D070E24||Zaza
+F0C83C7A5||Zero Day
+L
+L
+F33DE63F4||Black Oxide Treatment (Matte)
+FC2FF5DBE||Bluing Treatment (Polished)
+F226D712E||Banho de latão, fosco|Brass Plating (Matte)
+FFD2C3B09||Banho de latão, polido|Brass Plating (Polished)
+F3DEDE7BB||Banho de latão, acetinado|Brass Plating (Satin)
+FE5BFE173||Banho de bronze, fosco|Bronze Plating (Matte)
+FE6D657AC||Banho de bronze, polido|Bronze Plating (Polished)
+FBC37A94E||Banho de bronze, acetinado|Bronze Plating (Satin)
+FA854CDBB||Browning Treatment (Matte)
+F3BF3996A||Banho de cromo, polido|Chrome Plating (Polished)
+F6E673E46||Coatrez brilhante|Coatrez Gloss
+FD31F8092||Coatrez fosco|Coatrez Matte
+F86868BAC||Coatrez metálico|Coatrez Metallic
+F48178758||Banho de cobre, fosco|Copper Plating (Matte)
+FBF4E3220||Banho de cobre, polido|Copper Plating (Polished)
+F552D737F||Banho de cobre, acetinado|Copper Plating (Satin)
+F895B85D8||Glydon Coating (Gloss)
+FEE6EB8DF||Glydon Coating (Matte)
+FEFFF2DA7||Banho de ouro, fosco|Gold Plating (Matte)
+F10ADA8F2||Banho de ouro, polido|Gold Plating (Polished)
+F7C6404F5||Banho de ouro, acetinado|Gold Plating (Satin)
+F703E9A18||Hard Anodized Coating (Matte)
+FFEFD10A4||Iridescent Coating (Satin)
+F5FDA3A1E||Nickel Boron Coating (Polished)
+F8313A282||Oxalate Treatment (Matte)
+FD98FCBF5||Aço inox, fosco|Stainless Steel (Matte)
+F40A4E837||Aço inox, polido|Stainless Steel (Polished)
+FC34516C1||Aço inox, acetinado|Stainless Steel (Satin)
+FE4188249||Teclak Coating (Matte)
+F44AF4105||Titanium Nitride Coating (Polished)
+F01356070|FF4FA8|Rosa-choque|Hot Pink
+F1AB3948C|161616|Preto|Black
+F29D632D1|808080|Cinza|Gray
+F47146D4D|C4C4C4|Cinza claro|Light Gray
+F584E0FD8|B01030|Carmim|Crimson
+F6615AB67|F08020|Laranja|Orange
+F70E3C103|F0D020|Amarelo|Yellow
+F7B27D577|2050C8|Azul|Blue
+F81AE6298|A8E020|Verde-limão|Lime
+F89307188|7A30B0|Roxo|Purple
+L
+F6516E87D||Black Oxide Treatment (Matte)
+F984D65C9||Bluing Treatment (Polished)
+F281FF781||Banho de latão, fosco|Brass Plating (Matte)
+F85B10B87||Banho de latão, polido|Brass Plating (Polished)
+F3E49CFBC||Banho de latão, acetinado|Brass Plating (Satin)
+F8409E54C||Banho de bronze, fosco|Bronze Plating (Matte)
+F98BAE716||Banho de bronze, polido|Bronze Plating (Polished)
+F79529696||Banho de bronze, acetinado|Bronze Plating (Satin)
+FA540EA36||Browning Treatment (Matte)
+FC7FCDB08||Banho de cromo, polido|Chrome Plating (Polished)
+F08D62CF9||Coatrez brilhante|Coatrez Gloss
+F4FE8E2DF||Coatrez fosco|Coatrez Matte
+F36F917B6||Coatrez metálico|Coatrez Metallic
+FA2732165||Banho de cobre, fosco|Copper Plating (Matte)
+FAFB2EB66||Banho de cobre, polido|Copper Plating (Polished)
+F3493F11D||Banho de cobre, acetinado|Copper Plating (Satin)
+FCB17A2D9||Glydon Coating (Gloss)
+F6056294B||Glydon Coating (Matte)
+F585ACC94||Banho de ouro, fosco|Gold Plating (Matte)
+F7CB117E3||Banho de ouro, polido|Gold Plating (Polished)
+FD4945BB4||Banho de ouro, acetinado|Gold Plating (Satin)
+FF8502B6F||Hard Anodized Coating (Matte)
+FB60E6AB5||Iridescent Coating (Satin)
+F1DA44BB7||Nickel Boron Coating (Polished)
+FCFEED58E||Oxalate Treatment (Matte)
+FAE2D52D1||Aço inox, fosco|Stainless Steel (Matte)
+F49BEC8F8||Aço inox, polido|Stainless Steel (Polished)
+F3807CE70||Aço inox, acetinado|Stainless Steel (Satin)
+F61C75A73||Teclak Coating (Matte)
+F33C9BA59||Titanium Nitride Coating (Polished)
+F06AFA14C|808080|Cinza|Gray
+F1EAD5147|2050C8|Azul|Blue
+F30FEF5EA|A8E020|Verde-limão|Lime
+F392F864F|F0D020|Amarelo|Yellow
+F4B99AB23|F08020|Laranja|Orange
+F76D18936|FF4FA8|Rosa-choque|Hot Pink
+F84711CD1|7A30B0|Roxo|Purple
+FBCF20DD2|C4C4C4|Cinza claro|Light Gray
+FD86DC4C9|161616|Preto|Black
+FE93C6666|B01030|Carmim|Crimson
+L
+FED0BA25D||Black Oxide Treatment (Matte)
+F63C4E572||Bluing Treatment (Polished)
+FBEC77083||Banho de latão, fosco|Brass Plating (Matte)
+F46CF7142||Banho de latão, polido|Brass Plating (Polished)
+FFCF28B9A||Banho de latão, acetinado|Brass Plating (Satin)
+FEB5D78A3||Banho de bronze, fosco|Bronze Plating (Matte)
+F1396D48F||Banho de bronze, polido|Bronze Plating (Polished)
+F57A252F1||Banho de bronze, acetinado|Bronze Plating (Satin)
+F6180AF67||Browning Treatment (Matte)
+FE2575A4A||Banho de cromo, polido|Chrome Plating (Polished)
+FE9898126||Coatrez brilhante|Coatrez Gloss
+FEDA7DF36||Coatrez fosco|Coatrez Matte
+F947700F3||Coatrez metálico|Coatrez Metallic
+FA6E55239||Banho de cobre, fosco|Copper Plating (Matte)
+F133682B2||Banho de cobre, polido|Copper Plating (Polished)
+FC644F1AF||Banho de cobre, acetinado|Copper Plating (Satin)
+F34AAF174||Glydon Coating (Gloss)
+F988B4759||Glydon Coating (Matte)
+F7CC2C1EA||Banho de ouro, fosco|Gold Plating (Matte)
+FAFBD4838||Banho de ouro, polido|Gold Plating (Polished)
+FB24B8469||Banho de ouro, acetinado|Gold Plating (Satin)
+FB13BF2D4||Hard Anodized Coating (Matte)
+FD217D669||Iridescent Coating (Satin)
+F0B6ADB93||Nickel Boron Coating (Polished)
+FB341FCD4||Oxalate Treatment (Matte)
+F95017FA4||Aço inox, fosco|Stainless Steel (Matte)
+F1B24390F||Aço inox, polido|Stainless Steel (Polished)
+FD33ED061||Aço inox, acetinado|Stainless Steel (Satin)
+F2C651AEE||Teclak Coating (Matte)
+F17423C6E||Titanium Nitride Coating (Polished)
+F0F9B744A|A8E020|Verde-limão|Lime
+F1FD695B8|FF4FA8|Rosa-choque|Hot Pink
+F371B4349|B01030|Carmim|Crimson
+F998F082F|161616|Preto|Black
+F9A330967|7A30B0|Roxo|Purple
+FB65FC1D0|C4C4C4|Cinza claro|Light Gray
+FC8C86691|2050C8|Azul|Blue
+FCAB4EA7A|808080|Cinza|Gray
+FE1861820|F0D020|Amarelo|Yellow
+FF4F4BEFD|F08020|Laranja|Orange
+L
+FDD8E932C||Black Oxide Treatment (Matte)
+F8C4CF38C||Bluing Treatment (Polished)
+FBE22CA57||Banho de latão, fosco|Brass Plating (Matte)
+F44105E91||Banho de latão, polido|Brass Plating (Polished)
+FCEFB948E||Banho de latão, acetinado|Brass Plating (Satin)
+FED4D8CF4||Banho de bronze, fosco|Bronze Plating (Matte)
+FB776EC38||Banho de bronze, polido|Bronze Plating (Polished)
+FAC82CF51||Banho de bronze, acetinado|Bronze Plating (Satin)
+FC36A2504||Browning Treatment (Matte)
+F70E1805F||Banho de cromo, polido|Chrome Plating (Polished)
+F4D8B4D5F||Coatrez brilhante|Coatrez Gloss
+FD79DA045||Coatrez fosco|Coatrez Matte
+F4584C959||Coatrez metálico|Coatrez Metallic
+FE507793A||Banho de cobre, fosco|Copper Plating (Matte)
+FB214FE9B||Banho de cobre, polido|Copper Plating (Polished)
+FF366BC7F||Banho de cobre, acetinado|Copper Plating (Satin)
+F9F1FF450||Glydon Coating (Gloss)
+FBF40454B||Glydon Coating (Matte)
+F6631F6D1||Banho de ouro, fosco|Gold Plating (Matte)
+FC2198643||Banho de ouro, polido|Gold Plating (Polished)
+F6FCF1FF4||Banho de ouro, acetinado|Gold Plating (Satin)
+F93A05188||Hard Anodized Coating (Matte)
+FCED8549C||Iridescent Coating (Satin)
+F7FBBE37A||Nickel Boron Coating (Polished)
+F2C7DC1DE||Oxalate Treatment (Matte)
+F49063F0B||Aço inox, fosco|Stainless Steel (Matte)
+FBF23B9B4||Aço inox, polido|Stainless Steel (Polished)
+FFD8488B3||Aço inox, acetinado|Stainless Steel (Satin)
+FA8638605||Teclak Coating (Matte)
+FE94E89F3||Titanium Nitride Coating (Polished)
+F139072F1|7A30B0|Roxo|Purple
+F15D5F880|FF4FA8|Rosa-choque|Hot Pink
+F2BA5231E|B01030|Carmim|Crimson
+F4727DA23|808080|Cinza|Gray
+F588C7CEC|F08020|Laranja|Orange
+F813FCE5E|161616|Preto|Black
+FACF3A5B9|A8E020|Verde-limão|Lime
+FE5519674|2050C8|Azul|Blue
+FF5DB3787|C4C4C4|Cinza claro|Light Gray
+FFEAE492D|F0D020|Amarelo|Yellow
+L
+F08EBCE6B||Escura, óleo|Dark (Oiled)
+F54C2FBEF||Escura, verniz|Dark (Varnished)
+F1C187B1F||Bem escura, óleo|Extra Dark (Oiled)
+F2E06F850||Bem escura, verniz|Extra Dark (Varnished)
+FAC43E7BD||Clara, óleo|Light (Oiled)
+F4A40B0DB||Clara, verniz|Light (Varnished)
+F16CF6A32||Natural, óleo|Natural (Oiled)
+F1442643F||Natural, verniz|Natural (Varnished)
+F3704AA9C||Avermelhada, óleo|Red (Oiled)
+F038BA372||Avermelhada, verniz|Red (Varnished)
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+F053CADCC||Coatrez brilhante|Coatrez Gloss
+F1F587E2C||Coatrez fosco|Coatrez Matte
+F5746BC56||Coatrez metálico|Coatrez Metallic
+F1D5511E3||Tinta de polímero|Polymer Dye
+L
+L
+L
+F91AEAF8F||Coatrez brilhante|Coatrez Gloss
+F2009227D||Coatrez fosco|Coatrez Matte
+F8C4B46B0||Coatrez metálico|Coatrez Metallic
+F9925CE6D||Tinta de polímero|Polymer Dye
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+WD20C3144|CE7B3DBB|6B9F99FB
+S866A777A|0|-1
+P3ADA1B5B|0|0|0|1|0|4|16.5" padrão|16.5" Standard
+PCE2CC1FE|6|0|-6|0|2|0|10.5" curto|10.5" Short
+P824F2A44|4|0|-4|0|0|4|14.5" carabina|14.5" Carbine
+S565486D5|1|-1
+P7AB68482|-5|5|0|0|2|0|Aftermath tático|Aftermath Tactical
+P88822019|-3|3|0|0|2|0|Alpha Defense compacto|Alpha Defense Compact
+P6FB59127|-3|3|0|0|2|0|Treadbound compacto|Treadbound Compact
+PB94FA45A|-5|5|0|0|2|0|Treadbound tático|Treadbound Tactical
+SC61BF458|2|-1
+PE491431A|0|0|0|1|0|0|Polímero|Polymer
+PC2A9A855|0|0|0|0|0|0|Madeira|Wood
+S4469D777|3|-1
+PC9D3CE77|0|0|0|1|0|2|Padrão, polímero|Standard Polymer
+PBB61E330|0|0|0|0|0|2|Padrão, madeira|Standard Wood
+P77A8AA12|0|0|0|0|4|2|Tático|Tactical
+S9592A4EF|4|-1
+P02B6274C|0|0|0|1|0|0|Padrão|Standard
+PF8ACF68E|0|3|0|0|0|0|Especial|Aftermarket
+P867AC650|0|3|0|0|2|0|Dobrável|Folding
+S2DFE0234|5|-1
+P6C462CEE|-5|0|0|0|2|0|Aftermath tático|Aftermath Tactical
+P57890374|-4|0|0|0|2|0|Brighthour tático|Brighthour Tactical
+S101FE2BE|6|-1
+PBEFBA407|0|0|0|1|0|0|20 tiros|20-Round
+P856D321E|4|0|0|0|0|0|10 tiros|10-Round
+PAB6499DC|-4|0|0|0|0|0|30 tiros|30-Round
+S8F2BFA46|7|-1
+PFB5EE0D6|0|0|0|1|0|0|Quebra-chamas|Flash Hider
+PD33F9F56|-2|3|0|0|0|0|Freio Aftermath|Aftermath Muzzle Brake
+P45CB688C|-3|2|-3|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+PFCDCF290|-1|2|0|0|0|0|Freio Deever Tech|Deever Tech Muzzle Brake
+P37B0CC57|-4|4|-5|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+PE16A3BAB|-3|4|0|0|0|0|Compensador LAB|LAB Compensator
+SB610AD61|8|-1
+P8CDDEDE0|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+P54E99652|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P7B3D4A9F|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+P633032DF|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P725DF018|-7|8|7|0|0|0|Zoom 2× Flexor|Flexor 2× Fixed Zoom
+P1763698F|-8|8|8|0|0|0|Zoom 3× Flexor|Flexor 3× Fixed Zoom
+PA2BEB528|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+PE7ADD0FE|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+PB0AC5103|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+P04280A02|-5|5|0|0|0|0|Stiff Tip Ranger
+P1686AEBF|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+SD7E3F96B|9|-1
+P472885B2|0|0|0|1|0|0|Padrão, polímero|Standard Polymer
+P7EECC10B|-7|7|0|0|0|0|Pesado|Heavy
+P7B031D14|7|-7|0|0|0|0|Leve|Light
+P91645FC2|-3|3|0|0|0|0|Padrão, madeira|Standard Wood
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+WD1882243|1783A519|25A22ED2
+S893952CC|0|-1
+P4A54C2BB|0|0|0|1|0|0|18.5" padrão|18.5" Standard
+P7EE9F937|4|0|-4|0|0|0|14.5" curto|14.5" Short
+SD84DCC82|1|-1
+P95B43716|-3|5|0|0|0|0|Aftermath tático|Aftermath Tactical
+P7E8508B8|-2|3|0|0|0|0|Alpha Defense compacto|Alpha Defense Compact
+PED9250AB|-2|3|0|0|0|0|Treadbound compacto|Treadbound Compact
+PA3CBBD1F|-3|5|0|0|0|0|Treadbound tático|Treadbound Tactical
+SC1E239D1|5|-1
+P94602D95|-4|0|0|0|0|0|Aftermath tático|Aftermath Tactical
+PE24E4970|-2|0|0|0|0|0|Brighthour tático|Brighthour Tactical
+S5BF461BD|6|-1
+PD24B3AA5|0|0|0|1|0|0|100 tiros|100-Round
+P09F9D96C|-4|0|0|0|0|0|200 tiros|200-Round
+S23670BAE|7|-1
+PC0BDD838|0|0|0|1|0|0|Quebra-chamas AdB|AdB Flash Hider
+PC4697C13|-2|3|0|0|0|0|Freio Aftermath|Aftermath Muzzle Brake
+P9633BD93|-2|2|-3|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+P47ED8325|-1|2|0|0|0|0|Freio Deever Tech|Deever Tech Muzzle Brake
+P83F1190E|-3|4|-5|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+PA109B554|0|0|0|0|0|0|Quebra-chamas Duke|Duke Flash Hider
+P8F4411C9|-3|4|0|0|0|0|Compensador LAB|LAB Compensator
+S129E6131|8|-1
+PC90B8B1F|-3|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+P7E74BEAD|-1|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+PDA252D52|-3|4|0|0|0|0|Holográfica Convert|Convert Holo
+P8C335A2A|-1|2|0|0|0|0|Micro Convert|Convert Micro
+P18ACBE3F|-4|8|7|0|0|0|Zoom 2× Flexor|Flexor 2× Fixed Zoom
+P45F9B013|-5|8|8|0|0|0|Zoom 3× Flexor|Flexor 3× Fixed Zoom
+PB7DDE8F1|-1|2|0|0|0|0|Micro Flexor|Flexor Micro
+P096A15BF|-2|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+P499F8C76|-1|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+P37F7F2DA|-3|5|0|0|0|0|Stiff Tip Ranger
+PC5170D1E|-2|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+S5A2D7964|9|-1
+P7BFD7EB5|0|0|0|1|0|0|Padrão|Standard
+PD86FF228|7|-7|0|0|0|0|Leve|Light
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+W78F78BAD|240E43D6|BD4CC99D
+S0685733C|0|-1
+P4FCD4837|0|0|0|1|0|0|10.5" padrão|10.5" Standard
+PE953AFEB|-4|0|4|0|0|0|16" longo|16" Long
+S2B99CEE9|1|-1
+P52B9BAA4|0|0|0|1|0|0|Padrão|Standard
+P14F20FAC|-2|2|0|0|0|0|Aftermath tático|Aftermath Tactical
+P1F342430|2|-2|0|0|0|0|Alpha Defense compacto|Alpha Defense Compact
+S126D51DC|25|-1
+P01CE1635|0|0|0|1|0|0|Padrão|Standard
+P19C66212|-2|2|0|0|0|0|Mira integrada|Integrated Optic
+PC3AFC9E7|0|0|0|0|0|0|Sem a peça|Removal
+SA57AA164|4|-1
+PFB877597|0|0|0|1|0|0|Padrão|Standard
+P099C11C0|0|3|0|0|0|0|Especial|Aftermarket
+S96782F63|5|-1
+P64E96CF1|-5|0|0|0|0|0|Aftermath tático|Aftermath Tactical
+P8A62B7E3|-4|0|0|0|0|0|Brighthour tático|Brighthour Tactical
+S6CB52305|6|-1
+PFD54E5A5|0|0|0|1|0|0|30 tiros|30-Round
+P907ACD59|-4|0|0|0|0|0|40 tiros|40-Round
+S11DF8310|7|-1
+P76C78D85|0|0|0|1|0|0|Quebra-chamas|Flash Hider
+P085E77E2|-4|4|-5|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+PF9AC5A7E|-3|2|-3|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+P79AE92FF|-1|2|0|0|0|0|Freio de boca|Muzzle Brake
+S4B8C477A|8|-1
+P23E84644|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+PF3024398|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+PBD02787A|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+P2744AC1C|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P6C65FC44|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P6FAE7D22|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+P5AD9592B|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+P7245024F|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+S611CBAF9|26|-1
+P6C3BD892|0|0|0|1|0|0|Padrão|Standard
+PD389CB9D|1|0|0|0|0|0|Competição|Competition
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+WA13BCF8E|28C55020|5C7B1989
+SBD53ED9A|0|-1
+P9B083A9C|0|0|0|1|2|4|11" padrão|11" Standard
+P2CCAA71E|-4|0|4|0|4|4|16.5" longo|16.5" Long
+PCBD9D028|4|0|-4|0|2|0|7" curto|7" Short
+S0762CAE7|1|-1
+PBFB9DCEE|-5|5|0|0|0|0|Aftermath tático|Aftermath Tactical
+PE968304A|-3|3|0|0|0|0|Alpha Defense compacto|Alpha Defense Compact
+P246BA571|-3|3|0|0|0|0|Treadbound compacto|Treadbound Compact
+PDAAE91F8|-5|5|0|0|0|0|Treadbound tático|Treadbound Tactical
+SFC830A40|2|-1
+PE7BE1115|0|0|0|1|0|0|Padrão|Standard
+P14956AC3|0|0|0|0|0|0|Reto|Straight
+SEFF157AB|3|-1
+PCFCD58D8|0|0|0|1|8|2|Padrão|Standard
+PB4F613BD|0|0|0|0|4|2|Longo|Long
+P59FFCFF5|0|0|0|0|0|2|Curto|Short
+S07EF6CF5|4|-1
+P98AE8990|0|0|0|1|0|0|Padrão|Standard
+PAA6E2D0F|0|3|0|0|0|0|Dobrável|Folding
+S4C3512CF|5|-1
+PB1157C25|-5|0|0|0|0|0|Aftermath tático|Aftermath Tactical
+P83D521A5|-4|0|0|0|0|0|Brighthour tático|Brighthour Tactical
+SFF1A8F7C|6|-1
+P57FB9924|0|0|0|1|0|0|30 tiros, metal|30-Round Metal
+PF08BD2B2|4|0|0|0|0|0|20 tiros, metal|20-Round Metal
+P0E1F0E30|4|0|0|0|0|0|20 tiros, polímero|20-Round Polymer
+P6A573DDB|0|0|0|0|0|0|30 tiros, polímero|30-Round Polymer
+P1A860E8D|-4|0|0|0|0|0|40 tiros, metal|40-Round Metal
+P24782271|-4|0|0|0|0|0|40 tiros, polímero|40-Round Polymer
+SEB26E538|7|-1
+PEA18E520|0|0|0|1|0|0|Quebra-chamas|Flash Hider
+P6EB1A0DB|-2|3|0|0|0|0|Freio Aftermath|Aftermath Muzzle Brake
+PE6F7AF55|-3|2|-3|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+P64FE8D75|-1|2|0|0|0|0|Freio Deever Tech|Deever Tech Muzzle Brake
+PD1B184C9|-4|4|-5|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+PB78CB290|-3|4|0|0|0|0|Compensador LAB|LAB Compensator
+PDC56C99C|-1|2|0|0|0|0|Freio Vom Feuer|Vom Feuer Muzzle Brake
+SF208C2F0|8|-1
+P910AC650|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+P162DBE45|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+PA774730F|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+P205952A4|-2|2|0|0|0|0|Micro Convert|Convert Micro
+PC7D07A01|-7|8|7|0|0|0|Zoom 2× Flexor|Flexor 2× Fixed Zoom
+PE421A649|-8|8|8|0|0|0|Zoom 3× Flexor|Flexor 3× Fixed Zoom
+PEF669AE7|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P0B99700F|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+P54A56563|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+PD4BD8258|-5|5|0|0|0|0|Stiff Tip Ranger
+PF019B910|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+SF7E63D5E|9|-1
+P4A0639B1|0|0|0|1|0|0|Padrão|Standard
+P604F6643|7|-7|0|0|0|0|Leve|Light
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+W8D6185FC|4E4E82C8|D14DE608
+S6C9AA1B6|15|8
+S02474CD2|16|2
+S8CF182E6|23|12
+W5EA6E528|7FD4B26A|E3124708
+S369F6322|0|-1
+PFA88DB8A|0|0|0|1|0|0|10" padrão|10" Standard
+PDD72BC5B|4|0|-4|0|0|0|8.5" curto|8.5" Short
+S017AB80B|3|-1
+PE7C6E159|0|0|0|1|0|0|Padrão|Standard
+P0AFD1EBB|0|0|0|0|0|2|Tático|Tactical
+S3C7F65B9|5|-1
+P4324BF12|-5|0|0|0|2|0|Aftermath tático|Aftermath Tactical
+P257183AC|-4|0|0|0|2|0|Brighthour tático|Brighthour Tactical
+SC9D50F23|5|-1
+P04069870|-5|5|0|0|2|0|Aftermath tático|Aftermath Tactical
+P1AC7C5F2|-3|3|0|0|2|0|Alpha Defense compacto|Alpha Defense Compact
+P8FF858A5|-2|0|0|0|2|0|Brighthour compacto|Brighthour Compact
+PA1BAFC2A|-3|0|0|0|2|0|Convert compacto|Convert Compact
+PDDF4344B|-3|3|0|0|2|0|Treadbound compacto|Treadbound Compact
+S30CF1788|6|-1
+P242BE9F9|0|0|0|1|0|0|20 tiros|20-Round
+P33572918|-4|0|0|0|0|0|36 tiros|36-Round
+P29FE1666|-6|0|0|0|0|0|50 tiros|50-Round
+S9ADAE7B0|8|-1
+PC703F56B|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+PF6E2CCBC|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P63052D27|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+PE4A12839|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P0D7B4FFD|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P9CFB47DA|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+PBB392B7A|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+PD9BAC15C|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+S69B0600C|9|-1
+P8B1FC4EC|0|0|0|1|0|0|Padrão|Standard
+P8EF369CF|-8|8|0|0|0|0|Pesado|Heavy
+P63D01389|-5|5|0|0|0|0|Leve|Light
+PC7588786|2|-2|0|0|0|0|Removed
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+W4969611C|C486CE2B|B083398B
+S6C9AA1B6|15|8
+S02474CD2|16|2
+S8CF182E6|23|12
+W3B209582|7AC9B65D|75C8891D
+S943031FA|1|-1
+P998F165B|0|0|0|1|0|0|Deever Tech tático|Deever Tech Tactical
+P750E4D52|-2|2|0|0|0|0|Aftermath tático|Aftermath Tactical
+PA844B3C6|2|-2|0|0|0|0|Alpha Defense compacto|Alpha Defense Compact
+P65CA1937|5|-5|0|0|0|0|Apoio Deever Tech|Deever Tech Handstop
+PE7B0FB0A|2|-2|0|0|0|0|Treadbound compacto|Treadbound Compact
+S20DC7C72|5|-1
+PAEB232B5|-5|0|0|0|0|0|Aftermath tático|Aftermath Tactical
+P04DEDF11|-4|0|0|0|0|0|Brighthour tático|Brighthour Tactical
+S38D5CDEF|6|-1
+P545A541E|0|0|0|1|0|0|30 tiros|30-Round
+P66CC463E|4|0|0|0|0|0|20 tiros|20-Round
+PCD01394C|-4|0|0|0|0|0|40 tiros|40-Round
+S64BE7F46|7|-1
+PACC192B1|-3|2|-3|0|0|2|Silenciador|Suppressor
+S4F65D71B|8|-1
+PD109EFEC|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+PD915F0C2|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+PC231D23C|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+PEEE71C64|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P05FBDEFF|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+PD7287582|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+P85E75ED4|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+PBAB3BC99|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+SBCA99C60|9|-1
+P297672F9|0|0|0|1|0|0|Padrão|Standard
+PC63E209B|10|-10|0|0|0|0|Removed
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+W7115D13A|DB6F4FA0|8A61AC9B
+S20D21CDC|1|-1
+PE03724F3|0|0|0|0|0|0|Aftermath tático|Aftermath Tactical
+PD5840F8D|2|-2|0|0|0|0|Alpha Defense compacto|Alpha Defense Compact
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+WEC26DA4A|C42B23AF|FC8CDCA8
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+W63701876|5EA59A44|3CA840BD
+S907F4F9E|0|-1
+P5BEE4058|0|0|0|1|0|0|Padrão|Standard
+P4EB1A5DF|-3|0|3|0|0|0|Pesado|Heavy
+SA0372EEC|29|-1
+P49EEA88B|0|0|0|1|0|0|Padrão|Standard
+P9BA8CBFE|0|0|0|0|0|1|Tático|Tactical
+S2C3AF0A6|2|-1
+P9B92B564|0|0|0|1|0|0|Padrão, madeira|Standard Wood
+P8CFF983E|0|0|0|0|0|0|Moderno, polímero|Modern Polymer
+PBADA9982|0|0|0|0|0|0|Moderno, madeira|Modern Wood
+P847EABEB|0|0|0|0|0|0|Padrão, polímero|Standard Polymer
+SC2ECD281|4|-1
+PA500EB8E|0|0|0|1|0|0|Padrão|Standard
+PE5C06049|0|3|0|0|0|0|Brilho noturno|Night Glow
+SC81B0D17|5|-1
+P38F5754C|-2|0|0|0|1|0|Brighthour compacto|Brighthour Compact
+P134E29FE|-3|0|0|0|1|0|Convert compacto|Convert Compact
+SC5B5BC6F|6|-1
+P08AC41C7|0|0|0|1|0|0|8 tiros|8-Round
+P6F27DDD5|-3|0|0|0|0|0|10 tiros|10-Round
+P2F68482C|-4|0|0|0|0|0|15 tiros|15-Round
+SDA4A8058|30|-1
+P6AB4B4AD|0|0|0|0|0|0|Alargado|Flared
+SF7503AE7|7|-1
+P68553697|-3|2|-3|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+P91F589DF|-2|1|-2|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+P40FA16B8|-1|2|0|0|0|0|Compensador Duke|Duke Compensator
+PAC896DD5|-1|2|0|0|0|0|Compensador Fugazi|Fugazi Compensator
+P7245794E|-1|1|0|0|0|0|Freio de boca|Muzzle Brake
+P4DC6B051|0|0|0|0|0|0|Tampa da rosca|Thread Cap
+SE31B4727|8|-1
+PEB644A7B|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P669A40E5|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P79C256CF|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P895DF602|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+S9F76B69D|31|-1
+PC08D9253|0|0|0|1|0|0|Padrão|Standard
+PD2E336FE|0|0|0|0|0|0|Moderno|Modern
+SF14EB819|26|-1
+PF1EEF8F5|0|0|0|1|0|0|Padrão|Standard
+P2F54897F|1|0|0|0|0|0|Competição|Competition
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+W298D4E30|57D30765|CA5732BE
+SD63DF56E|0|-1
+P276D19EB|0|0|0|1|6|4|16.5" padrão|16.5" Standard
+P3BF0C2F2|6|0|-6|0|2|4|10.5" curto|10.5" Short
+PEDA1A655|4|0|-4|0|4|4|14.5" carabina|14.5" Carbine
+PDBB90284|-4|0|4|0|6|4|18" longo|18" Long
+P0D9EE64F|8|0|-8|0|2|4|7" pistola|7" Pistol
+S57515B88|1|-1
+P53F74B88|-5|5|0|0|4|0|Aftermath tático|Aftermath Tactical
+P82A128DB|-3|3|0|0|4|0|Alpha Defense compacto|Alpha Defense Compact
+P1C371202|-3|3|0|0|4|0|Treadbound compacto|Treadbound Compact
+P9308FFA4|-5|5|0|0|2|0|Treadbound tático|Treadbound Tactical
+S19164E97|2|-1
+PBFFA971C|0|0|0|1|0|0|Padrão|Standard
+PCE3D33A1|0|0|0|0|0|0|Tático|Tactical
+S15CEBAD3|3|-1
+PD4AFB193|0|0|0|1|12|2|Padrão|Standard
+PF83A78A8|0|0|0|0|12|2|Clássico|Classic
+P8A8D1D4B|0|0|0|0|4|2|Militar|Military
+PE5185264|0|0|0|0|12|4|Moderno|Modern
+P2910C2CC|0|0|0|0|12|6|Carabina tática|Tactical Carbine
+P2F384F1F|0|0|0|0|8|6|Tático longo|Tactical Long
+P4482F9B0|0|0|0|0|12|6|Tático médio|Tactical Midlength
+P390B62C5|0|0|0|0|4|6|Pistola tática|Tactical Pistol
+S0B2C9AD2|4|-1
+P87B76FAD|0|0|0|1|0|0|Padrão|Standard
+PE33D26B3|0|3|0|0|0|0|Especial|Aftermarket
+PD102823E|0|3|0|0|0|0|Dobrável|Folding
+S908FD4AE|5|-1
+P8D265C55|-5|0|0|0|2|0|Aftermath tático|Aftermath Tactical
+P77D431B1|-4|0|0|0|2|0|Brighthour tático|Brighthour Tactical
+SDFC84584|6|-1
+P2B2BF784|0|0|0|1|0|0|30 tiros, metal|30-Round Metal
+P58E0FEDB|4|0|0|0|0|0|20 tiros, metal|20-Round Metal
+P468E5A36|4|0|0|0|0|0|20 tiros, polímero|20-Round Polymer
+P4FE8C0F5|0|0|0|0|0|0|30 tiros, polímero|30-Round Polymer
+PE353389D|-4|0|0|0|0|0|40 tiros, metal|40-Round Metal
+PD5149C20|-4|0|0|0|0|0|40 tiros, polímero|40-Round Polymer
+S9D37D1A6|7|-1
+P9BA8A4F5|0|0|0|1|0|0|Quebra-chamas|Flash Hider
+PC0256DEE|-2|3|0|0|0|0|Freio Aftermath|Aftermath Muzzle Brake
+PF70AEB6B|-3|2|-3|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+PD87C9E58|-1|2|0|0|0|0|Freio Deever Tech|Deever Tech Muzzle Brake
+PDCC9B6E9|-4|4|-5|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+P89FA0198|-3|4|0|0|0|0|Compensador LAB|LAB Compensator
+SA801CF6D|8|-1
+PE3D4F124|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+PDA9C96B2|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P799A1CB0|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+P43FA6974|-2|2|0|0|0|0|Micro Convert|Convert Micro
+PC46E2FAE|-7|8|7|0|0|0|Zoom 2× Flexor|Flexor 2× Fixed Zoom
+PCEFBB8B9|-8|8|8|0|0|0|Zoom 3× Flexor|Flexor 3× Fixed Zoom
+PFB226B37|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+PD05623F7|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+P7D4DEF8C|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+P8D379DBB|-5|5|0|0|0|0|Stiff Tip Ranger
+PBAC978DE|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+S8B1087B1|32|-1
+P39C3A142|0|0|0|1|0|0|Padrão|Standard
+P0C05C5C7|1|0|0|0|0|0|Tático|Tactical
+SA6768E58|9|-1
+P456F700D|0|0|0|1|0|0|Padrão|Standard
+P0ACBC3F4|-7|7|0|0|0|0|Pesado|Heavy
+P0D4E3DF8|7|-7|0|0|0|0|Leve|Light
+P5242F7D1|8|-8|0|0|0|0|Removed
+SEEFA72F4|26|-1
+PD56C1F76|1|0|0|1|0|0|Competição|Competition
+P03AAFBF3|0|0|0|0|0|0|Padrão|Standard
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+W63900E61|31F89F84|BCD9891E
+SAC694091|0|-1
+PDB385B42|0|0|0|1|0|0|4.5" padrão|4.5" Standard
+PFBB67209|4|0|-4|0|0|0|2.5" curto|2.5" Short
+P41BE9AC7|-4|0|4|0|0|0|6.5" longo|6.5" Long
+S9B4AC63A|2|-1
+P2337EDD4|0|0|0|1|0|0|Padrão, madeira|Standard Wood
+P75959292|0|0|0|0|0|0|Moderno, polímero|Modern Polymer
+P83F568A2|0|0|0|0|0|0|Moderno, madeira|Modern Wood
+PF6F7D441|0|0|0|0|0|0|Padrão, polímero|Standard Polymer
+S42FF17F1|4|-1
+P6F9BD0BC|0|0|0|1|0|0|Padrão|Standard
+P7BD095F6|0|3|0|0|0|0|Brilho noturno|Night Glow
+SDE429D2D|8|-1
+P33ABBB3F|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P055ADE9A|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P7E669066|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+PB0AC74F1|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+WBB98E9A9|07258DB8|FA4D6775
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+WF6F083A9|3339B2CD|8B6E8985
+S9A37E24F|1|-1
+P9E322129|-5|5|0|0|0|0|Aftermath tático|Aftermath Tactical
+PFCC1DE4F|-3|3|0|0|0|0|Alpha Defense compacto|Alpha Defense Compact
+P20A7651B|-3|3|0|0|0|0|Treadbound compacto|Treadbound Compact
+PF268089D|-5|5|0|0|0|0|Treadbound tático|Treadbound Tactical
+SF169C2C6|7|-1
+P449BB9D2|0|0|0|1|0|0|Quebra-chamas|Flash Hider
+P565D5D55|-2|3|0|0|0|0|Freio de boca|Muzzle Brake
+P5AF60ACD|-4|4|-5|0|0|0|Silenciador|Suppressor
+S7DEBEF7D|8|-1
+P517353FC|-10|8|10|1|0|0|Zoom 4-12× Convert|Convert 4-12× Variable Zoom
+P1129278F|-9|8|9|0|0|0|Zoom 3-9× Aftermath|Aftermath 3-9× Variable Zoom
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+W2F824957|A09E1E6F|A10AB209
+SCBB11597|0|-1
+P917CB083|0|0|0|1|0|0|22" padrão|22" Standard
+P3923660B|4|0|-4|0|0|0|20" curto|20" Short
+S1BD14ADC|1|-1
+P4B70CABC|-5|5|0|0|0|0|Aftermath tático|Aftermath Tactical
+P79BD2758|-3|3|0|0|0|0|Alpha Defense compacto|Alpha Defense Compact
+PC89D9ED4|-3|3|0|0|0|0|Treadbound compacto|Treadbound Compact
+P166FBA7B|-5|5|0|0|0|0|Treadbound tático|Treadbound Tactical
+S100CB60C|7|-1
+P41559EC9|0|0|0|1|0|0|Quebra-chamas|Flash Hider
+PC434F4E4|-3|2|-3|0|0|0|Silenciador|Suppressor
+S56270167|8|-1
+PDC1E3E4B|-9|8|9|1|0|0|Zoom 3-9× Aftermath|Aftermath 3-9× Variable Zoom
+PFA933EE2|-10|8|10|0|0|0|Zoom 4-12× Convert|Convert 4-12× Variable Zoom
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+W29EB8AE0|E21F83C8|F953C2DB
+SFE360A25|0|-1
+P138EECE5|0|0|0|1|0|0|Padrão|Standard
+P04D04F68|-3|0|3|0|0|0|Pesado|Heavy
+S098627D6|2|-1
+PFDD6DB0F|0|0|0|1|0|0|Polímero|Polymer
+P44D1492F|0|0|0|0|0|0|Madeira|Wood
+SC2CE5BCB|4|-1
+P896CEA4D|0|0|0|1|0|0|Padrão|Standard
+P03BEC53F|0|3|0|0|0|0|Especial|Aftermarket
+S73103FB5|5|-1
+P2A0726BC|-2|0|0|0|0|0|Brighthour compacto|Brighthour Compact
+PF7BA4217|-3|0|0|0|0|0|Convert compacto|Convert Compact
+S59BEEB31|6|-1
+P2C987931|0|0|0|1|0|0|7 tiros|7-Round
+PBC5BAAD3|-3|0|0|0|0|0|10 tiros|10-Round
+SACF86385|8|-1
+P926A6E30|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P68959A87|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P5D6D3BB4|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P4F279F29|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+S09195D59|26|-1
+P9FADA6FD|0|0|0|1|0|0|Padrão|Standard
+P51D00B43|1|0|0|0|0|0|Competição|Competition
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+W1F1A340C|71213E59|C3885855
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+W73C0E6BD|04603BFB|33A00291
+S5B2F1205|1|-1
+P20595BA2|-5|5|0|0|2048|0|Aftermath tático|Aftermath Tactical
+P3216FF1D|-3|3|0|0|2048|0|Alpha Defense compacto|Alpha Defense Compact
+PAE90AA08|-3|3|0|0|2048|0|Treadbound compacto|Treadbound Compact
+P7CD2468C|-5|5|0|0|2048|0|Treadbound tático|Treadbound Tactical
+SF54B0E11|33|-1
+PD1F4B261|0|0|0|1|0|0|Madeira|Wood
+P56A8BBCB|0|0|0|0|0|0|Especial|Aftermarket
+P21E3517E|0|0|0|0|0|0|Polímero|Polymer
+P2C2966C9|0|0|0|0|0|2048|Tático|Tactical
+S7BED779F|4|-1
+PC0C11257|0|0|0|1|0|0|Padrão|Standard
+P7E6C9BA8|0|3|0|0|0|0|Brilho noturno|Night Glow
+S91D5115B|5|-1
+P9C49F7C1|-5|0|0|0|0|0|Aftermath tático|Aftermath Tactical
+P3331A592|-4|0|0|0|0|0|Brighthour tático|Brighthour Tactical
+SF52CD30E|7|-1
+P13E3192F|-3|4|0|0|0|0|Choke modificado|Modified Choke
+PEAAFF938|-3|2|-3|0|0|0|Silenciador|Suppressor
+S126441A5|8|-1
+P2086F623|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+P866B8B8C|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P45E3C0DC|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+P7859EF69|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P2EFD6825|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P87BF6552|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+P221ECE68|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+PC4945EFB|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+S8DC06053|34|-1
+PA657BDAF|0|0|0|1|8|1024|Padrão|Standard
+P8AA88651|0|0|0|0|8|1024|Clássico|Classic
+SDBB4E63C|35|-1
+PB51E6208|0|0|0|0|0|0|Porta-cartuchos|Shell Holder
+S30472525|9|-1
+P9102221D|0|0|0|1|0|0|Polímero|Polymer
+PD3A5B7C4|5|-5|0|0|1024|8|Removed
+PFD9C4B8E|-3|3|0|0|0|0|Madeira|Wood
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+W13A8DC79|6A05D6BC|D7979509
+S1FAD91BB|0|-1
+P47E8B229|0|0|0|1|0|0|19" padrão|19" Standard
+P3BAE99B5|4|0|-4|0|0|0|16.5" curto|16.5" Short
+S3272EEDB|7|-1
+PEEAD0309|-3|2|-3|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+P246E6E8B|-4|4|-5|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+S1360B058|8|-1
+PC9A22553|-9|8|9|1|0|0|Zoom 3-9× Aftermath|Aftermath 3-9× Variable Zoom
+P77B7FB86|-10|8|10|0|0|0|Zoom 4-12× Convert|Convert 4-12× Variable Zoom
+S1FBDD9E9|32|-1
+P6A28ED32|0|0|0|1|0|0|Padrão|Standard
+P4BB7B050|0|0|0|0|0|0|Moderno|Modern
+S7DC15439|32|-1
+PEAC8528E|0|0|0|1|0|0|Padrão|Standard
+PD84AAD93|1|0|0|0|0|0|Moderno|Modern
+P1C9E3639|1|0|0|0|0|0|Tático|Tactical
+S5C17DA18|9|-1
+P3968C3FA|0|0|0|1|0|0|Padrão, madeira|Standard Wood
+P3391B84C|4|-4|0|0|0|0|Moderno, polímero|Modern Polymer
+P9C511527|2|-2|0|0|0|0|Moderno, madeira|Modern Wood
+PD9C532A7|-2|2|0|0|0|0|Elevado, polímero|Riser Polymer
+P29CE70C1|-3|3|0|0|0|0|Elevado, madeira|Riser Wood
+P958608F1|3|-3|0|0|0|0|Padrão, polímero|Standard Polymer
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+WF238661C|8840974A|5E3316E5
+SC52DA6A6|0|-1
+PC470AE9D|0|0|0|1|0|0|18" padrão|18" Standard
+PE84AF651|-4|0|4|0|0|4|22.5" longo|22.5" Long
+S5B2F1205|1|-1
+P20595BA2|-5|5|0|0|2048|0|Aftermath tático|Aftermath Tactical
+P3216FF1D|-3|3|0|0|2048|0|Alpha Defense compacto|Alpha Defense Compact
+PAE90AA08|-3|3|0|0|2048|0|Treadbound compacto|Treadbound Compact
+P7CD2468C|-5|5|0|0|2048|0|Treadbound tático|Treadbound Tactical
+SF54B0E11|33|-1
+PD1F4B261|0|0|0|1|0|0|Madeira|Wood
+P56A8BBCB|0|0|0|0|0|0|Especial|Aftermarket
+P21E3517E|0|0|0|0|0|0|Polímero|Polymer
+P2C2966C9|0|0|0|0|0|2048|Tático|Tactical
+S7BED779F|4|-1
+PC0C11257|0|0|0|1|0|0|Padrão|Standard
+P7E6C9BA8|0|3|0|0|0|0|Brilho noturno|Night Glow
+S91D5115B|5|-1
+P9C49F7C1|-5|0|0|0|0|0|Aftermath tático|Aftermath Tactical
+P3331A592|-4|0|0|0|0|0|Brighthour tático|Brighthour Tactical
+S13B596CF|6|-1
+P07CA98B8|0|0|0|1|0|0|5 tiros|5-Round
+P64C8511F|-6|0|0|0|4|0|10 tiros|10-Round
+P3187151C|-4|0|0|0|0|0|8 tiros|8-Round
+SF52CD30E|7|-1
+P13E3192F|-3|4|0|0|0|0|Choke modificado|Modified Choke
+PEAAFF938|-3|2|-3|0|0|0|Silenciador|Suppressor
+S126441A5|8|-1
+P2086F623|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+P866B8B8C|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P45E3C0DC|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+P7859EF69|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P2EFD6825|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P87BF6552|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+P221ECE68|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+PC4945EFB|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+S8DC06053|34|-1
+PA657BDAF|0|0|0|1|8|1024|Padrão|Standard
+P8AA88651|0|0|0|0|8|1024|Clássico|Classic
+SDBB4E63C|35|-1
+PB51E6208|0|0|0|0|0|0|Porta-cartuchos|Shell Holder
+SDAE7139A|9|-1
+PFB6607A7|0|0|0|1|0|0|Padrão, madeira|Standard Wood
+P0FC49ED1|7|-7|0|0|1024|8|Leve|Light
+P533C104D|5|-5|0|0|1024|8|Modular
+PB2C3A5F2|2|-2|0|0|0|0|Acolchoado, polímero|Padded Polymer
+P9C827970|-3|3|0|0|0|0|Acolchoado, madeira|Padded Wood
+PA5B75C47|3|-3|0|0|0|0|Padrão, polímero|Standard Polymer
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+W2E40179C|8272885D|AFC4AB95
+S456C2F82|33|-1
+PB139CA1C|0|0|0|1|0|0|Polímero|Polymer
+P5BAF210B|0|0|0|0|0|0|Madeira|Wood
+S08666F6B|4|-1
+P133F2640|0|0|0|1|0|0|Padrão|Standard
+P150E12CB|0|3|0|0|0|0|Brilho noturno|Night Glow
+S32ABEC53|5|-1
+P39FB7A3E|-5|0|0|0|0|0|Aftermath tático|Aftermath Tactical
+P0FC225CC|-4|0|0|0|0|0|Brighthour tático|Brighthour Tactical
+S7A03BC8C|7|-1
+P433E203A|-3|4|0|0|0|0|Choke modificado|Modified Choke
+P153ADEB3|-3|2|-3|0|0|0|Silenciador|Suppressor
+S1CBB0A19|8|-1
+P7168AF4E|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+P1164DE7A|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P5B2282C2|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+P1F2C7A09|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P5D09423C|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P4660E404|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+P48C419AE|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+PF414BF6D|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+S5A55E8E9|32|-1
+P253E19B9|0|0|0|1|0|0|Padrão|Standard
+P32E43505|1|0|0|0|0|0|Tático|Tactical
+S3EB31EB3|35|-1
+PE763247B|0|0|0|0|0|0|Porta-cartuchos|Shell Holder
+S700DE90D|9|-1
+PFAAB9E05|0|0|0|1|0|0|Polímero|Polymer
+PD58B8DB8|-3|3|0|0|0|0|Madeira|Wood
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+WB46F4EFE|8DD79903|DA862409
+S741525AB|0|-1
+P505E4B62|0|0|0|1|0|0|Padrão|Standard
+PEEC89F67|-3|0|3|0|0|0|Pesado|Heavy
+SE5120B4E|2|-1
+PEE48726A|0|0|0|1|0|0|Polímero|Polymer
+PBC8A0EEE|0|0|0|0|0|0|Madeira|Wood
+SFCD39FE0|4|-1
+P629F205A|0|0|0|1|0|0|Padrão|Standard
+PD9E83DC4|0|3|0|0|0|0|Especial|Aftermarket
+S155872EB|6|-1
+P5F5BC59F|-4|0|0|1|0|0|30 tiros|30-Round
+P3C7FCAB1|0|0|0|0|0|0|15 tiros|15-Round
+P94A6BC7F|-3|0|0|0|0|0|20 tiros|20-Round
+S6CAAF425|30|-1
+P97083091|0|0|0|0|0|0|Alargado|Flared
+S386173CC|7|-1
+P9377E92E|-1|2|0|1|0|0|Compensador Girardi|Girardi Compensator
+P50C0E27C|-3|2|-3|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+P42B2465F|-2|1|-2|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+PB7F4B227|-1|2|0|0|0|0|Compensador Fugazi|Fugazi Compensator
+PAA86174A|-1|1|0|0|0|0|Freio de boca|Muzzle Brake
+PA95914E4|0|0|0|0|0|0|Tampa da rosca|Thread Cap
+S7E6AC7CC|8|-1
+PA4226C5F|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P92DBC9D2|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P8DB9ECC6|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P78DCC30C|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+S747EB7EB|31|-1
+P67D95084|0|0|0|1|0|0|Padrão|Standard
+P798CF3EB|0|0|0|0|0|0|Moderno|Modern
+SD819B52F|26|-1
+P8E5FDF83|0|0|0|1|0|0|Padrão|Standard
+P5987EB56|1|0|0|0|0|0|Competição|Competition
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+W362C337E|8FC3C407|C4EEF685
+S741525AB|0|-1
+P505E4B62|0|0|0|1|0|0|Padrão|Standard
+PEEC89F67|-3|0|3|0|0|0|Pesado|Heavy
+SADD6759E|29|-1
+P2AE4A682|0|0|0|1|0|0|Padrão|Standard
+P03B35814|0|0|0|0|0|1|Tático|Tactical
+SE5120B4E|2|-1
+PEE48726A|0|0|0|1|0|0|Polímero|Polymer
+PBC8A0EEE|0|0|0|0|0|0|Madeira|Wood
+SFCD39FE0|4|-1
+P629F205A|0|0|0|1|0|0|Padrão|Standard
+PD9E83DC4|0|3|0|0|0|0|Especial|Aftermarket
+S669AEEEE|5|-1
+P01F12461|-2|0|0|0|1|0|Brighthour compacto|Brighthour Compact
+P1032C0E4|-3|0|0|0|1|0|Convert compacto|Convert Compact
+S155872EB|6|-1
+P3C7FCAB1|0|0|0|1|0|0|15 tiros|15-Round
+P94A6BC7F|-3|0|0|0|0|0|20 tiros|20-Round
+P5F5BC59F|-4|0|0|0|0|0|30 tiros|30-Round
+S6CAAF425|30|-1
+P97083091|0|0|0|0|0|0|Alargado|Flared
+S386173CC|7|-1
+P50C0E27C|-3|2|-3|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+P42B2465F|-2|1|-2|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+PB7F4B227|-1|2|0|0|0|0|Compensador Fugazi|Fugazi Compensator
+P9377E92E|-1|2|0|0|0|0|Compensador Girardi|Girardi Compensator
+PAA86174A|-1|1|0|0|0|0|Freio de boca|Muzzle Brake
+PA95914E4|0|0|0|0|0|0|Tampa da rosca|Thread Cap
+S7E6AC7CC|8|-1
+PA4226C5F|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P92DBC9D2|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P8DB9ECC6|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P78DCC30C|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+S747EB7EB|31|-1
+P67D95084|0|0|0|1|0|0|Padrão|Standard
+P798CF3EB|0|0|0|0|0|0|Moderno|Modern
+SD819B52F|26|-1
+P8E5FDF83|0|0|0|1|0|0|Padrão|Standard
+P5987EB56|1|0|0|0|0|0|Competição|Competition
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+WA4C51AAE|2026EBBB|4BCA61CF
+S5FE04E87|1|-1
+P807D0A04|-5|5|0|0|2|0|Aftermath tático|Aftermath Tactical
+PEBE3E0D0|-3|3|0|0|2|0|Alpha Defense compacto|Alpha Defense Compact
+P068AC0CF|-3|3|0|0|2|0|Treadbound compacto|Treadbound Compact
+PFD8AAE9B|-5|5|0|0|2|0|Treadbound tático|Treadbound Tactical
+SE5CAC313|3|-1
+PD964E748|0|0|0|1|0|0|Padrão|Standard
+P83263ACC|0|0|0|0|0|2|Tático|Tactical
+SBA065FBC|5|-1
+P3D091B62|-5|0|0|0|0|0|Aftermath tático|Aftermath Tactical
+P2B787839|-4|0|0|0|0|0|Brighthour tático|Brighthour Tactical
+SCC7F06B8|7|-1
+P6804493C|-3|4|0|0|0|0|Choke modificado|Modified Choke
+P44FB9C6F|-3|2|-3|0|0|0|Silenciador|Suppressor
+SD76422F8|8|-1
+P79AB338C|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+P575FFEE9|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P68159061|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+P691A225D|-2|2|0|0|0|0|Micro Convert|Convert Micro
+PB3B79AE6|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+PC64FF80B|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+PE2FF7975|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+PA2F43154|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+SA58ED36F|32|-1
+PB82AF9A0|0|0|0|1|0|0|Padrão|Standard
+P384679D9|1|0|0|0|0|0|Tático|Tactical
+SD0E25806|35|-1
+P6168BFF0|0|0|0|0|0|0|Porta-cartuchos|Shell Holder
+SF1A766E4|9|-1
+PBE1CE184|0|0|0|1|0|0|Padrão|Standard
+PF3264B96|7|-7|0|0|0|0|Leve|Light
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+W218CBD7D|36F489AD|14D0F57D
+S456C2F82|33|-1
+PB139CA1C|0|0|0|1|0|0|Polímero|Polymer
+P5BAF210B|0|0|0|0|0|0|Madeira|Wood
+S08666F6B|4|-1
+P133F2640|0|0|0|1|0|0|Padrão|Standard
+P150E12CB|0|3|0|0|0|0|Brilho noturno|Night Glow
+S32ABEC53|5|-1
+P39FB7A3E|-5|0|0|0|0|0|Aftermath tático|Aftermath Tactical
+P0FC225CC|-4|0|0|0|0|0|Brighthour tático|Brighthour Tactical
+S7A03BC8C|7|-1
+P433E203A|-3|4|0|0|0|0|Choke modificado|Modified Choke
+P153ADEB3|-3|2|-3|0|0|0|Silenciador|Suppressor
+S1CBB0A19|8|-1
+P7168AF4E|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+P1164DE7A|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P5B2282C2|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+P1F2C7A09|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P5D09423C|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P4660E404|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+P48C419AE|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+PF414BF6D|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+S5A55E8E9|32|-1
+P253E19B9|0|0|0|1|0|0|Padrão|Standard
+P32E43505|1|0|0|0|0|0|Tático|Tactical
+S3EB31EB3|35|-1
+PE763247B|0|0|0|0|0|0|Porta-cartuchos|Shell Holder
+S760574E6|9|-1
+P22A082D6|0|0|0|1|0|0|Polímero|Polymer
+PA56CB0F0|-3|3|0|0|0|0|Madeira|Wood
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+W8A47693C|6D6A06CF|D4CA8A71
+S6269CE3F|5|-1
+P395FC448|-5|0|0|0|0|0|Aftermath tático|Aftermath Tactical
+P1246F617|-4|0|0|0|0|0|Brighthour tático|Brighthour Tactical
+S86540947|7|-1
+P8FF7A1F3|-3|4|0|0|0|0|Choke modificado|Modified Choke
+P402D509C|-3|2|-3|0|0|0|Silenciador|Suppressor
+S1FD7EFE6|8|-1
+PE234CFBD|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+PC68531B3|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+PEB51E1F7|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+PBBBB1C1F|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P509A7F05|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+PEE582BCD|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+P6284A2E1|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+PC0C350A4|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+SD044D480|35|-1
+P85BC28AC|0|0|0|0|0|0|Porta-cartuchos|Shell Holder
+S7BDAA6D8|9|-1
+P74567EBF|0|0|0|1|0|0|Padrão|Standard
+PA3C787A9|10|-10|0|0|0|0|Removed
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+WF2FB85F4|44FDAD6B|A1BF5C2B
+S5BEA2223|1|-1
+P64F77195|-3|5|0|0|0|0|Aftermath tático|Aftermath Tactical
+P3A331C01|-2|3|0|0|0|0|Alpha Defense compacto|Alpha Defense Compact
+PB40E6D3C|-2|3|0|0|0|0|Treadbound compacto|Treadbound Compact
+P95E830F0|-3|5|0|0|0|0|Treadbound tático|Treadbound Tactical
+SFC5EEACA|5|-1
+P820BD926|-4|0|0|0|0|0|Aftermath tático|Aftermath Tactical
+P68C8A6A0|-2|0|0|0|0|0|Brighthour tático|Brighthour Tactical
+S40844537|7|-1
+PFD93E77A|-2|3|0|0|0|0|Freio Aftermath|Aftermath Muzzle Brake
+P00E351C7|-2|2|-3|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+P4239F0C1|-1|2|0|0|0|0|Freio Deever Tech|Deever Tech Muzzle Brake
+P133CF67A|-3|4|-5|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+PD9E8A024|0|0|0|0|0|0|Quebra-chamas Duke|Duke Flash Hider
+P7F096F90|0|0|0|0|0|0|Quebra-chamas Goodwin|Goodwin Flash Hider
+P26E83A1E|-3|4|0|0|0|0|Compensador LAB|LAB Compensator
+S52816AA4|8|-1
+PE122606C|-3|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+P8EFA1EB4|-1|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P0E64BAEC|-3|4|0|0|0|0|Holográfica Convert|Convert Holo
+P7CA879D1|-1|2|0|0|0|0|Micro Convert|Convert Micro
+PEAADC212|-4|8|7|0|0|0|Zoom 2× Flexor|Flexor 2× Fixed Zoom
+PAC971C8D|-5|8|8|0|0|0|Zoom 3× Flexor|Flexor 3× Fixed Zoom
+P87D64DEB|-1|2|0|0|0|0|Micro Flexor|Flexor Micro
+P9C7FC896|-2|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+P9638EAB0|-1|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+P8D5EAA54|-3|5|0|0|0|0|Stiff Tip Ranger
+PC7489E2B|-2|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+W1FEF3CBD|D0685340|BA673DE7
+S06FF21B4|10|6
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+W5DDF8E20|482DBF8A|9021A6C9
+S06FF21B4|10|6
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+WB0942FB7|27608C92|7DDB40FE
+S68CE64DA|0|-1
+P33369E6D|0|0|0|1|0|0|4" padrão|4" Standard
+P3B07612A|4|0|-4|0|0|0|2.5" curto|2.5" Short
+P53F4B29C|-4|0|4|0|0|0|6" longo|6" Long
+SB54315C0|2|-1
+PDBEF5706|0|0|0|1|0|0|Madeira|Wood
+P402460CA|0|0|0|0|0|0|Polímero|Polymer
+PA2B46489|0|0|0|0|0|0|Borracha|Rubber
+SE95FF760|4|-1
+P98063D05|0|0|0|1|0|0|Padrão|Standard
+P5D8CBB9C|0|3|0|0|0|0|Especial|Aftermarket
+S1A288661|8|-1
+P12D2EDE0|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P3899B971|-2|2|0|0|0|0|Micro Convert|Convert Micro
+PC1C930D7|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P977DDC41|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+S2BE9C133|26|-1
+P7345A6A8|0|0|0|1|0|0|Padrão|Standard
+P858ECB3A|1|0|0|0|0|0|Competição|Competition
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+WE685E32F|96FAC192|B5704D02
+S9C36260F|0|-1
+PEC3EDF2A|0|0|0|1|0|0|16" padrão|16" Standard
+P8C469F6B|4|0|-4|0|0|0|14" carabina|14" Carbine
+S11B0C37F|1|-1
+P9FD9A601|-5|5|0|0|2|0|Aftermath tático|Aftermath Tactical
+PAF6C4526|-3|3|0|0|2|0|Alpha Defense compacto|Alpha Defense Compact
+PA6728ECB|-3|3|0|0|2|0|Treadbound compacto|Treadbound Compact
+PB4812AE8|-5|5|0|0|2|0|Treadbound tático|Treadbound Tactical
+SF81C2155|3|-1
+PFEF2B284|0|0|0|1|0|2|Padrão|Standard
+PA6C09D9E|0|0|0|0|0|2|Tático|Tactical
+SB7F4F6F4|5|-1
+P309CB2A9|-5|0|0|0|2|0|Aftermath tático|Aftermath Tactical
+P549A5DD8|-2|0|0|0|2|0|Brighthour compacto|Brighthour Compact
+P403651DC|-4|0|0|0|2|0|Brighthour tático|Brighthour Tactical
+P04F63E8D|-3|0|0|0|2|0|Convert compacto|Convert Compact
+SBB4493FA|6|-1
+PF51C614F|0|0|0|1|0|0|17 tiros|17-Round
+PD600518E|-4|0|0|0|0|0|24 tiros|24-Round
+P02D02F85|-6|0|0|0|0|0|33 tiros|33-Round
+S39016E3E|7|-1
+PA563F4ED|0|0|0|1|0|0|Tampa da rosca|Thread Cap
+PD0D6E977|-2|3|0|0|0|0|Freio Aftermath|Aftermath Muzzle Brake
+PD4E0CEAB|-4|4|-5|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+PBF98C6FB|-1|2|0|0|0|0|Freio Deever Tech|Deever Tech Muzzle Brake
+P7718131B|-3|2|-3|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+PB157AA81|0|0|0|0|0|0|Quebra-chamas|Flash Hider
+P9CA5811D|-3|4|0|0|0|0|Compensador LAB|LAB Compensator
+SF51853B1|8|-1
+P04FB457E|-9|8|9|0|0|0|Zoom 3-9× Aftermath|Aftermath 3-9× Variable Zoom
+PA31BD57B|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+PE29493A0|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P914C31DC|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+P0FACEDD0|-2|2|0|0|0|0|Micro Convert|Convert Micro
+PFDFF618B|-7|8|7|0|0|0|Zoom 2× Flexor|Flexor 2× Fixed Zoom
+P4A914336|-8|8|8|0|0|0|Zoom 3× Flexor|Flexor 3× Fixed Zoom
+P98442E86|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P5723461F|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+P456E08DB|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+P663CE452|-5|5|0|0|0|0|Stiff Tip Ranger
+PFBAD0F34|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+S637963D4|34|-1
+PB3EB9A47|0|0|0|1|8|1024|Padrão|Standard
+P34D51C0C|0|0|0|0|8|1024|Tático|Tactical
+S932F7752|9|-1
+P4894C49F|0|0|0|1|0|0|Padrão|Standard
+P7C9FF641|7|-7|0|0|1024|8|Leve|Light
+P4F6A9BD7|5|-5|0|0|1024|8|Modular
+SAE14354A|26|-1
+P4F824592|0|0|0|1|0|0|Padrão|Standard
+P00EBA866|1|0|0|0|0|0|Competição|Competition
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+W796A1F2A|CCDA8282|0C7ED785
+SF7FBD35C|0|-1
+P3F69A34E|0|0|0|1|0|0|8" padrão|8" Standard
+P0574A516|-4|0|4|0|0|0|8" pesado|8" Heavy
+S547C6158|36|-1
+PE9B2CF80|0|0|0|1|0|0|Padrão|Standard
+P3DB9C836|0|0|0|0|0|0|Gravado|Engraved
+SCE4ECCF2|37|-1
+PF40C4569|0|0|0|0|0|0|Polímero|Polymer
+P56481C72|0|0|0|0|0|0|Borracha|Rubber
+P80D05EF3|0|0|0|0|0|0|Madeira|Wood
+SE6DBA98B|8|-1
+PF542FFDD|-9|8|9|0|0|0|Zoom 3-9× Aftermath|Aftermath 3-9× Variable Zoom
+PF7843C7A|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+PF6D43B1A|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P1D83B41C|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P2EE4D6DE|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+W9A605B86|6DB9C4EE|28DBDBE2
+S69CE2ADD|37|-1
+P022B6EE0|0|0|0|1|0|0|Madeira|Wood
+P5C7F1241|0|0|0|0|0|0|Polímero|Polymer
+S43062157|34|-1
+PC16D5888|0|0|0|1|8|1024|Padrão|Standard
+PE3951CCB|0|0|0|0|8|1024|Tático|Tactical
+S499D1B91|9|-1
+P9A68249D|0|0|0|1|0|0|Padrão, madeira|Standard Wood
+P65B51DE1|7|-7|0|0|1024|8|Leve|Light
+P6EFC306F|5|-5|0|0|1024|8|Modular
+P87A41DEA|3|-3|0|0|0|0|Padrão, polímero|Standard Polymer
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+W1CDD313E|A4DBD8CA|F1ED4101
+SFB42D686|0|-1
+PB7AF74ED|0|0|0|1|0|0|16" padrão|16" Standard
+P816E086B|-4|0|4|0|0|0|18" longo|18" Long
+S5F7B9511|1|-1
+P88829F8D|-5|5|0|0|0|0|Aftermath tático|Aftermath Tactical
+P712A70D9|-3|3|0|0|0|0|Alpha Defense compacto|Alpha Defense Compact
+P8C775ABC|-3|3|0|0|0|0|Treadbound compacto|Treadbound Compact
+P7E1DBE09|-5|5|0|0|0|0|Treadbound tático|Treadbound Tactical
+S94E13DB5|2|-1
+P13229DD1|0|0|0|1|0|0|Padrão|Standard
+P20BB3902|0|0|0|0|0|0|Tático|Tactical
+S37CCA895|3|-1
+P3B3EB55D|0|0|0|1|0|0|Padrão|Standard
+P5D1B0B6F|0|0|0|0|0|0|Tático|Tactical
+S59B77B43|25|-1
+P39DDC11D|0|0|0|1|0|0|Padrão|Standard
+PBDB41DD7|-2|2|0|0|0|0|Mira integrada|Integrated Optic
+SC51809BB|5|-1
+P6929C5A9|-5|0|0|0|0|0|Aftermath tático|Aftermath Tactical
+P5EDC310E|-4|0|0|0|0|0|Brighthour tático|Brighthour Tactical
+SDBD3CA8F|6|-1
+P858771E4|0|0|0|1|0|0|30 tiros, polímero|30-Round Polymer
+P92526567|4|0|0|0|0|0|20 tiros, metal|20-Round Metal
+P841B48F9|4|0|0|0|0|0|20 tiros, polímero|20-Round Polymer
+P3AF0DCB8|0|0|0|0|0|0|30 tiros, metal|30-Round Metal
+P06B773C3|-4|0|0|0|0|0|40 tiros, metal|40-Round Metal
+P98901776|-4|0|0|0|0|0|40 tiros, polímero|40-Round Polymer
+S480546E9|7|-1
+P70092165|0|0|0|1|0|0|Quebra-chamas Hillinger|Hillinger Flash Hider
+P010404E1|-2|3|0|0|0|0|Freio Aftermath|Aftermath Muzzle Brake
+P23EA9F82|-3|2|-3|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+P30256323|-1|2|0|0|0|0|Freio Deever Tech|Deever Tech Muzzle Brake
+P31C13B2F|-4|4|-5|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+PE5884DEA|0|0|0|0|0|0|Quebra-chamas Duke|Duke Flash Hider
+P12D2287D|-3|4|0|0|0|0|Compensador LAB|LAB Compensator
+S1CE22F73|8|-1
+PA822D0DB|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+P63CFF8D5|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+PE7574F43|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+P5190D457|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P88D2D81B|-7|8|7|0|0|0|Zoom 2× Flexor|Flexor 2× Fixed Zoom
+P61141D6E|-8|8|8|0|0|0|Zoom 3× Flexor|Flexor 3× Fixed Zoom
+P56B95BDD|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P7DC805E8|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+P2C0F0689|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+PE821DA9A|-5|5|0|0|0|0|Stiff Tip Ranger
+PF63E76D3|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+SD0C15A3B|9|-1
+P7549AB39|0|0|0|1|0|0|Padrão|Standard
+P5B8A77BB|-5|5|0|0|0|0|Pesado|Heavy
+SB89AF8B2|26|-1
+PD197DFD3|0|0|0|1|0|0|Padrão|Standard
+PDAEDF27F|1|0|0|0|0|0|Competição|Competition
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+WACBF3E81|79EACD20|388F0B4F
+S03D6567C|0|-1
+PFF4DF941|0|0|0|1|0|0|20" padrão|20" Standard
+P8E0A16BB|4|0|-4|0|0|0|18" curto|18" Short
+S130043F4|37|-1
+P18CFE777|0|0|0|1|0|0|Polímero|Polymer
+P0979C8CB|0|0|0|0|0|0|Madeira|Wood
+SF24CEFBB|37|-1
+P68A0EF81|0|0|0|1|0|0|Madeira|Wood
+P5570491C|3|-3|0|0|0|0|Polímero|Polymer
+SE1A080E9|6|-1
+P23BE111D|0|0|0|1|0|0|20 tiros|20-Round
+P12F8EFAB|4|0|0|0|0|0|10 tiros|10-Round
+P00AD4B14|-4|0|0|0|0|0|30 tiros|30-Round
+S14E01E0C|7|-1
+PE060BE6E|0|0|0|1|0|0|Quebra-chamas Hillinger|Hillinger Flash Hider
+P17FAADA1|-2|3|0|0|0|0|Freio Aftermath|Aftermath Muzzle Brake
+P047BB728|-3|2|-3|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+P0548083C|-1|2|0|0|0|0|Freio Deever Tech|Deever Tech Muzzle Brake
+P0F16CC5E|-4|4|-5|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+PCE9C1AE5|0|0|0|0|0|0|Quebra-chamas Duke|Duke Flash Hider
+PE1D54157|-3|4|0|0|0|0|Compensador LAB|LAB Compensator
+S0C099F66|8|-1
+PF37E5781|-9|8|9|0|0|0|Zoom 3-9× Aftermath|Aftermath 3-9× Variable Zoom
+P68DDAE1F|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+PE6CC2AA6|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P73C8C3F9|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+PB87F4E0D|-2|2|0|0|0|0|Micro Convert|Convert Micro
+PAC021A7D|-7|8|7|0|0|0|Zoom 2× Flexor|Flexor 2× Fixed Zoom
+PD51E03B0|-8|8|8|0|0|0|Zoom 3× Flexor|Flexor 3× Fixed Zoom
+PD415C88B|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P00078A6C|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+PEAF1F643|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+P36C5F7E8|-5|5|0|0|0|0|Stiff Tip Ranger
+P916FAD3A|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+WCF339C0D|15CAB0CF|14212680
+S03D6567C|0|-1
+PFF4DF941|0|0|0|1|0|0|20" padrão|20" Standard
+P8E0A16BB|4|0|-4|0|0|0|18" curto|18" Short
+SC3689853|1|-1
+P224ADFE6|-5|5|0|0|1|0|Aftermath tático|Aftermath Tactical
+PD00FBB71|-3|3|0|0|1|0|Alpha Defense compacto|Alpha Defense Compact
+PDE06D73F|-3|3|0|0|1|0|Treadbound compacto|Treadbound Compact
+P1735499B|-5|5|0|0|1|0|Treadbound tático|Treadbound Tactical
+SE83ED135|5|-1
+PD8219BCD|-5|0|0|0|1|0|Aftermath tático|Aftermath Tactical
+P3CD7654B|-4|0|0|0|1|0|Brighthour tático|Brighthour Tactical
+SE1A080E9|6|-1
+P23BE111D|0|0|0|1|0|0|20 tiros|20-Round
+P12F8EFAB|4|0|0|0|0|0|10 tiros|10-Round
+P00AD4B14|-4|0|0|0|0|0|30 tiros|30-Round
+S14E01E0C|7|-1
+P17FAADA1|-2|3|0|0|0|0|Freio Aftermath|Aftermath Muzzle Brake
+P047BB728|-3|2|-3|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+P0548083C|-1|2|0|0|0|0|Freio Deever Tech|Deever Tech Muzzle Brake
+P0F16CC5E|-4|4|-5|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+PCE9C1AE5|0|0|0|0|0|0|Quebra-chamas Duke|Duke Flash Hider
+PE060BE6E|0|0|0|0|0|0|Quebra-chamas Hillinger|Hillinger Flash Hider
+PE1D54157|-3|4|0|0|0|0|Compensador LAB|LAB Compensator
+S0C099F66|8|-1
+PF37E5781|-9|8|9|0|0|0|Zoom 3-9× Aftermath|Aftermath 3-9× Variable Zoom
+P68DDAE1F|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+PE6CC2AA6|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P73C8C3F9|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+PB87F4E0D|-2|2|0|0|0|0|Micro Convert|Convert Micro
+PAC021A7D|-7|8|7|0|0|0|Zoom 2× Flexor|Flexor 2× Fixed Zoom
+PD51E03B0|-8|8|8|0|0|0|Zoom 3× Flexor|Flexor 3× Fixed Zoom
+PD415C88B|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P00078A6C|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+PEAF1F643|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+P36C5F7E8|-5|5|0|0|0|0|Stiff Tip Ranger
+P916FAD3A|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+W6B992EEE|71213E59|C3885855
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+W5875B5DC|BE0CA251|8926A49B
+SB580DDAB|0|-1
+P1F1E807F|0|0|0|1|0|0|Padrão|Standard
+P55E4EE0B|-3|0|3|0|0|0|Pesado|Heavy
+SCFE1986B|29|-1
+PFD17E8EA|0|0|0|1|0|0|Padrão|Standard
+PEF4D4D55|0|0|0|0|0|1|Tático|Tactical
+SA22589B9|4|-1
+P3BFF743D|0|0|0|1|0|0|Padrão|Standard
+PDAB26DD0|0|3|0|0|0|0|Brilho noturno|Night Glow
+S2BED60DF|5|-1
+P7FDAFDBC|-2|0|0|0|1|0|Brighthour compacto|Brighthour Compact
+P8D899919|-3|0|0|0|1|0|Convert compacto|Convert Compact
+SD1A2BAF4|6|-1
+P82896332|0|0|0|1|0|0|17 tiros|17-Round
+PC341B5D9|-1|0|0|0|0|0|20 tiros|20-Round
+P14A423CE|-3|0|0|0|0|0|24 tiros|24-Round
+P8E1FB9A2|-4|0|0|0|0|0|33 tiros|33-Round
+S35951902|30|-1
+PDA1DA920|0|0|0|0|0|0|Alargado|Flared
+S548C62F1|7|-1
+P4CDD20B8|-3|2|-3|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+PA789560F|-2|1|-2|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+P185FCFDA|-1|2|0|0|0|0|Compensador Fugazi|Fugazi Compensator
+PE8E1F0DF|-1|2|0|0|0|0|Compensador Klose|Klose Compensator
+PDE1ADB51|-1|1|0|0|0|0|Freio de boca|Muzzle Brake
+PFA359386|0|0|0|0|0|0|Tampa da rosca|Thread Cap
+S1D0EFF0C|8|-1
+P51E8FD87|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P3FB2591A|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P00F483A4|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P4D521C5E|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+SAC2FA8CB|31|-1
+P2C5F7133|0|0|0|1|0|0|Padrão|Standard
+P1E2CD4CE|0|0|0|0|0|0|Tático|Tactical
+S0A8F7D14|26|-1
+P5FF0D82F|0|0|0|1|0|0|Padrão|Standard
+P8A9E6FF7|1|0|0|0|0|0|Competição|Competition
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+W58A6DAA2|7E3A4EBE|C8A93DDC
+SB580DDAB|0|-1
+P1F1E807F|0|0|0|1|0|0|Padrão|Standard
+P55E4EE0B|-3|0|3|0|0|0|Pesado|Heavy
+SCFE1986B|29|-1
+PFD17E8EA|0|0|0|1|0|0|Padrão|Standard
+PEF4D4D55|0|0|0|0|0|1|Tático|Tactical
+SA22589B9|4|-1
+P3BFF743D|0|0|0|1|0|0|Padrão|Standard
+PDAB26DD0|0|3|0|0|0|0|Brilho noturno|Night Glow
+S2BED60DF|5|-1
+P7FDAFDBC|-2|0|0|0|1|0|Brighthour compacto|Brighthour Compact
+P8D899919|-3|0|0|0|1|0|Convert compacto|Convert Compact
+SB5BAC46E|6|-1
+P14A423CE|-3|0|0|1|0|0|24 tiros|24-Round
+P8E1FB9A2|-4|0|0|0|0|0|33 tiros|33-Round
+P7E5E1A1F|-6|0|0|0|0|0|40 tiros|40-Round
+S35951902|30|-1
+PDA1DA920|0|0|0|0|0|0|Alargado|Flared
+S548C62F1|7|-1
+P4CDD20B8|-3|2|-3|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+PA789560F|-2|1|-2|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+P185FCFDA|-1|2|0|0|0|0|Compensador Fugazi|Fugazi Compensator
+PE8E1F0DF|-1|2|0|0|0|0|Compensador Klose|Klose Compensator
+PDE1ADB51|-1|1|0|0|0|0|Freio de boca|Muzzle Brake
+PFA359386|0|0|0|0|0|0|Tampa da rosca|Thread Cap
+S1D0EFF0C|8|-1
+P51E8FD87|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P3FB2591A|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P00F483A4|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P4D521C5E|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+SAC2FA8CB|31|-1
+P2C5F7133|0|0|0|1|0|0|Padrão|Standard
+P1E2CD4CE|0|0|0|0|0|0|Tático|Tactical
+S0A8F7D14|26|-1
+P5FF0D82F|0|0|0|1|0|0|Padrão|Standard
+P8A9E6FF7|1|0|0|0|0|0|Competição|Competition
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+W01B42DD9|20CBEDC5|7B0B69C1
+SB422CFEC|2|-1
+PE4F12915|0|0|0|1|0|0|Padrão, resina|Standard Resin
+P8DDDFAF8|0|0|0|0|0|0|Clássico|Classic
+P7124C186|0|0|0|0|0|0|Moderno|Modern
+PD12ABBB8|0|0|0|0|0|0|Padrão, polímero|Standard Polymer
+SA06E8236|6|-1
+PD34CB9CA|0|0|0|1|0|0|30 tiros, metal|30-Round Metal
+P7F9C1EE8|6|0|0|0|0|0|10 tiros, metal|10-Round Metal
+PD10E1B60|4|0|0|0|0|0|20 tiros, metal|20-Round Metal
+P8C30AB93|0|0|0|0|0|0|30 tiros, polímero|30-Round Polymer
+P9B29FE0B|-4|0|0|0|0|0|40 tiros, metal|40-Round Metal
+P5376EE76|-4|0|0|0|0|0|40 tiros, polímero|40-Round Polymer
+SA0FF9C8C|7|-1
+PFDA206A2|0|0|0|1|0|0|Quebra-chamas|Flash Hider
+P224DCFF9|-2|3|0|0|0|0|Freio Aftermath|Aftermath Muzzle Brake
+PBF1579AD|-3|2|-3|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+PC460141B|-1|2|0|0|0|0|Freio Deever Tech|Deever Tech Muzzle Brake
+PAF9EDAC0|-4|4|-5|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+P2BDCE317|-3|4|0|0|0|0|Compensador LAB|LAB Compensator
+S5D7CE839|8|-1
+P18C1B17B|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+P6D9B07DD|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P06F68DE5|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+P9B60E368|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P9D4BE927|-7|8|7|0|0|0|Zoom 2× Flexor|Flexor 2× Fixed Zoom
+PD08776A7|-8|8|8|0|0|0|Zoom 3× Flexor|Flexor 3× Fixed Zoom
+PE76971D9|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+PCEE0EA19|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+PD91FD546|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+PDD660723|-5|5|0|0|0|0|Stiff Tip Ranger
+PEBB3A3BE|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+S5630957F|26|-1
+P30E2574A|0|0|0|1|0|0|Padrão|Standard
+P756B4863|1|0|0|0|0|0|Competição|Competition
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+W62315124|55C29E75|E0A915AD
+S7C007222|0|-1
+PF19AFA3A|0|0|0|1|0|0|17" padrão|17" Standard
+P7F5C15BE|4|0|-4|0|0|0|12.5" curto|12.5" Short
+S89F4038B|1|-1
+P441BE010|-5|5|0|0|2|0|Aftermath tático|Aftermath Tactical
+PC386DEEC|-3|3|0|0|2|0|Alpha Defense compacto|Alpha Defense Compact
+PDC62E722|-3|3|0|0|2|0|Treadbound compacto|Treadbound Compact
+PCCB5C7C8|-5|5|0|0|2|0|Treadbound tático|Treadbound Tactical
+SECFAB70E|2|-1
+PC38AF2B1|0|0|0|1|0|0|Padrão|Standard
+PA1652EE2|0|0|0|0|0|0|Clássico|Classic
+P8F1A8A4D|0|0|0|0|0|0|Moderno|Modern
+PB4DFD55B|0|0|0|0|0|0|Resina|Resin
+S1A4FA682|3|-1
+P1E3588D9|0|0|0|1|0|0|Padrão|Standard
+P6C8B2583|0|0|0|0|0|2|Tático|Tactical
+S97AEF7D1|4|-1
+PA082F909|0|0|0|1|0|0|Padrão|Standard
+P32F39DEC|0|3|0|0|0|0|Especial|Aftermarket
+S291954C4|5|-1
+P201D98A1|-5|0|0|0|2|0|Aftermath tático|Aftermath Tactical
+P91DFFC24|-4|0|0|0|2|0|Brighthour tático|Brighthour Tactical
+S3A0220BC|6|-1
+P1FA0DF46|0|0|0|1|0|0|8 tiros|8-Round
+P0E4E3CA1|-4|0|0|0|0|0|12 tiros|12-Round
+S23B49915|7|-1
+PD2E3FFEC|0|0|0|1|0|0|Choke padrão|Standard Choke
+P634D20C0|-1|2|0|0|0|0|Freio de boca|Muzzle Brake
+PD0517E67|-3|2|-3|0|0|0|Silenciador|Suppressor
+S97E4AA6B|8|-1
+P4A4B65AE|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+P520B7BAF|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+PCB806816|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+PE749A62D|-2|2|0|0|0|0|Micro Convert|Convert Micro
+PE9D40D23|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P608F5DE7|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+P568DE695|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+PD0653D95|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+S97848529|9|-1
+P83105DA7|0|0|0|1|0|0|Padrão|Standard
+P7434BFF0|-5|5|0|0|0|0|Clássico|Classic
+P66380051|-7|7|0|0|0|0|Pesado|Heavy
+P2D73099B|4|-4|0|0|0|0|Leve|Light
+PF336A913|2|-2|0|0|0|0|Moderno|Modern
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+W5DD5E66D|055BAF0C|74890579
+SFA402287|0|-1
+PAAED2F06|0|0|0|1|0|0|16" padrão|16" Standard
+P0671660D|6|0|-6|0|0|0|10" curto|10" Short
+P993F8BAB|4|0|-4|0|0|0|12" carabina|12" Carbine
+SB48F3761|1|-1
+P6EE41779|-5|5|0|0|4|0|Aftermath tático|Aftermath Tactical
+P30E39B81|-3|3|0|0|4|0|Alpha Defense compacto|Alpha Defense Compact
+P45634FD3|-3|3|0|0|4|0|Treadbound compacto|Treadbound Compact
+P8AF15AEE|-5|5|0|0|2|0|Treadbound tático|Treadbound Tactical
+SB422CFEC|2|-1
+PD12ABBB8|0|0|0|1|0|0|Padrão, polímero|Standard Polymer
+P8DDDFAF8|0|0|0|0|0|0|Clássico|Classic
+P7124C186|0|0|0|0|0|0|Moderno|Modern
+PE4F12915|0|0|0|0|0|0|Padrão, resina|Standard Resin
+SE235AC22|3|-1
+P021FACA8|0|0|0|1|0|0|Padrão, polímero|Standard Polymer
+PE1E506CF|0|0|0|0|0|2|Moderno|Modern
+P145B6BBB|0|0|0|0|0|0|Padrão, madeira|Standard Wood
+PEF43A18C|0|0|0|0|0|2|Tático|Tactical
+S2015FC8A|4|-1
+PA3C8248D|0|0|0|1|0|0|Padrão|Standard
+P6FC18602|0|3|0|0|0|0|Especial|Aftermarket
+PE3CC556F|0|3|0|0|0|0|Tático|Tactical
+S9356FDC3|5|-1
+PEECAB033|-5|0|0|0|2|0|Aftermath tático|Aftermath Tactical
+PC5495D25|-4|0|0|0|2|0|Brighthour tático|Brighthour Tactical
+SA06E8236|6|-1
+P8C30AB93|0|0|0|1|0|0|30 tiros, polímero|30-Round Polymer
+P7F9C1EE8|6|0|0|0|0|0|10 tiros, metal|10-Round Metal
+PD10E1B60|4|0|0|0|0|0|20 tiros, metal|20-Round Metal
+PD34CB9CA|0|0|0|0|0|0|30 tiros, metal|30-Round Metal
+P9B29FE0B|-4|0|0|0|0|0|40 tiros, metal|40-Round Metal
+P5376EE76|-4|0|0|0|0|0|40 tiros, polímero|40-Round Polymer
+S39ADFA62|7|-1
+P68F95D4F|0|0|0|1|0|0|Quebra-chamas|Flash Hider
+P224DCFF9|-2|3|0|0|0|0|Freio Aftermath|Aftermath Muzzle Brake
+PBF1579AD|-3|2|-3|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+PC460141B|-1|2|0|0|0|0|Freio Deever Tech|Deever Tech Muzzle Brake
+PAF9EDAC0|-4|4|-5|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+P173639CA|-2|3|0|0|0|0|Freio Kozlov|Kozlov Muzzle Brake
+P2BDCE317|-3|4|0|0|0|0|Compensador LAB|LAB Compensator
+S5D7CE839|8|-1
+P18C1B17B|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+P6D9B07DD|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P06F68DE5|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+P9B60E368|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P9D4BE927|-7|8|7|0|0|0|Zoom 2× Flexor|Flexor 2× Fixed Zoom
+PD08776A7|-8|8|8|0|0|0|Zoom 3× Flexor|Flexor 3× Fixed Zoom
+PE76971D9|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+PCEE0EA19|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+PD91FD546|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+PDD660723|-5|5|0|0|0|0|Stiff Tip Ranger
+PEBB3A3BE|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+S86E3A25B|9|-1
+PA6845D23|0|0|0|1|0|0|Padrão, madeira|Standard Wood
+PD14D7BEA|-4|4|0|0|0|0|Pesado|Heavy
+P327F35E0|7|-7|0|0|0|0|Leve|Light
+PDA2FC475|5|-5|0|0|0|0|Moderno|Modern
+PD92E72FA|3|-3|0|0|0|0|Padrão, polímero|Standard Polymer
+S5630957F|26|-1
+P30E2574A|0|0|0|1|0|0|Padrão|Standard
+P756B4863|1|0|0|0|0|0|Competição|Competition
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+W6EE185AC|9F690BD6|20E33E89
+S7D657720|37|-1
+P00C691A4|0|0|0|1|0|0|Madeira|Wood
+PB8508683|0|0|0|0|0|0|Polímero|Polymer
+SA8CEF847|4|-1
+P3B9E8AEE|0|0|0|1|0|0|Padrão|Standard
+P77250ECF|0|3|0|0|0|0|Brilho noturno|Night Glow
+S944F088F|7|-1
+P74664FD4|-3|4|0|0|0|0|Choke modificado|Modified Choke
+PC7EAA549|-4|4|-5|0|0|0|Silenciador|Suppressor
+S1AC39994|8|-1
+P9020F307|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+PA9DACC64|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P626E17A2|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+PB41CE0E8|-2|2|0|0|0|0|Micro Convert|Convert Micro
+PB71337D8|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P97B06D17|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+PC5EDD58D|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+PB932301A|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+S904B2244|9|-1
+P939011A3|0|0|0|1|0|0|Padrão, madeira|Standard Wood
+P37F1FD05|2|-2|0|0|0|0|Acolchoado, polímero|Padded Polymer
+P8DAD100A|-3|3|0|0|0|0|Acolchoado, madeira|Padded Wood
+P48663C0C|3|-3|0|0|0|0|Padrão, polímero|Standard Polymer
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+WDD26FA33|AB6E01BD|6264C1DF
+S7D657720|37|-1
+P00C691A4|0|0|0|1|0|0|Madeira|Wood
+PB8508683|0|0|0|0|0|0|Polímero|Polymer
+S1AC39994|8|-1
+P9020F307|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+PA9DACC64|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P626E17A2|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+PB41CE0E8|-2|2|0|0|0|0|Micro Convert|Convert Micro
+PB71337D8|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P97B06D17|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+PC5EDD58D|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+PB932301A|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+W7F0243FE|E21F83C8|F953C2DB
+SFE360A25|0|-1
+P138EECE5|0|0|0|1|0|0|Padrão|Standard
+P04D04F68|-3|0|3|0|0|0|Pesado|Heavy
+S098627D6|2|-1
+PFDD6DB0F|0|0|0|0|0|0|Polímero|Polymer
+P44D1492F|0|0|0|0|0|0|Madeira|Wood
+SC2CE5BCB|4|-1
+P896CEA4D|0|0|0|1|0|0|Padrão|Standard
+P03BEC53F|0|3|0|0|0|0|Especial|Aftermarket
+S73103FB5|5|-1
+P2A0726BC|-2|0|0|0|0|0|Brighthour compacto|Brighthour Compact
+PF7BA4217|-3|0|0|0|0|0|Convert compacto|Convert Compact
+S59BEEB31|6|-1
+P2C987931|0|0|0|1|0|0|7 tiros|7-Round
+PBC5BAAD3|-3|0|0|0|0|0|10 tiros|10-Round
+SACF86385|8|-1
+P926A6E30|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P68959A87|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P5D6D3BB4|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P4F279F29|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+S09195D59|26|-1
+P9FADA6FD|0|0|0|1|0|0|Padrão|Standard
+P51D00B43|1|0|0|0|0|0|Competição|Competition
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+W9FCAD864|8F9ED57C|B20F551E
+S7337715E|0|-1
+PAEFA0506|0|0|0|1|0|0|Padrão|Standard
+P2140E992|-3|0|3|0|0|0|Pesado|Heavy
+S835411AC|4|-1
+P4B27E3B3|0|0|0|1|0|0|Padrão|Standard
+P5C76B3AD|0|3|0|0|0|0|Brilho noturno|Night Glow
+SB4E331E4|5|-1
+PE9B02634|-2|0|0|0|0|0|Brighthour compacto|Brighthour Compact
+PD87983C7|-3|0|0|0|0|0|Convert compacto|Convert Compact
+S567AB941|6|-1
+P54B980CF|0|0|0|1|0|0|17 tiros|17-Round
+P5C94611C|-3|0|0|0|0|0|19 tiros|19-Round
+PD1E4AFC3|-4|0|0|0|0|0|21 tiros|21-Round
+S4BFDEE3A|30|-1
+P2CAB0800|0|0|0|0|0|0|Alargado|Flared
+SCD6D48B3|7|-1
+PBD2C032C|-3|2|-3|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+P2CFFE32A|-2|1|-2|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+PBCE722EE|-1|2|0|0|0|0|Compensador Fugazi|Fugazi Compensator
+PCE7CC619|-1|1|0|0|0|0|Freio de boca|Muzzle Brake
+P4A8B0948|-1|2|0|0|0|0|Compensador Schlamm|Schlamm Compensator
+P732A8F72|0|0|0|0|0|0|Tampa da rosca|Thread Cap
+SFFA045CD|8|-1
+PC18F7831|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P7BD36CBA|-2|2|0|0|0|0|Micro Convert|Convert Micro
+PB88E0972|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P2A496CE7|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+S4A23A3B0|31|-1
+PBA33C783|0|0|0|1|0|0|Padrão|Standard
+P0D116D3D|0|0|0|0|0|0|Ventilado|Vented
+S73104416|26|-1
+P1F865C42|0|0|0|1|0|0|Padrão|Standard
+PBA4691C4|1|0|0|0|0|0|Competição|Competition
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+W42A2194A|DA649DB4|22B49BD0
+S55F8E085|0|-1
+P644E96CB|0|0|0|1|0|0|7" padrão|7" Standard
+P9745D31D|4|0|-4|0|0|0|5.5" curto|5.5" Short
+P7149C682|-6|2|2|0|0|4|Silenciador integrado 9"|9" Integral Suppressor
+P169D84B4|-4|0|4|0|0|4|9" longo|9" Long
+S0D6177DA|1|-1
+P114BDF5F|-5|5|0|0|0|0|Aftermath tático|Aftermath Tactical
+P1F847BD0|-3|3|0|0|0|0|Alpha Defense compacto|Alpha Defense Compact
+P4E07CA2F|-3|3|0|0|0|0|Treadbound compacto|Treadbound Compact
+P4194B149|-5|5|0|0|4|0|Treadbound tático|Treadbound Tactical
+S1BFC5D88|5|-1
+PE06ED93F|-5|0|0|0|0|0|Aftermath tático|Aftermath Tactical
+PD2943D8A|-4|0|0|0|0|0|Brighthour tático|Brighthour Tactical
+S361267D8|6|-1
+P714B5153|0|0|0|1|0|0|30 tiros|30-Round
+PA0D56963|4|0|0|0|0|0|20 tiros|20-Round
+PF85866C0|-4|0|0|0|0|0|40 tiros|40-Round
+S9858187F|8|-1
+P8F2F8FAE|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+PBEF9001E|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P0A128596|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+PF0C0E3AD|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P76863305|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P0C13DBD0|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+PC392CCED|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+PEE8220AD|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+S0A2FBFBF|9|-1
+P3CFF68A3|0|0|0|1|0|0|Padrão|Standard
+P61691D5A|-7|7|0|0|0|0|Pesado|Heavy
+P7DE6435A|7|-7|0|0|0|0|Leve|Light
+PC2ECAAD7|10|-10|0|0|0|0|Removed
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+WA96D4140|2522B031|D964B0E1
+SB7349D3B|0|-1
+P91A7607C|0|0|0|1|0|0|6" padrão|6" Standard
+P25D19ECB|4|0|-4|0|0|0|4" curto|4" Short
+P4EFA14F8|-4|0|4|0|0|0|8" longo|8" Long
+S8504D67A|4|-1
+P464AC00A|0|0|0|1|0|0|Padrão|Standard
+P5DB7DDD0|0|3|0|0|0|0|Brilho noturno|Night Glow
+SCB84BCB7|7|-1
+P52EF805E|-1|2|0|0|0|0|Freio Scorpio|Scorpio Muzzle Brake
+SF41937A8|8|-1
+PCB378A7C|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+PDD622ED1|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P2FC5EE7B|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P3E8E8C0C|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+WA0F6D6A7|F9C2DF2E|B4728725
+SD2D947AE|0|-1
+PA73204B2|0|0|0|1|0|0|Padrão|Standard
+PD8D1A801|-2|0|2|0|0|0|Pesado|Heavy
+SC771068F|2|-1
+P007CC8A4|0|0|0|1|0|0|Padrão, polímero|Standard Polymer
+PF1E22B6F|0|0|0|0|0|0|Grande, polímero|Oversized Polymer
+PF02B3285|0|0|0|0|0|0|Grande, madeira|Oversized Wood
+PB389BA23|0|0|0|0|0|0|Padrão, madeira|Standard Wood
+S9649F2DF|4|-1
+P2D2BE48E|0|0|0|1|0|0|Padrão|Standard
+P8D410361|0|3|0|0|0|0|Brilho noturno|Night Glow
+S8A374CC4|6|-1
+PFA32DEC2|0|0|0|1|0|0|8 tiros|8-Round
+PD65EEC71|-3|0|0|0|0|0|15 tiros|15-Round
+S13588BF1|7|-1
+P510E465F|-3|2|-3|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+PCBAAD926|-1|2|0|0|0|0|Compensador|Compensator
+PFAC599CF|-2|1|-2|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+PBDE03D91|-1|1|0|0|0|0|Freio de boca|Muzzle Brake
+P80D5437C|0|0|0|0|0|0|Tampa da rosca|Thread Cap
+S72B78039|8|-1
+P37290385|-2|2|0|0|0|64|Micro Brighthour|Brighthour Micro
+P4802A538|-2|2|0|0|0|64|Micro Convert|Convert Micro
+P801F8162|-2|2|0|0|0|64|Micro Flexor|Flexor Micro
+PB652EDC8|-2|2|0|0|0|64|Micro Stiff Tip|Stiff Tip Micro
+SD2F8CC54|31|-1
+P2367DC88|0|0|0|1|0|0|Padrão|Standard
+P9DD9D172|0|0|0|0|0|0|Moderno|Modern
+P42259A07|0|0|0|0|64|0|Tático|Tactical
+SE4698365|26|-1
+P6A89A4D9|0|0|0|1|0|0|Padrão|Standard
+PBB6217A4|1|0|0|0|0|0|Competição|Competition
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+WE33BF980|6D6A06CF|D4CA8A71
+S6269CE3F|5|-1
+P395FC448|-5|0|0|0|0|0|Aftermath tático|Aftermath Tactical
+P1246F617|-4|0|0|0|0|0|Brighthour tático|Brighthour Tactical
+S86540947|7|-1
+P8FF7A1F3|-3|4|0|0|0|0|Choke modificado|Modified Choke
+P402D509C|-3|2|-3|0|0|0|Silenciador|Suppressor
+S1FD7EFE6|8|-1
+PE234CFBD|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+PC68531B3|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+PEB51E1F7|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+PBBBB1C1F|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P509A7F05|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+PEE582BCD|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+P6284A2E1|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+PC0C350A4|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+SD044D480|35|-1
+P85BC28AC|0|0|0|0|0|0|Porta-cartuchos|Shell Holder
+S7BDAA6D8|9|-1
+P74567EBF|0|0|0|1|0|0|Padrão|Standard
+PA3C787A9|10|-10|0|0|0|0|Removed
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+W3A7F4DE1|F21BD861|E05085EC
+S6CCF0699|37|-1
+PFD7F40E7|0|0|0|1|0|0|Madeira|Wood
+PE9322BD2|0|0|0|0|0|0|Polímero|Polymer
+SF9B1712A|4|-1
+P45D2DDA5|0|0|0|1|0|0|Padrão|Standard
+P6CA6EF41|0|3|0|0|0|0|Brilho noturno|Night Glow
+S8A4B2EAB|7|-1
+PA360CDC3|-3|4|0|0|0|0|Choke modificado|Modified Choke
+SFE733DBC|8|-1
+P78E74079|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+PF65CA880|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P532474F4|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+PE39A82FC|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P067CCCDF|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P4E333AA1|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+PF4CB297C|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+P20905EE8|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+SBC3A3488|9|-1
+P69E99EBB|0|0|0|1|0|0|Madeira|Wood
+P46DED10A|3|-3|0|0|0|0|Polímero|Polymer
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+WF6A49C8C|B0516924|D9140C1B
+SFE733DBC|8|-1
+P78E74079|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+PF65CA880|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P532474F4|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+PE39A82FC|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P067CCCDF|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P4E333AA1|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+PF4CB297C|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+P20905EE8|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+W3DB03763|E6700882|CF5303F3
+S17E5A82D|0|-1
+PAEEEB143|0|0|0|1|0|0|24" padrão|24" Standard
+PA49B9C9D|-4|0|4|0|0|0|26" longo|26" Long
+S508DDB81|6|-1
+P5DBF1DB8|0|0|0|1|0|0|5 tiros, interno|5-Round Internal
+PA18BC3B1|-4|0|0|0|0|0|5 tiros, externo|5-Round External
+SA2738E95|7|-1
+PCE1A61FF|-1|2|0|0|0|0|Freio de boca|Muzzle Brake
+P5CAB5062|-3|2|-3|0|0|0|Silenciador|Suppressor
+SB15A34AD|8|-1
+PDFB3D1E8|-9|8|9|1|0|0|Zoom 3-9× Aftermath|Aftermath 3-9× Variable Zoom
+P022E369B|-10|8|10|0|0|0|Zoom 4-12× Convert|Convert 4-12× Variable Zoom
+S65C4047B|32|-1
+P0CDF0A9F|0|0|0|1|0|0|Padrão|Standard
+PF5EBD4A5|1|0|0|0|0|0|Moderno|Modern
+S4760BDA4|9|-1
+PF3419D2E|0|0|0|1|0|0|Padrão, polímero|Standard Polymer
+PBFAF7CC4|-2|2|0|0|0|0|Elevado, polímero|Riser Polymer
+P12B69766|-6|6|0|0|0|0|Elevado, madeira|Riser Wood
+P01743993|-3|3|0|0|0|0|Padrão, madeira|Standard Wood
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+WC4E9D4ED|E865FAB8|11E019AA
+S17E5A82D|0|-1
+PAEEEB143|0|0|0|1|0|0|24" padrão|24" Standard
+PA49B9C9D|-4|0|4|0|0|0|26" longo|26" Long
+S1C2A61E1|6|-1
+PA18BC3B1|-4|0|0|1|0|0|5 tiros, externo|5-Round External
+P76E95185|-6|0|0|0|0|0|10 tiros, externo|10-Round External
+SA2738E95|7|-1
+PCE1A61FF|-1|2|0|0|0|0|Freio de boca|Muzzle Brake
+P5CAB5062|-3|2|-3|0|0|0|Silenciador|Suppressor
+SB15A34AD|8|-1
+PDFB3D1E8|-9|8|9|0|0|0|Zoom 3-9× Aftermath|Aftermath 3-9× Variable Zoom
+P022E369B|-10|8|10|0|0|0|Zoom 4-12× Convert|Convert 4-12× Variable Zoom
+S65C4047B|32|-1
+P0CDF0A9F|0|0|0|1|0|0|Padrão|Standard
+PF5EBD4A5|1|0|0|0|0|0|Moderno|Modern
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+WA17B7528|C1FAF21E|555A36DD
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+W3DEF9F33|E0FB0026|B56E40F5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+WB371B958|28C55020|5C7B1989
+SBD53ED9A|0|-1
+P9B083A9C|0|0|0|1|2|4|11" padrão|11" Standard
+P2CCAA71E|-4|0|4|0|4|4|16.5" longo|16.5" Long
+PCBD9D028|4|0|-4|0|2|0|7" curto|7" Short
+S0762CAE7|1|-1
+PBFB9DCEE|-5|5|0|0|0|0|Aftermath tático|Aftermath Tactical
+PE968304A|-3|3|0|0|0|0|Alpha Defense compacto|Alpha Defense Compact
+P246BA571|-3|3|0|0|0|0|Treadbound compacto|Treadbound Compact
+PDAAE91F8|-5|5|0|0|0|0|Treadbound tático|Treadbound Tactical
+SFC830A40|2|-1
+PE7BE1115|0|0|0|1|0|0|Padrão|Standard
+P14956AC3|0|0|0|0|0|0|Reto|Straight
+SEFF157AB|3|-1
+PCFCD58D8|0|0|0|1|8|2|Padrão|Standard
+PB4F613BD|0|0|0|0|4|2|Longo|Long
+P59FFCFF5|0|0|0|0|0|2|Curto|Short
+S07EF6CF5|4|-1
+P98AE8990|0|0|0|1|0|0|Padrão|Standard
+PAA6E2D0F|0|3|0|0|0|0|Dobrável|Folding
+S4C3512CF|5|-1
+PB1157C25|-5|0|0|0|0|0|Aftermath tático|Aftermath Tactical
+P83D521A5|-4|0|0|0|0|0|Brighthour tático|Brighthour Tactical
+SFF1A8F7C|6|-1
+P57FB9924|0|0|0|1|0|0|30 tiros, metal|30-Round Metal
+PF08BD2B2|4|0|0|0|0|0|20 tiros, metal|20-Round Metal
+P0E1F0E30|4|0|0|0|0|0|20 tiros, polímero|20-Round Polymer
+P6A573DDB|0|0|0|0|0|0|30 tiros, polímero|30-Round Polymer
+P1A860E8D|-4|0|0|0|0|0|40 tiros, metal|40-Round Metal
+P24782271|-4|0|0|0|0|0|40 tiros, polímero|40-Round Polymer
+SEB26E538|7|-1
+PEA18E520|0|0|0|1|0|0|Quebra-chamas|Flash Hider
+P6EB1A0DB|-2|3|0|0|0|0|Freio Aftermath|Aftermath Muzzle Brake
+PE6F7AF55|-3|2|-3|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+P64FE8D75|-1|2|0|0|0|0|Freio Deever Tech|Deever Tech Muzzle Brake
+PD1B184C9|-4|4|-5|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+PB78CB290|-3|4|0|0|0|0|Compensador LAB|LAB Compensator
+PDC56C99C|-1|2|0|0|0|0|Freio Vom Feuer|Vom Feuer Muzzle Brake
+SF208C2F0|8|-1
+P910AC650|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+P162DBE45|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+PA774730F|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+P205952A4|-2|2|0|0|0|0|Micro Convert|Convert Micro
+PC7D07A01|-7|8|7|0|0|0|Zoom 2× Flexor|Flexor 2× Fixed Zoom
+PE421A649|-8|8|8|0|0|0|Zoom 3× Flexor|Flexor 3× Fixed Zoom
+PEF669AE7|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P0B99700F|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+P54A56563|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+PD4BD8258|-5|5|0|0|0|0|Stiff Tip Ranger
+PF019B910|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+SF7E63D5E|9|-1
+P4A0639B1|0|0|0|1|0|0|Padrão|Standard
+P604F6643|7|-7|0|0|0|0|Leve|Light
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+W9B877501|A67D2C84|7CBC35A1
+S3BF0F8D3|1|-1
+PDEC7852C|-5|5|0|0|2|0|Aftermath tático|Aftermath Tactical
+P16C7752B|-3|3|0|0|2|0|Alpha Defense compacto|Alpha Defense Compact
+P6A8AF0CD|-3|3|0|0|2|0|Treadbound compacto|Treadbound Compact
+PF3A382F8|-5|5|0|0|2|0|Treadbound tático|Treadbound Tactical
+S04F5E469|2|-1
+P4E61A277|0|0|0|1|0|0|Padrão|Standard
+P44EC8F8D|0|0|0|0|0|0|Tático|Tactical
+S94371C67|3|-1
+P2457D75E|0|0|0|1|0|0|Padrão|Standard
+PFF378D1E|0|0|0|0|0|2|Tático|Tactical
+SA13895F5|5|-1
+P9C85ADA2|-5|0|0|0|2|0|Aftermath tático|Aftermath Tactical
+PD28899AB|-4|0|0|0|2|0|Brighthour tático|Brighthour Tactical
+S9ED73A92|6|-1
+PFA3C2134|0|0|0|1|0|0|30 tiros|30-Round
+PAAAA9AF9|4|0|0|0|0|0|15 tiros|15-Round
+PF111BDC7|-4|0|0|0|0|0|40 tiros|40-Round
+SB77890EE|7|-1
+PE08CC7D5|-4|4|-5|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+PEE1562E6|-3|2|-3|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+SFF43F038|8|-1
+P6372841F|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+PE50A1916|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P7579A82D|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+PF434376A|-2|2|0|0|0|0|Micro Convert|Convert Micro
+PE67F1983|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P5ED6296C|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+P43ADD3E3|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+P7DCDE75B|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+S019D465D|9|-1
+PB1907884|0|0|0|1|0|0|Padrão|Standard
+PA093831E|-7|7|0|0|0|0|Pesado|Heavy
+PBB150CD0|7|-7|0|0|0|0|Leve|Light
+S8E2A190E|26|-1
+P899B9E02|0|0|0|1|0|0|Padrão|Standard
+P1D930FCF|1|0|0|0|0|0|Competição|Competition
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+WEDDA1BF8|B548F796|7D2C4648
+S351DA01B|1|-1
+PDEC7852C|-5|5|0|0|2|0|Aftermath tático|Aftermath Tactical
+P16C7752B|-3|3|0|0|2|0|Alpha Defense compacto|Alpha Defense Compact
+P6A8AF0CD|-3|3|0|0|2|0|Treadbound compacto|Treadbound Compact
+S04F5E469|2|-1
+P4E61A277|0|0|0|1|0|0|Padrão|Standard
+P44EC8F8D|0|0|0|0|0|0|Tático|Tactical
+S15336AB2|3|-1
+PE8F5609A|0|0|0|1|0|0|Padrão|Standard
+PDB9CC5E9|0|0|0|0|0|2|Tático|Tactical
+SA13895F5|5|-1
+P9C85ADA2|-5|0|0|0|2|0|Aftermath tático|Aftermath Tactical
+PD28899AB|-4|0|0|0|2|0|Brighthour tático|Brighthour Tactical
+S9ED73A92|6|-1
+PFA3C2134|0|0|0|1|0|0|30 tiros|30-Round
+PAAAA9AF9|4|0|0|0|0|0|15 tiros|15-Round
+PF111BDC7|-4|0|0|0|0|0|40 tiros|40-Round
+SB77890EE|7|-1
+PE08CC7D5|-4|4|-5|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+PEE1562E6|-3|2|-3|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+SFF43F038|8|-1
+P6372841F|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+PE50A1916|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P7579A82D|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+PF434376A|-2|2|0|0|0|0|Micro Convert|Convert Micro
+PE67F1983|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P5ED6296C|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+P43ADD3E3|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+P7DCDE75B|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+S8BC7F872|9|-1
+PDEEA4961|10|-10|0|1|0|0|Removed
+PA093831E|-7|7|0|0|0|0|Pesado|Heavy
+PBB150CD0|7|-7|0|0|0|0|Leve|Light
+PB1907884|0|0|0|0|0|0|Padrão|Standard
+S8E2A190E|26|-1
+P899B9E02|0|0|0|1|0|0|Padrão|Standard
+P1D930FCF|1|0|0|0|0|0|Competição|Competition
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+W241C85A2|FE5D2084|D01BFE8C
+SBDD96FBD|0|-1
+P9B4BD939|0|0|0|1|0|4|6" padrão|6" Standard
+P8DF9C969|-4|0|4|0|0|0|9" longo|9" Long
+S6A73547B|2|-1
+P12706346|0|0|0|1|0|0|Polímero|Polymer
+P401EBFBE|0|0|0|0|0|0|Madeira|Wood
+S0F1FD519|5|-1
+PEC6A13AD|-5|5|0|0|0|0|Aftermath tático|Aftermath Tactical
+P6278FFB9|-3|3|0|0|0|0|Alpha Defense compacto|Alpha Defense Compact
+P2DB2BC78|-2|0|0|0|0|0|Brighthour compacto|Brighthour Compact
+P1CC91AA5|-3|0|0|0|0|0|Convert compacto|Convert Compact
+S453E6ECD|6|-1
+P136B939B|0|0|0|1|0|0|20 tiros|20-Round
+PE38DD338|-4|0|0|0|0|0|36 tiros|36-Round
+P3D6BDF66|-6|0|0|0|0|0|50 tiros|50-Round
+S0AB2AC21|7|-1
+PABE5BE21|-4|4|-5|0|4|0|Silenciador Aftermath|Aftermath Suppressor
+PB6C0D3D7|-3|2|-3|0|4|0|Silenciador Deever Tech|Deever Tech Suppressor
+S6D9CD683|8|-1
+P34961F54|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P42B7BB97|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P8A5871F3|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+PC883EE49|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+SF3BE9DAB|9|-1
+P1878BE48|0|0|0|1|0|0|Padrão|Standard
+P4A642CF0|3|-3|0|0|0|0|Removed
+PE699DA8B|-8|8|0|0|0|0|Tático|Tactical
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+W77080F3E|6AFFFCD6|7334BA7D
+S10E9A31D|0|-1
+P70CB9AF5|0|0|0|1|0|0|18.5" padrão|18.5" Standard
+P7D1A8FB8|4|0|-4|0|0|0|13" curto|13" Short
+S16BCD734|37|-1
+PE6285436|0|0|0|1|0|0|Madeira|Wood
+P33C7A314|3|-3|0|0|0|0|Polímero|Polymer
+S3E282F21|5|-1
+P7E2B4F59|-2|0|0|0|0|0|Brighthour compacto|Brighthour Compact
+PC3795A00|-3|0|0|0|0|0|Convert compacto|Convert Compact
+S72981EDB|6|-1
+P8897B326|0|0|0|1|0|0|20 tiros|20-Round
+P5D33F29B|4|0|0|0|0|0|10 tiros|10-Round
+P4BF050AF|-4|0|0|0|0|0|30 tiros|30-Round
+S25FAD758|7|-1
+PD083DFC2|0|0|0|1|0|0|Quebra-chamas Wortham|Wortham Flash Hider
+PDB8B2B23|-2|3|0|0|0|0|Freio Aftermath|Aftermath Muzzle Brake
+PE781E926|-4|4|-5|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+PA2FC40EA|-1|2|0|0|0|0|Freio Deever Tech|Deever Tech Muzzle Brake
+PD9554CCD|-3|2|-3|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+PF8E5E5D8|0|0|0|0|0|0|Quebra-chamas Duke|Duke Flash Hider
+PCA27885C|-3|4|0|0|0|0|Compensador LAB|LAB Compensator
+SF5A8EB05|8|-1
+P7AF81535|-9|8|9|0|0|0|Zoom 3-9× Aftermath|Aftermath 3-9× Variable Zoom
+P61D60133|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+P01E09218|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+PD143E0A1|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+PBBAD85B3|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P6FB2A4F7|-7|8|7|0|0|0|Zoom 2× Flexor|Flexor 2× Fixed Zoom
+P14838762|-8|8|8|0|0|0|Zoom 3× Flexor|Flexor 3× Fixed Zoom
+PDDDB7786|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+PD4CFC164|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+PF84AAC64|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+P533BBE42|-5|5|0|0|0|0|Stiff Tip Ranger
+P41671A99|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+W5694B416|CC276EE2|CE281F65
+S373E2346|6|-1
+PC012F70D|0|0|0|1|0|0|15 tiros|15-Round
+P51EA1AB9|-4|0|0|0|0|0|25 tiros|25-Round
+S21E24A4D|7|-1
+P2E809D09|-4|4|-5|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+P4038C079|-3|2|-3|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+S8F05E50D|8|-1
+P53345927|-9|8|9|0|0|0|Zoom 3-9× Aftermath|Aftermath 3-9× Variable Zoom
+P66D92116|-4|4|0|0|0|0|Holográfica Brighthour|Brighthour Holo
+P9E3C13CF|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+P192405A9|-4|4|0|0|0|0|Holográfica Convert|Convert Holo
+P23691E27|-2|2|0|0|0|0|Micro Convert|Convert Micro
+P15CE76F0|-7|8|7|0|0|0|Zoom 2× Flexor|Flexor 2× Fixed Zoom
+P9DD88DB8|-8|8|8|0|0|0|Zoom 3× Flexor|Flexor 3× Fixed Zoom
+PCD89636A|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+PEA5FE62F|-3|3|0|0|0|0|Ponto vermelho Flexor|Flexor Red Dot
+P5C5400FD|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+PE3E8D941|-5|5|0|0|0|0|Stiff Tip Ranger
+P789A02A1|-3|3|0|0|0|0|Ponto vermelho Stiff Tip|Stiff Tip Red Dot
+S3D7CE30B|9|-1
+P470B460A|0|0|0|1|0|0|Madeira|Wood
+PA10C91EB|3|-3|0|0|0|0|Polímero|Polymer
+S62DF0D38|26|-1
+PBFE5B607|0|0|0|1|0|0|Padrão|Standard
+PB21C9A75|1|0|0|0|0|0|Competição|Competition
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+W40C2BFB8|A87EA342|A286D3BA
+SD0A57453|0|-1
+P58B67D62|0|0|0|1|0|0|2" padrão|2" Standard
+P2AEE21D2|-2|0|2|0|0|0|2" pesado|2" Heavy
+SD243D714|2|-1
+PB299B8B0|0|0|0|1|0|0|Padrão, polímero|Standard Polymer
+P57AD4056|0|0|0|0|0|0|Grande, polímero|Oversized Polymer
+PC83C63F5|0|0|0|0|0|0|Grande, madeira|Oversized Wood
+P844EDC1B|0|0|0|0|0|0|Borracha|Rubber
+PD9FC4296|0|0|0|0|0|0|Padrão, madeira|Standard Wood
+S11FF9864|4|-1
+P64A178F1|0|0|0|1|0|0|Padrão|Standard
+P3817BC35|0|3|0|0|0|0|Especial|Aftermarket
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+S6C9AA1B6|15|8
+S02474CD2|16|2
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4
+S8CF182E6|23|12
+W817F229B|9AABA63A|37997652
+SAEF16385|0|-1
+P49162828|0|0|0|1|0|4|5" padrão|5" Standard
+PF2580644|4|0|-4|0|0|0|3" curto|3" Short
+PD2F842E1|-4|0|4|0|0|4|7.5" longo|7.5" Long
+S5BCC2E89|1|-1
+PC81450E7|-5|5|0|0|4|0|Sob medida|Bespoke
+S838CABCE|6|-1
+P489B0DE0|0|0|0|1|0|0|10 tiros|10-Round
+P5D73B76B|-4|0|0|0|0|0|20 tiros|20-Round
+S3102CE2A|7|-1
+P724FB99D|-4|4|-5|0|0|0|Silenciador Aftermath|Aftermath Suppressor
+P9E421181|-3|2|-3|0|0|0|Silenciador Deever Tech|Deever Tech Suppressor
+S3D816315|8|-1
+PC7EBD7F7|-2|2|0|0|0|0|Micro Brighthour|Brighthour Micro
+PD615744A|-2|2|0|0|0|0|Micro Convert|Convert Micro
+PE90AA12F|-2|2|0|0|0|0|Micro Flexor|Flexor Micro
+P234495A2|-2|2|0|0|0|0|Micro Stiff Tip|Stiff Tip Micro
+S397D4A02|32|-1
+PF88A2D13|0|0|0|1|0|0|Padrão|Standard
+PE95F8EBE|1|0|0|0|0|0|Tático|Tactical
+SA0FA1D37|9|-1
+PB06B0820|-7|7|0|0|0|0|Leve|Light
+P409C5E6D|-8|8|0|0|0|0|Tático|Tactical
+S06FF21B4|10|6
+S79F7931E|13|9
+S197D1EB0|14|5
+SC312A58A|17|-1
+P053CADCC|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P1D5511E3|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+P1F587E2C|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P5746BC56|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+S9D70DBEB|18|1
+SCF468D2A|27|-1
+P2009227D|0|0|0|0|0|0|Coatrez fosco|Coatrez Matte
+P8C4B46B0|0|0|0|0|0|0|Coatrez metálico|Coatrez Metallic
+P91AEAF8F|0|0|0|0|0|0|Coatrez brilhante|Coatrez Gloss
+P9925CE6D|0|0|0|0|0|0|Tinta de polímero|Polymer Dye
+S8D89D952|28|0
+SCB1BAF9F|19|11
+S45302DEC|20|3
+S3DAD1679|21|10
+SAA5F82D3|22|4

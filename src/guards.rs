@@ -42,11 +42,13 @@ struct Guard {
 pub struct Guards {
     hire: Option<Hire>,
     team: Vec<Guard>,
+    /// Seu personagem escondido enquanto você é outra pessoa: também não é alvo de nada.
+    pub spare: Entity,
 }
 
 impl Guards {
     pub fn has(&self, e: Entity) -> bool {
-        self.team.iter().any(|g| g.ped == e)
+        e == self.spare && e != NONE || self.team.iter().any(|g| g.ped == e)
     }
 
     pub fn is_empty(&self) -> bool {

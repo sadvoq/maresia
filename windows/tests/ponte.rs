@@ -47,7 +47,7 @@ fn the_whole_mod_runs_through_vicehook() {
     assert!(KEY_BLOCKS.lock().unwrap().contains(&0x26));
 
     // Veículos > Criar veículo > primeira categoria > primeiro.
-    (0..5).for_each(|_| key(0x28));
+    (0..7).for_each(|_| key(0x28));
     (0..4).for_each(|_| key(0x0D));
     wait("o carro", || !SPAWNS.lock().unwrap().is_empty());
     let (model, at, heading) = SPAWNS.lock().unwrap()[0];

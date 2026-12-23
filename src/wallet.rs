@@ -10,15 +10,15 @@ const WALLET_BUCKET: u32 = 0x96F2_DE61;
 const LIMIT: i64 = 20_000;
 const NO_CASH: &str = "A carteira está vazia";
 
-const RVA_ENTITY: usize = 0x50A_B0D0;
-const RVA_READY: usize = 0x012_9270;
+pub(crate) const RVA_ENTITY: usize = 0x50A_B0D0;
+pub(crate) const RVA_READY: usize = 0x012_9270;
 const RVA_DEFINITION: usize = 0x333_8D40;
 const RVA_WALK: usize = 0x2EB_7360;
 const RVA_LOOKUP: usize = 0x2EB_6CA0;
 const RVA_COPY: usize = 0x08D_04C0;
 const RVA_DESTROY: usize = 0x000_4380;
 const RVA_BALANCE: usize = 0x0B7_C9E0;
-const RVA_PLAYER: usize = 0xAB5_6E38;
+pub(crate) const RVA_PLAYER: usize = 0xAB5_6E38;
 
 #[repr(C, align(16))]
 struct Callback {
@@ -35,7 +35,7 @@ struct CashLookup {
     item: Option<u64>,
 }
 
-fn read<const N: usize>(mem: &Memory, at: u64) -> Option<[u8; N]> {
+pub(crate) fn read<const N: usize>(mem: &Memory, at: u64) -> Option<[u8; N]> {
     let mut bytes = [0u8; N];
     mem.read(at as usize, &mut bytes).then_some(bytes)
 }
@@ -67,7 +67,7 @@ extern "win64" fn find_cash(data: *const *mut CashLookup, element: u64, variant:
     1
 }
 
-fn verify(mem: &Memory, base: usize) -> bool {
+pub(crate) fn verify(mem: &Memory, base: usize) -> bool {
     [
         (RVA_ENTITY, [0x48, 0x83, 0xec, 0x28, 0xe8, 0x17, 0x00, 0x00]),
         (RVA_READY, [0x48, 0x89, 0xd0, 0x48, 0x85, 0xd2, 0x74, 0x0a]),
@@ -243,25 +243,25 @@ fn adjust(host: Host, delta: i64) -> Result<(i64, i64), &'static str> {
 // Bank deposits go through the title's own transaction builder: writing the account's number
 // instead makes the title refuse every bank transaction until a reload.
 const BANK_BUCKET: u32 = 0x545A_A73A;
-const PAY_REASON: u32 = 0xBC94_03C8;
+pub(crate) const PAY_REASON: u32 = 0xBC94_03C8;
 /// The most one deposit pays in; the account's own limit, which grows with the story, applies first.
 const BANK_LIMIT: i64 = 999_999_999;
 
-const RVA_NO_TRANSACTION: usize = 0xAB3_CD80;
-const RVA_NO_ITEM_ID: usize = 0xABB_6900;
-const RVA_NEW_TRANSACTION: usize = 0x2EC_2410;
-const RVA_FIND_SLOTS: usize = 0x08F_8C70;
-const RVA_MAKE_CHANGE: usize = 0x2EB_A520;
-const RVA_ADD_CHANGE: usize = 0x15A_4F20;
-const RVA_FREE_CHANGE: usize = 0x0BF_E920;
-const RVA_COMMIT: usize = 0x0DA_ABA0;
-const RVA_FREE: usize = 0x4D9_C130;
+pub(crate) const RVA_NO_TRANSACTION: usize = 0xAB3_CD80;
+pub(crate) const RVA_NO_ITEM_ID: usize = 0xABB_6900;
+pub(crate) const RVA_NEW_TRANSACTION: usize = 0x2EC_2410;
+pub(crate) const RVA_FIND_SLOTS: usize = 0x08F_8C70;
+pub(crate) const RVA_MAKE_CHANGE: usize = 0x2EB_A520;
+pub(crate) const RVA_ADD_CHANGE: usize = 0x15A_4F20;
+pub(crate) const RVA_FREE_CHANGE: usize = 0x0BF_E920;
+pub(crate) const RVA_COMMIT: usize = 0x0DA_ABA0;
+pub(crate) const RVA_FREE: usize = 0x4D9_C130;
 const RVA_PAY: usize = 0x11F_C930;
 const QUERY_OFFSET: u64 = 0x198;
-const TX_CHANGES_OFFSET: u64 = 0x16C;
-const SLOT_SIZE: usize = 0x38;
+pub(crate) const TX_CHANGES_OFFSET: u64 = 0x16C;
+pub(crate) const SLOT_SIZE: usize = 0x38;
 
-fn verify_bank(mem: &Memory, base: usize) -> bool {
+pub(crate) fn verify_bank(mem: &Memory, base: usize) -> bool {
     [
         (RVA_NEW_TRANSACTION, [0x48, 0x83, 0xEC, 0x28, 0x89, 0xD0, 0x48, 0x8D, 0x54, 0x24, 0x27, 0x44]),
         (RVA_FIND_SLOTS, [0x41, 0x57, 0x41, 0x56, 0x41, 0x54, 0x56, 0x57, 0x55, 0x53, 0x48, 0x81]),
@@ -278,15 +278,15 @@ fn verify_bank(mem: &Memory, base: usize) -> bool {
 
 /// The slot list the title's slot search fills: four slots of its own, then the title's heap.
 #[repr(C, align(16))]
-struct SlotList {
-    capacity: u32,
-    count: u32,
-    data: *mut u8,
-    own: [u8; 4 * SLOT_SIZE],
+pub(crate) struct SlotList {
+    pub capacity: u32,
+    pub count: u32,
+    pub data: *mut u8,
+    pub own: [u8; 4 * SLOT_SIZE],
 }
 
 #[repr(C, align(16))]
-struct Aligned<const N: usize>([u8; N]);
+pub(crate) struct Aligned<const N: usize>(pub [u8; N]);
 
 enum Paid {
     Booked(i64),
@@ -296,7 +296,7 @@ enum Paid {
 }
 
 /// The player's inventory: its id, storage and transaction query.
-fn purse(host: Host) -> Result<(u32, u64, u64), &'static str> {
+pub(crate) fn purse(host: Host) -> Result<(u32, u64, u64), &'static str> {
     let base = host.title_base();
     let mem = host.memory();
     let player = read::<8>(&mem, (base + RVA_PLAYER) as u64)

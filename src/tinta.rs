@@ -2,11 +2,15 @@
 //!
 //! Cada letra e cada forma é calculada no tamanho exato da tela, então nada fica borrado nem serrilhado.
 
+use std::cell::RefCell;
 use std::collections::HashMap;
+use std::hash::{BuildHasherDefault, Hasher};
 
 use ab_glyph_rasterizer::{Point as At, Rasterizer, point};
 use pengvin_mod::overlay::{MeshVertex, Overlay};
 use ttf_parser::OutlineBuilder;
+
+use crate::icones::{Icon, Point, strokes};
 
 pub type Rgba = [f32; 4];
 
@@ -61,6 +65,8 @@ const FILES: [&[u8]; 3] = [
 ];
 /// Altura da maiúscula na Inter, em partes do tamanho da letra.
 const CAP: f32 = 0.727;
+/// Linhas da textura por envio.
+const BAND: u32 = 64;
 
 #[derive(Clone, Copy, PartialEq)]
 pub enum Align {
@@ -82,6 +88,8 @@ enum Key {
     Hoop(u16, u16),
     /// Desenho, lado e traço em 1/8 de pixel.
     Icon(Icon, u16, u16),
+    /// Mancha macia, esticada para virar nuvem, estrela, brilho ou fio.
+    Soft,
 }
 
 #[derive(Clone, Copy)]
@@ -95,35 +103,63 @@ struct Sprite {
     top: f32,
 }
 
-#[derive(Clone, Copy, PartialEq, Eq, Hash, Debug)]
-pub enum Icon {
-    /// Categoria da página principal.
-    Tab(u8),
-    Right,
-    Left,
-    Info,
-    Bell,
-    Clock,
-    Enter,
-}
-
 enum Layer {
     Mesh(Vec<MeshVertex>, Vec<u32>),
     Art(u32, [f32; 4], f32),
+    Clip([f32; 4]),
+    Unclip,
 }
+
+/// As chaves são pequenas e feitas aqui: não precisa do sorteio caro do `HashMap` de sempre.
+#[derive(Default)]
+pub struct Quick(u64);
+
+impl Hasher for Quick {
+    fn write(&mut self, bytes: &[u8]) {
+        bytes.iter().for_each(|&b| self.write_u64(b.into()));
+    }
+    fn write_u8(&mut self, v: u8) {
+        self.write_u64(v.into());
+    }
+    fn write_u16(&mut self, v: u16) {
+        self.write_u64(v.into());
+    }
+    fn write_u32(&mut self, v: u32) {
+        self.write_u64(v.into());
+    }
+    fn write_isize(&mut self, v: isize) {
+        self.write_u64(v as u64);
+    }
+    fn write_u64(&mut self, v: u64) {
+        self.0 = (self.0.rotate_left(5) ^ v).wrapping_mul(0x517c_c1b7_2722_0a95);
+    }
+    fn finish(&self) -> u64 {
+        self.0 ^ self.0 >> 29
+    }
+}
+
+type Quickly = BuildHasherDefault<Quick>;
 
 pub struct Kit {
     fonts: [ttf_parser::Face<'static>; 3],
     canvas: Option<u32>,
+    /// Largura da textura, e a maior altura que ela pode ter.
     side: u32,
+    /// Altura de agora: começa baixa e dobra quando enche.
+    tall: u32,
+    /// Só a cobertura; a cor é sempre branca e entra no envio.
     pixels: Vec<u8>,
     /// Canto livre da prateleira atual e a altura dela.
     pen: (u32, u32, u32),
     /// Linhas mexidas desde o último envio.
     dirty: Option<(u32, u32)>,
     full: bool,
-    sprites: HashMap<Key, Option<Sprite>>,
+    sprites: HashMap<Key, Option<Sprite>, Quickly>,
+    /// Largura de cada letra, em partes do tamanho.
+    widths: RefCell<HashMap<(Face, char), f32, Quickly>>,
     layers: Vec<Layer>,
+    /// Malhas já usadas, para o próximo quadro não pedir memória de novo.
+    spare: Vec<(Vec<MeshVertex>, Vec<u32>)>,
     /// Tudo o que é desenhado sai com esta transparência e deslocamento.
     pub alpha: f32,
     pub shift: f32,
@@ -135,12 +171,15 @@ impl Default for Kit {
             fonts: FILES.map(|f| ttf_parser::Face::parse(f, 0).expect("a fonte vem dentro do mod")),
             canvas: None,
             side: 0,
+            tall: 0,
             pixels: Vec::new(),
             pen: (0, 0, 0),
             dirty: None,
             full: false,
-            sprites: HashMap::new(),
+            sprites: HashMap::default(),
+            widths: RefCell::default(),
             layers: Vec::new(),
+            spare: Vec::new(),
             alpha: 1.0,
             shift: 0.0,
         }
@@ -165,16 +204,27 @@ impl Kit {
             }
             self.reset(side);
         }
-        // Encheu a textura no meio: começa uma limpa e refaz o quadro uma vez.
-        for _ in 0..2 {
-            self.layers.clear();
-            (self.alpha, self.shift) = (1.0, 0.0);
+        // Encheu a textura no meio: cresce, ou começa uma limpa, e refaz o quadro.
+        let mut clean = false;
+        loop {
+            self.discard();
             draw(self);
             if !std::mem::take(&mut self.full) {
                 break;
             }
-            self.reset(side);
+            if self.tall < self.side {
+                self.grow(o);
+            } else if !std::mem::replace(&mut clean, true) {
+                self.wipe();
+            } else {
+                break;
+            }
         }
+        self.again(o);
+    }
+
+    /// Manda de novo o último quadro, sem refazer nada.
+    pub fn again(&mut self, o: &Overlay) {
         if !self.upload(o) || self.layers.is_empty() {
             return;
         }
@@ -185,42 +235,73 @@ impl Kit {
                 Layer::Art(id, [x, y, w, h], a) => {
                     o.canvas_draw(*id, *x, *y, *w, *h, [1.0, 1.0, 1.0, *a]);
                 }
+                Layer::Clip([x, y, w, h]) => o.push_clip(*x, *y, *w, *h),
+                Layer::Unclip => o.pop_clip(),
             }
         }
     }
 
     /// Esquece o que foi pedido até aqui; as letras e formas continuam prontas.
     pub fn discard(&mut self) {
-        self.layers.clear();
+        for layer in self.layers.drain(..) {
+            if let Layer::Mesh(mut v, mut i) = layer {
+                (v.clear(), i.clear());
+                self.spare.push((v, i));
+            }
+        }
         (self.alpha, self.shift) = (1.0, 0.0);
     }
 
     fn reset(&mut self, side: u32) {
-        self.side = side;
+        (self.side, self.tall) = (side, side / 4);
+        self.pixels = Vec::new();
+        self.wipe();
+    }
+
+    fn wipe(&mut self) {
         self.pixels.clear();
-        self.pixels.resize((side * side * 4) as usize, 255);
-        for p in self.pixels.chunks_exact_mut(4) {
-            p[3] = 0;
-        }
+        self.pixels.resize((self.side * self.tall) as usize, 0);
         self.pen = (1, 1, 0);
         self.sprites.clear();
-        self.dirty = Some((0, side));
+        self.dirty = Some((0, self.tall));
+    }
+
+    /// Dobra a altura sem perder o que já está pronto.
+    fn grow(&mut self, o: &Overlay) {
+        if let Some(id) = self.canvas.take() {
+            o.canvas_destroy(id);
+        }
+        self.tall *= 2;
+        let size = (self.side * self.tall) as usize;
+        self.pixels.reserve_exact(size - self.pixels.len());
+        self.pixels.resize(size, 0);
+        // O que não coube tenta de novo.
+        self.sprites.retain(|_, s| s.is_some());
+        self.dirty = Some((0, self.tall));
     }
 
     fn upload(&mut self, o: &Overlay) -> bool {
         let id = match self.canvas {
             Some(id) => id,
             None => {
-                let Some(id) = o.canvas_create(self.side, self.side) else { return false };
+                let Some(id) = o.canvas_create(self.side, self.tall) else { return false };
                 self.canvas = Some(id);
-                self.dirty = Some((0, self.side));
+                self.dirty = Some((0, self.tall));
                 id
             }
         };
         let Some((top, bottom)) = self.dirty.take() else { return true };
-        let stride = self.side * 4;
-        let rows = &self.pixels[(top * stride) as usize..(bottom * stride) as usize];
-        if o.canvas_update_rect(id, 0, top, self.side, bottom - top, rows, stride) {
+        // Em faixas: a cópia com a cor fica pequena mesmo quando vai a textura inteira.
+        let mut rgba = Vec::new();
+        let sent = (top..bottom).step_by(BAND as usize).all(|y| {
+            let h = BAND.min(bottom - y);
+            let rows = &self.pixels[(y * self.side) as usize..((y + h) * self.side) as usize];
+            rgba.clear();
+            rgba.resize(rows.len() * 4, 255);
+            rgba.chunks_exact_mut(4).zip(rows).for_each(|(p, a)| p[3] = *a);
+            o.canvas_update_rect(id, 0, y, self.side, h, &rgba, self.side * 4)
+        });
+        if sent {
             return true;
         }
         // O PengVIn jogou a textura fora: cria outra no próximo quadro.
@@ -234,7 +315,7 @@ impl Kit {
         if x + w + 1 > self.side {
             (x, y, tall) = (1, y + tall + 1, 0);
         }
-        if w + 2 > self.side || y + h + 1 > self.side {
+        if w + 2 > self.side || y + h + 1 > self.tall {
             self.full = true;
             return None;
         }
@@ -242,7 +323,7 @@ impl Kit {
         for py in 0..h {
             for px in 0..w {
                 let a = cover(px as f32 + 0.5, py as f32 + 0.5).clamp(0.0, 1.0);
-                self.pixels[((y + py) * self.side + x + px) as usize * 4 + 3] = (a * 255.0 + 0.5) as u8;
+                self.pixels[((y + py) * self.side + x + px) as usize] = (a * 255.0 + 0.5) as u8;
             }
         }
         let (a, b) = self.dirty.unwrap_or((y, y + h));
@@ -253,7 +334,9 @@ impl Kit {
     /// Põe um pedaço da textura na tela.
     fn quad(&mut self, at: [f32; 4], tex: [f32; 4], colours: [Rgba; 4], skew: f32) {
         let [x0, y0, x1, y1] = at;
-        let [u0, v0, u1, v1] = tex.map(|t| t / self.side as f32);
+        let [u0, v0, u1, v1] = tex;
+        let [u0, u1] = [u0, u1].map(|t| t / self.side as f32);
+        let [v0, v1] = [v0, v1].map(|t| t / self.tall as f32);
         let (x0, x1) = (x0 + self.shift, x1 + self.shift);
         let alpha = self.alpha;
         self.push(
@@ -265,7 +348,8 @@ impl Kit {
 
     fn push(&mut self, points: &[(f32, f32, f32, f32)], colours: &[Rgba], faces: &[u32]) {
         if !matches!(self.layers.last(), Some(Layer::Mesh(v, _)) if v.len() < 60_000) {
-            self.layers.push(Layer::Mesh(Vec::new(), Vec::new()));
+            let (v, i) = self.spare.pop().unwrap_or_default();
+            self.layers.push(Layer::Mesh(v, i));
         }
         let Some(Layer::Mesh(v, i)) = self.layers.last_mut() else { return };
         let base = v.len() as u32;
@@ -277,6 +361,54 @@ impl Kit {
 
     pub fn art(&mut self, id: u32, x: f32, y: f32, w: f32, h: f32) {
         self.layers.push(Layer::Art(id, [x + self.shift, y, w, h], self.alpha));
+    }
+
+    /// Daqui até `unclip`, nada sai desta caixa.
+    pub fn clip(&mut self, x: f32, y: f32, w: f32, h: f32) {
+        self.layers.push(Layer::Clip([(x + self.shift).round(), y.round(), w.round(), h.round()]));
+    }
+
+    pub fn unclip(&mut self) {
+        self.layers.push(Layer::Unclip);
+    }
+
+    fn soft(&mut self) -> Option<Sprite> {
+        const SIDE: f32 = 32.0;
+        if let Some(s) = self.sprites.get(&Key::Soft) {
+            return *s;
+        }
+        let s = self.paint(SIDE as u32, SIDE as u32, 0.0, 0.0, |x, y| {
+            let d = ((x / SIDE - 0.5).hypot(y / SIDE - 0.5) * 2.0).min(1.0);
+            (1.0 - d * d).powi(2)
+        });
+        self.sprites.insert(Key::Soft, s);
+        s
+    }
+
+    /// Mancha macia com o centro em qualquer fração de pixel.
+    pub fn glow(&mut self, cx: f32, cy: f32, rx: f32, ry: f32, ink: impl Into<Ink>) {
+        let Some(s) = self.soft() else { return };
+        let (x, y, side) = (s.x as f32, s.y as f32, s.w as f32);
+        let ink = ink.into();
+        let c = [ink.at(0.0, 0.0), ink.at(1.0, 0.0), ink.at(1.0, 1.0), ink.at(0.0, 1.0)];
+        if c.iter().any(|c| c[3] * self.alpha > 0.004) {
+            self.quad([cx - rx, cy - ry, cx + rx, cy + ry], [x, y, x + side, y + side], c, 0.0);
+        }
+    }
+
+    /// Fio de `a` até `b`, em qualquer direção.
+    pub fn thread(&mut self, a: Point, b: Point, thick: f32, ink: impl Into<Ink>) {
+        let Some(s) = self.soft() else { return };
+        let (dx, dy) = (b.0 - a.0, b.1 - a.1);
+        let long = dx.hypot(dy).max(0.01);
+        let (nx, ny) = (-dy / long * thick, dx / long * thick);
+        let (k, kv) = (1.0 / self.side as f32, 1.0 / self.tall as f32);
+        let (u, v0, v1) = ((s.x as f32 + 16.0) * k, s.y as f32 * kv, (s.y + s.h) as f32 * kv);
+        let (ink, shift, alpha) = (ink.into(), self.shift, self.alpha);
+        let points = [(a, 1.0, v0), (b, 1.0, v0), (b, -1.0, v1), (a, -1.0, v1)]
+            .map(|(p, side, v)| (p.0 + nx * side + shift, p.1 + ny * side, u, v));
+        let c = [0.0, 1.0, 1.0, 0.0].map(|t| fade(ink.at(t, t), alpha));
+        self.push(&points, &c, &[0, 1, 2, 0, 2, 3]);
     }
 
     /// Estica uma forma quadrada para `w` por `h` sem deformar os cantos. `out` é o que passa da caixa.
@@ -365,7 +497,21 @@ impl Kit {
         }
     }
 
+    /// Bola em pixels inteiros: fica nítida.
     pub fn dot(&mut self, cx: f32, cy: f32, r: f32, ink: impl Into<Ink>) {
+        if let Some((s, d)) = self.ball(r) {
+            self.sprite(s, (cx - d * 0.5).round(), (cy - d * 0.5).round(), ink.into(), 0.0);
+        }
+    }
+
+    /// Bola que anda sem dar pulinhos.
+    pub fn bead(&mut self, cx: f32, cy: f32, r: f32, ink: impl Into<Ink>) {
+        if let Some((s, d)) = self.ball(r) {
+            self.sprite(s, cx - d * 0.5, cy - d * 0.5, ink.into(), 0.0);
+        }
+    }
+
+    fn ball(&mut self, r: f32) -> Option<(Sprite, f32)> {
         // Raio inteiro e meio: o centro cai sempre no meio de um pixel.
         let d = (r * 2.0).round().max(4.0);
         let key = Key::Disc(eighths(d));
@@ -375,9 +521,7 @@ impl Kit {
             });
             self.sprites.insert(key, s);
         }
-        if let Some(Some(s)) = self.sprites.get(&key).copied() {
-            self.sprite(s, (cx - d * 0.5).round(), (cy - d * 0.5).round(), ink.into(), 0.0);
-        }
+        self.sprites.get(&key).copied().flatten().map(|s| (s, d))
     }
 
     fn sprite(&mut self, s: Sprite, x: f32, y: f32, ink: Ink, skew: f32) {
@@ -392,16 +536,22 @@ impl Kit {
         let key = Key::Icon(icon, eighths(size), eighths(stroke));
         if !self.sprites.contains_key(&key) {
             let k = size / 24.0;
-            let lines = strokes(icon);
-            let s = self.paint(size as u32 + 2, size as u32 + 2, 0.0, 0.0, |x, y| {
-                let p = ((x - 1.0) / k, (y - 1.0) / k);
-                let near = lines
-                    .iter()
-                    .flat_map(|l| l.windows(2))
-                    .map(|s| segment(p, s[0], s[1]))
-                    .fold(f32::MAX, f32::min);
-                0.5 + (stroke * 0.5 - near) * k
-            });
+            // Cada traço só mexe nos pixels em volta dele: o ícone sai em microssegundos.
+            let side = size as usize + 2;
+            let mut near = vec![f32::MAX; side * side];
+            let reach = stroke * 0.5 * k + 1.5;
+            for s in strokes(icon).iter().flat_map(|l| l.windows(2)) {
+                let [a, b] = [s[0], s[1]].map(|p| (p.0 * k + 1.0, p.1 * k + 1.0));
+                let span = |p: f32, q: f32| ((p.min(q) - reach).max(0.0) as usize, ((p.max(q) + reach).ceil().max(0.0) as usize).min(side));
+                let ((x0, x1), (y0, y1)) = (span(a.0, b.0), span(a.1, b.1));
+                for y in y0..y1 {
+                    for x in x0..x1 {
+                        let d = &mut near[y * side + x];
+                        *d = d.min(segment((x as f32 + 0.5, y as f32 + 0.5), a, b));
+                    }
+                }
+            }
+            let s = self.paint(side as u32, side as u32, 0.0, 0.0, |x, y| 0.5 + stroke * 0.5 * k - near[y as usize * side + x as usize]);
             self.sprites.insert(key, s);
         }
         if let Some(Some(s)) = self.sprites.get(&key).copied() {
@@ -424,7 +574,7 @@ impl Kit {
         let Some(Some(s)) = self.sprites.get(&ring).copied() else { return };
         let steps = (((to - from) * 64.0).ceil() as u32).max(1);
         let reach = [side * 0.5 - t - 1.5, side * 0.5 + 1.0];
-        let k = 1.0 / self.side as f32;
+        let (k, kv) = (1.0 / self.side as f32, 1.0 / self.tall as f32);
         let mid = s.w as f32 * 0.5;
         let (mut points, mut colours, mut faces) = (Vec::new(), Vec::new(), Vec::new());
         for i in 0..=steps {
@@ -436,7 +586,7 @@ impl Kit {
                     cx + dx + self.shift,
                     cy + dy,
                     (s.x as f32 + mid + dx) * k,
-                    (s.y as f32 + mid + dy) * k,
+                    (s.y as f32 + mid + dy) * kv,
                 ));
                 colours.push(fade(mix(a, b, f), self.alpha));
             }
@@ -449,9 +599,12 @@ impl Kit {
     }
 
     fn advance(&self, face: Face, px: f32, c: char) -> f32 {
-        let f = &self.fonts[face as usize];
-        let id = f.glyph_index(c).unwrap_or_default();
-        f.glyph_hor_advance(id).map_or(0.0, |a| f32::from(a) * px / f32::from(f.units_per_em()))
+        let wide = *self.widths.borrow_mut().entry((face, c)).or_insert_with(|| {
+            let f = &self.fonts[face as usize];
+            let id = f.glyph_index(c).unwrap_or_default();
+            f.glyph_hor_advance(id).map_or(0.0, |a| f32::from(a) / f32::from(f.units_per_em()))
+        });
+        wide * px
     }
 
     pub fn width(&self, face: Face, px: f32, text: &str, track: f32) -> f32 {
@@ -613,101 +766,10 @@ impl OutlineBuilder for Outline {
     }
 }
 
-pub type Point = (f32, f32);
-
 /// Distância de `p` até o traço de `a` a `b`.
 pub fn segment(p: Point, a: Point, b: Point) -> f32 {
     let (dx, dy) = (b.0 - a.0, b.1 - a.1);
     let len = dx * dx + dy * dy;
     let t = if len > 0.0 { (((p.0 - a.0) * dx + (p.1 - a.1) * dy) / len).clamp(0.0, 1.0) } else { 0.0 };
     (p.0 - a.0 - dx * t).hypot(p.1 - a.1 - dy * t)
-}
-
-/// Os traços de cada ícone, num quadro de 24 por 24.
-fn strokes(icon: Icon) -> Vec<Vec<Point>> {
-    // Graus no sentido do relógio, a partir da direita.
-    let oval = |cx: f32, cy: f32, rx: f32, ry: f32, from: f32, to: f32| -> Vec<Point> {
-        let n = ((to - from).abs() / 9.0).ceil().max(2.0) as usize;
-        (0..=n)
-            .map(|i| {
-                let a = (from + (to - from) * i as f32 / n as f32).to_radians();
-                (cx + rx * a.cos(), cy + ry * a.sin())
-            })
-            .collect()
-    };
-    let circle = |cx: f32, cy: f32, r: f32| oval(cx, cy, r, r, 0.0, 360.0);
-    let closed = |p: &[Point]| p.iter().chain(p.first()).copied().collect::<Vec<_>>();
-    let line = |a: Point, b: Point| vec![a, b];
-    match icon {
-        Icon::Tab(0) => {
-            let mut note = oval(4.5, 8.0, 2.0, 2.0, 180.0, 270.0);
-            note.extend(oval(19.5, 8.0, 2.0, 2.0, 270.0, 360.0));
-            note.extend(oval(19.5, 16.0, 2.0, 2.0, 0.0, 90.0));
-            note.extend(oval(4.5, 16.0, 2.0, 2.0, 90.0, 180.0));
-            vec![closed(&note), circle(12.0, 12.0, 2.6), line((6.2, 12.0), (6.21, 12.0)), line((17.8, 12.0), (17.81, 12.0))]
-        }
-        Icon::Tab(1) => vec![circle(12.0, 7.5, 4.0), oval(12.0, 21.0, 7.5, 6.5, 180.0, 360.0)],
-        Icon::Tab(2) => vec![
-            line((7.5, 12.0), (16.5, 12.0)),
-            line((7.0, 6.5), (7.0, 17.5)),
-            line((17.0, 6.5), (17.0, 17.5)),
-            line((3.2, 9.3), (3.2, 14.7)),
-            line((20.8, 9.3), (20.8, 14.7)),
-        ],
-        Icon::Tab(3) => {
-            let p: Vec<Point> = (0..10)
-                .map(|i| {
-                    let a = i as f32 * std::f32::consts::PI / 5.0;
-                    let r = if i % 2 == 0 { 9.8 } else { 4.5 };
-                    (12.0 + a.sin() * r, 12.8 - a.cos() * r)
-                })
-                .collect();
-            vec![closed(&p)]
-        }
-        Icon::Tab(4) => vec![
-            circle(12.0, 12.0, 7.2),
-            line((12.0, 2.0), (12.0, 7.6)),
-            line((12.0, 16.4), (12.0, 22.0)),
-            line((2.0, 12.0), (7.6, 12.0)),
-            line((16.4, 12.0), (22.0, 12.0)),
-        ],
-        Icon::Tab(5) => vec![
-            vec![(4.9, 17.0), (2.4, 17.0), (2.4, 12.8), (4.6, 11.5), (7.6, 6.6), (15.4, 6.6), (18.8, 11.5), (21.6, 12.8), (21.6, 17.0), (19.5, 17.0)],
-            line((9.8, 17.0), (14.6, 17.0)),
-            line((4.6, 11.5), (18.8, 11.5)),
-            line((11.6, 6.6), (11.6, 11.5)),
-            circle(7.3, 17.2, 2.3),
-            circle(17.1, 17.2, 2.3),
-        ],
-        Icon::Tab(6) => vec![
-            closed(&[(12.0, 2.2), (16.0, 4.4), (20.2, 5.2), (20.0, 12.0), (18.4, 16.2), (15.6, 19.4), (12.0, 21.8), (8.4, 19.4), (5.6, 16.2), (4.0, 12.0), (3.8, 5.2), (8.0, 4.4)]),
-            vec![(8.7, 11.9), (11.1, 14.3), (15.5, 9.4)],
-        ],
-        Icon::Tab(7) => {
-            let mut pin = oval(12.0, 9.6, 7.4, 7.4, 150.0, 390.0);
-            pin.push((12.0, 22.0));
-            vec![closed(&pin), circle(12.0, 9.6, 2.5)]
-        }
-        Icon::Tab(8) => vec![
-            circle(12.0, 12.0, 9.4),
-            line((2.6, 12.0), (21.4, 12.0)),
-            oval(12.0, 12.0, 4.2, 9.4, 0.0, 360.0),
-        ],
-        Icon::Tab(9) => vec![closed(&[(13.4, 2.2), (3.8, 13.8), (11.2, 13.8), (10.4, 21.8), (20.2, 10.2), (12.6, 10.2)])],
-        Icon::Tab(10) => vec![
-            line((2.5, 5.5), (12.7, 5.5)), circle(15.2, 5.5, 2.4), line((17.7, 5.5), (21.5, 5.5)),
-            line((2.5, 12.0), (5.3, 12.0)), circle(7.8, 12.0, 2.4), line((10.3, 12.0), (21.5, 12.0)),
-            line((2.5, 18.5), (10.7, 18.5)), circle(13.2, 18.5, 2.4), line((15.7, 18.5), (21.5, 18.5)),
-        ],
-        Icon::Tab(_) => vec![oval(12.0, 13.0, 8.6, 8.6, -50.0, 230.0), line((12.0, 2.4), (12.0, 11.6))],
-        Icon::Right => vec![vec![(9.0, 5.5), (15.5, 12.0), (9.0, 18.5)]],
-        Icon::Left => vec![vec![(15.0, 5.5), (8.5, 12.0), (15.0, 18.5)]],
-        Icon::Info => vec![circle(12.0, 12.0, 9.4), line((12.0, 11.2), (12.0, 16.6)), line((12.0, 7.4), (12.01, 7.4))],
-        Icon::Bell => vec![
-            closed(&[(6.0, 9.5), (6.8, 6.4), (9.0, 4.0), (12.0, 3.0), (15.0, 4.0), (17.2, 6.4), (18.0, 9.5), (18.4, 13.6), (20.6, 17.0), (3.4, 17.0), (5.6, 13.6)]),
-            oval(12.0, 19.4, 2.2, 2.0, 0.0, 180.0),
-        ],
-        Icon::Clock => vec![circle(12.0, 12.0, 9.4), vec![(12.0, 6.4), (12.0, 12.0), (15.8, 14.2)]],
-        Icon::Enter => vec![vec![(19.5, 5.0), (19.5, 13.5), (5.0, 13.5)], vec![(9.6, 8.8), (4.8, 13.5), (9.6, 18.2)]],
-    }
 }

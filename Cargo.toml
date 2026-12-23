@@ -1,7 +1,7 @@
 # Maresia: menu de mods para GTA VI no PengVIn (ABI v1).
 [package]
 name = "maresia"
-version = "2.4.0"
+version = "3.0.0"
 edition = "2024"
 license = "GPL-3.0-or-later"
 publish = false
@@ -23,6 +23,8 @@ pengvin-canvas = { path = "../PengVIn/crates/pengvin-canvas" }
 
 [profile.release]
 strip = "debuginfo"
+# Menor e um pouco mais rápido. `lto` não faz efeito aqui: o cargo o ignora em quem também é `rlib`.
+codegen-units = 1
 
 [workspace]
 

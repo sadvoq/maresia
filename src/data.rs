@@ -134,3 +134,10 @@ pub static REGIONS: LazyLock<Vec<Region>> = LazyLock::new(|| {
     }
     regions
 });
+
+/// Um arquivo do usuário, mesmo com bytes estragados; um enorme não é nosso e fica de fora.
+pub fn read_text(file: &std::path::Path) -> Option<String> {
+    const BIGGEST: u64 = 1024 * 1024;
+    std::fs::metadata(file).ok().filter(|m| m.is_file() && m.len() <= BIGGEST)?;
+    Some(String::from_utf8_lossy(&std::fs::read(file).ok()?).into_owned())
+}

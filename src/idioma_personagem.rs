@@ -1,0 +1,91 @@
+//! O inglês das páginas de personagem.
+
+use crate::animacoes::SCENES;
+use crate::pessoas::PEOPLE;
+
+type Pair = (&'static str, &'static str);
+
+pub fn all() -> impl Iterator<Item = Pair> {
+    let people = PEOPLE.iter().flat_map(|p| p.1.iter().map(|p| (p.name, p.en)).chain([(p.0, p.2)]));
+    let scenes = SCENES.iter().flat_map(|g| {
+        g.scenes.iter().map(|s| (s.name, s.en)).chain([(g.name, g.en[0]), (g.help, g.en[1])])
+    });
+    TEXTS.iter().copied().chain(people).chain(scenes)
+}
+
+const TEXTS: &[Pair] = &[
+    ("Virar outra pessoa ou bicho", "Become a person or animal"),
+    ("Virar outra pessoa", "Become someone else"),
+    ("Voltar a ser você", "Be yourself again"),
+    ("Trocar Jason e Lucia", "Switch Jason and Lucia"),
+    ("Pessoa aleatória", "Random person"),
+    ("De novo, com outra roupa", "Again, in another outfit"),
+    ("Refazer seu personagem", "Rebuild your character"),
+    ("Virar outra pessoa ou bicho, Jason e Lucia, treino.", "Become a person or animal, Jason and Lucia, training."),
+    ("Famosos da história, polícia, cachorros, ursos, tubarões...", "Story characters, police, dogs, bears, sharks..."),
+    ("Jason ou Lucia de volta, onde você está.", "Jason or Lucia back, right where you are."),
+    ("Passa a jogar com quem não está em cena.", "Play as the one who is not around."),
+    ("Faça isto antes de salvar pelo menu do jogo.", "Do this before saving from the game's menu."),
+    ("Alguém das listas de gente, por sorteio.", "Someone from the people lists, at random."),
+    ("A mesma pessoa outra vez; muitas mudam de roupa.", "The same person once more; many change clothes."),
+    ("Para quando ele carregar sem rosto ou invisível.", "For when they load faceless or invisible."),
+    ("Começa sem armas: use Pegar arma. Volte a ser você antes de salvar.", "Starts unarmed: use Get a weapon. Be yourself again before saving."),
+    ("Só dentro d'água. Volte a ser você antes de salvar.", "Only in water. Be yourself again before saving."),
+    ("Só anda e corre: não ataca nem voa. Volte a ser você antes de salvar.", "Only walks and runs: no attacks, no flying. Be yourself again before saving."),
+    ("Gente que aparece nas missões.", "People from the missions."),
+    ("Rua, praia, SWAT, marinha e guarda costeira.", "Street, beach, SWAT, navy and coast guard."),
+    ("Bombeiros, socorro, obra, táxi, avião.", "Firefighters, medics, building sites, taxis, planes."),
+    ("Grife, DJ, rock, hip hop, ricaços.", "Designer clothes, DJs, rock, hip hop, old money."),
+    ("Basquete, tênis, golfe, mergulho.", "Basketball, tennis, golf, diving."),
+    ("Presidiários, máfia, pântano e fliperama.", "Prisoners, the mob, the swamp and the arcade."),
+    ("Doze companheiros de quatro patas.", "Twelve four-legged friends."),
+    ("Ursos, panteras, tigre, jacarés e mais.", "Bears, panthers, a tiger, alligators and more."),
+    ("Da vaca ao pombo. As aves só andam.", "From cow to pigeon. Birds only walk."),
+    ("Entre na água antes de escolher.", "Get in the water before choosing."),
+    ("O jogo recusou esta pessoa", "The game refused this person"),
+    ("O corpo não é o seu: use Refazer seu personagem", "This is not your body: use Rebuild your character"),
+    ("Espere a cena acabar", "Wait for the scene to end"),
+    ("Espere a tela voltar", "Wait for the screen to come back"),
+    ("Espere a troca de personagem acabar", "Wait for the character switch to end"),
+    ("O jogo está salvando; tente daqui a pouco", "The game is saving; try again shortly"),
+    ("Espere a mudança de agora acabar", "Wait for the current change to finish"),
+    ("Entre na água antes", "Get in the water first"),
+    ("Mudando...", "Changing..."),
+    ("Escolha uma pessoa primeiro", "Choose someone first"),
+    ("Voltando...", "Going back..."),
+    ("Volte a ser você antes", "Be yourself again first"),
+    ("Refazendo seu personagem...", "Rebuilding your character..."),
+    ("Só dá para trocar sendo Jason ou Lucia", "You can only switch as Jason or Lucia"),
+    ("O jogo não devolveu o controle; tente de novo", "The game did not give control back; try again"),
+    ("O jogo não fez a troca", "The game did not switch"),
+    ("O jogo não passou o controle", "The game did not hand over control"),
+    ("Celular aberto: você voltou a ser você", "Phone open: you are yourself again"),
+    ("Você voltou a ser você para a cena", "You are yourself again for the scene"),
+    ("O jogo vai salvar: você voltou a ser você", "The game is about to save: you are yourself again"),
+    ("Você voltou a ser você", "You are yourself again"),
+    ("O jogo não entregou seu personagem agora", "The game did not hand your character over just now"),
+    ("O jogo não trouxe seu personagem; tente de novo", "The game did not bring your character; try again"),
+    ("Dançar e outras animações", "Dance and other animations"),
+    ("Dançar, posar, sentar, trabalhar e outras.", "Dance, pose, sit, work and more."),
+    ("Parar animação", "Stop the animation"),
+    ("Andar também para.", "Walking stops it too."),
+    ("Repetir a última", "Repeat the last one"),
+    ("Faz de novo a última animação escolhida.", "Plays the last animation you chose again."),
+    ("Ande para parar.", "Walk to stop."),
+    ("Só com homens, como Jason. Ande para parar.", "Only for men, like Jason. Walk to stop."),
+    ("Só com mulheres, como Lucia. Ande para parar.", "Only for women, like Lucia. Walk to stop."),
+    ("Só gente faz animações", "Only people can do animations"),
+    ("Animação começando; ande para parar", "Animation starting; walk to stop"),
+    ("Escolha uma animação primeiro", "Choose an animation first"),
+    ("Nenhuma animação para parar", "No animation to stop"),
+    ("Animação parada", "Animation stopped"),
+    ("O jogo não fez esta com quem você é agora", "The game did not do this one with who you are now"),
+    ("Não cair do veículo", "Stay in the vehicle"),
+    ("Nada de voar da moto ou pelo para-brisa.", "No flying off the bike or through the windshield."),
+    ("Respirar embaixo d'água", "Breathe underwater"),
+    ("Você não se afoga.", "You do not drown."),
+    ("Limpar sangue e sujeira", "Clean blood and dirt"),
+    ("Também seca a roupa.", "Dries your clothes too."),
+    ("Tudo limpo", "All clean"),
+    ("Use Voltar a ser você em Personagem", "Use Be yourself again in Character"),
+];

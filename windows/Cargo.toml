@@ -1,7 +1,7 @@
 # Maresia no Windows: o mesmo mod, ligado ao ViceHook em vez do PengVIn.
 [package]
 name = "maresia-windows"
-version = "2.4.0"
+version = "3.0.0"
 edition = "2024"
 license = "GPL-3.0-or-later"
 publish = false

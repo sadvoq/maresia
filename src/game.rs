@@ -4,6 +4,9 @@
 pub type Entity = [u64; 2];
 pub const NONE: Entity = [0, 0];
 
+/// Se uma falha dentro de uma função interna do jogo é segurada. No Windows não é: lá ninguém as chama.
+pub static GUARDED: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(true);
+
 /// A única versão do jogo cujos endereços internos conhecemos.
 pub const BUILD: u32 = 1_794_606_036;
 
@@ -117,6 +120,9 @@ pub mod id {
     pub const PART_SLOT: u64 = 0x5F92_5840_40AF_FA8B;
     pub const PART_FIT: u64 = 0xF8D9_720A_B963_3C40;
     pub const PART_REMOVE: u64 = 0xBAF4_5734_DD93_7C4E;
+    pub const PARTS_ON: u64 = 0xA94B_764B_C661_FD57;
+    pub const PRESETS_OF: u64 = 0xC16C_62D9_131B_10A7;
+    pub const PRESET_APPLY: u64 = 0x6641_A3E9_5C5A_9BCF;
     pub const ITEM_SLOT: u64 = 0xAC7E_989C_A030_3B7A;
     pub const PAINT_RGB: u64 = 0xCC96_74C5_3671_0C5C;
     pub const HAS_NITRO: u64 = 0xCAC4_3A3D_F623_52DD;
@@ -171,6 +177,29 @@ pub mod id {
     pub const WEATHER: u64 = 0x01F6_A4A5_A6E8_B0E5;
     pub const TIME_SCALE: u64 = 0xAF7A_B7A9_697D_509F;
     pub const GRAVITY: u64 = 0x469B_4D71_49A5_CD26;
+    pub const OPEN_DOOR: u64 = 0x5B98_DBED_AAF3_1C6D;
+    pub const SHUT_DOOR: u64 = 0xE02F_15F6_95C3_DB46;
+    pub const SHUT_DOORS: u64 = 0xA4EE_0DA5_5B00_329B;
+    pub const DOOR_IS_OPEN: u64 = 0xC385_6EF8_851E_6EEB;
+    pub const UPRIGHT: u64 = 0xAE9F_3C41_A9C6_7419;
+    pub const IN_SEAT: u64 = 0x8F49_AC99_44BF_22DD;
+    pub const GAME_TIMER: u64 = 0x582C_0998_B098_1713;
+    pub const IN_WATER: u64 = 0x53BB_98DC_221A_3EDA;
+    pub const DYNAMIC: u64 = 0x0993_1CBB_0403_BB8C;
+    pub const COLLISION: u64 = 0xF6BA_C473_0990_7DF6;
+    pub const CREATE_CAR: u64 = 0xE964_9529_58DE_F7B3;
+    pub const RAGDOLL: u64 = 0xA7E3_A4AA_B81B_1688;
+    pub const IN_MELEE: u64 = 0xE152_AEA6_B1DF_64D3;
+    pub const MELEE_TARGET: u64 = 0xED68_02C6_E75C_1611;
+    pub const HURT_BY: u64 = 0xEEBC_5379_8491_8413;
+    pub const FORGET_HURT: u64 = 0xB231_02F0_44E6_5382;
+    pub const INVENTORY_OF: u64 = 0x5C09_919C_EC2D_CB5D;
+    pub const STORY_WHO: u64 = 0xE14D_40F7_F7B2_B95D;
+    pub const ITEM_FIND: u64 = 0xE7A3_7576_7792_02C1;
+    pub const ITEM_RECORD: u64 = 0x3B54_6F76_68FF_1710;
+    pub const ITEM_CHILD: u64 = 0xD4C7_C4BB_3265_B7A0;
+    pub const ITEM_EQUIP: u64 = 0x7AD8_9F2F_8CBC_EE1D;
+    pub const TANK_SAFE: [u64; 2] = [0x5DFF_E3EB_A86A_0418, 0xE64F_B500_48F6_7954];
     /// Pedestres, pedestres parados, carros, carros soltos, carros estacionados: por quadro.
     pub const DENSITY: [u64; 5] = [
         0x20E1_0293_D13A_DD21,
@@ -179,6 +208,56 @@ pub mod id {
         0x6F1E_15F3_E06E_2BBB,
         0xC729_E2B5_0120_5689,
     ];
+
+    // Bagunça, direção e desafios.
+    pub const WAKE: u64 = 0x0F1D_F8CF_8EFC_EE52;
+    pub const STOP_NOW: u64 = 0x834C_DF67_555C_B075;
+    pub const PASS_THROUGH: u64 = 0x7DDC_3C72_1FC8_40F9;
+    pub const SCRIPT_FIRE: u64 = 0xFBAF_C777_947C_9E81;
+    pub const BURNING: u64 = 0x31DA_83C1_E428_3C8E;
+    pub const PUT_OUT: u64 = 0x3BF3_E167_7C6F_8AE2;
+    pub const FISTS: u64 = 0x12D1_91DE_F700_EF66;
+    pub const WANTED: u64 = 0xF674_0262_543A_CD06;
+    pub const NITRO_ON: u64 = 0x6A3A_984C_13B3_B0E7;
+    pub const FX_READY: u64 = 0x6EC7_0A29_9A44_8D0D;
+    pub const FX_LOAD: u64 = 0x43F2_B170_0D4D_CAC4;
+    pub const FX_USE: u64 = 0x3DCB_22ED_5EF2_4F80;
+    /// Efeito contínuo num ponto. Sem nome na tabela do jogo; o Kerosene conferiu no jogo.
+    pub const FX_AT: u64 = 0x98DF_1D7A_C33C_D18C;
+    pub const FX_MOVE: u64 = 0x36B0_17C4_2C5B_56A0;
+    pub const FX_STOP: u64 = 0xF774_ECC4_DD68_F0C5;
+    pub const FX_REMOVE: u64 = 0x8636_76D6_BA6A_670A;
+    pub const CAM_ROT: u64 = 0xF528_78E6_9C20_597E;
+    pub const FOCUS_AT: u64 = 0x99BA_BF1D_DA09_1077;
+    pub const FOCUS_CLEAR: u64 = 0x1B6C_1041_7933_5083;
+    pub const HUD_ON: u64 = 0xE517_4438_7071_BD00;
+    pub const CREATE_OBJECT: u64 = 0xB5D9_3148_0F97_5EE7;
+    pub const MODEL_VALID: u64 = 0xF848_F103_C6D3_7271;
+    pub const DELETE_ANY: u64 = 0x42E6_5B68_B32C_7387;
+    pub const LOAD_COLLISION: u64 = 0x12B7_F8D1_6461_1CE5;
+    pub const WANDER: u64 = 0xD8B0_95E4_4463_1F88;
+    pub const STAND: u64 = 0x126C_E6A6_6E64_1EC1;
+    pub const CLOCK_RATE: u64 = 0x9AFE_13AD_1B34_72ED;
+    pub const SET_CLOCK_RATE: u64 = 0xB725_3097_FB11_24C7;
+    pub const HOLD_WEATHER: u64 = 0x247E_EB50_28B5_3208;
+    pub const FAR_LIGHTS: u64 = 0x953D_8116_32D7_B1D0;
+    pub const SEA: u64 = 0x077E_C096_03F2_1411;
+    pub const NEXT_WEATHER: u64 = 0x09D5_557C_AEFD_E2C9;
+
+    // Quem está com a câmera e com o jogador: só leem.
+    pub const GAME_CAM: u64 = 0xB7CB_1BED_799F_158E;
+    pub const FADED_OUT: u64 = 0x20D0_07B8_0AB8_D37F;
+    pub const FADING_OUT: u64 = 0x1847_72FF_FD0C_6410;
+    /// Sem nome na tabela do jogo; o villain-wear, do PengVIn, usa como "cena tocando".
+    pub const CUTSCENE: u64 = 0x5729_0336_25ED_A6F2;
+    pub const FREE_AIM: u64 = 0xB41E_3162_6C90_6982;
+    pub const ARRESTED: u64 = 0x9C3A_7C8B_37E7_C516;
+    /// Transparência, de 0 a 255. O voo do Kerosene e a vitrine do VISE usam no jogo.
+    pub const ALPHA: u64 = 0xE261_8458_F208_96D4;
+    /// Ponto, ponteiro do nó, ponteiro do ângulo, 1, 3.0 e falso: como o Kerosene chama no jogo.
+    pub const NEAR_ROAD: u64 = 0x34DB_CCAB_DC30_02B3;
+    /// Dirigir até um ponto, pela rua.
+    pub const DRIVE_THERE: u64 = 0x9A62_8858_1D5D_55D0;
 }
 
 /// O que o motor usa do jogo; nos testes, um jogo de mentira.
@@ -191,6 +270,10 @@ pub trait Api {
     fn tls_block(&self) -> u64;
     /// Chama uma função interna do jogo pelo deslocamento na imagem.
     fn call_internal(&self, offset: u64, args: &[u64]) -> bool;
+    /// Como `call_internal`, com a resposta da função; `None` se ela falhou.
+    fn internal(&self, _offset: u64, _args: &[u64]) -> Option<u64> {
+        None
+    }
     fn spawn_vehicle(&self, payload: &str) -> bool;
     fn image_base(&self) -> u64;
     /// Põe (ou tira, se negativo) dinheiro na carteira: quanto tinha e quanto ficou.
@@ -206,6 +289,22 @@ pub trait Api {
     fn ask_frame(&self, seq: u32, share: f32);
     fn take_frame(&self, seq: u32) -> Option<crate::estudio::Frame>;
     fn log(&self, text: &str);
+    /// Tira o espalhar e o recuo da arma, e devolve o que estiver desligado. Falso se não dá.
+    fn steady(&self, _weapon: u32, _spread: bool, _recoil: bool) -> bool {
+        false
+    }
+    /// Quem oferece lugar para uma peça de arma neste encaixe, e quantas cabem em cada um.
+    fn part_homes(&self, _part: u32, _slot: u32) -> Vec<(Entity, i64)> {
+        Vec::new()
+    }
+    /// Pede ao jogo para guardar uma peça no encaixe do dono; ela aparece um pouco depois.
+    fn book_part(&self, _inventory: u32, _part: u32, _slot: u32, _owner: Entity) -> bool {
+        false
+    }
+    /// Uma busca interna do jogo pelo deslocamento na imagem: só lê e devolve um endereço, ou zero.
+    fn lookup(&self, _offset: u64, _args: &[u64]) -> u64 {
+        0
+    }
 }
 
 pub fn f(v: f32) -> u64 {
@@ -268,7 +367,15 @@ impl Game<'_> {
 
     /// Chama com a entidade na frente dos outros argumentos.
     pub fn on(&self, hash: u64, e: Entity, rest: &[u64]) -> bool {
-        self.run(hash, &[&e[..], rest].concat())
+        // Na pilha: isto roda dezenas de vezes por quadro.
+        let mut all = [0u64; 16];
+        let n = 2 + rest.len();
+        if n > all.len() {
+            return self.run(hash, &[&e[..], rest].concat());
+        }
+        all[..2].copy_from_slice(&e);
+        all[2..n].copy_from_slice(rest);
+        self.run(hash, &all[..n])
     }
 
     pub fn is(&self, hash: u64, e: Entity) -> bool {
@@ -376,11 +483,8 @@ impl Game<'_> {
         let mut found: Vec<(Entity, [f32; 3], f32)> = Vec::new();
         for (native, extra) in [(id::NEARBY_PEDS, true), (id::NEARBY_CARS, false)] {
             let mut out = Out::new();
-            let mut args = vec![me[0], me[1], out.ptr()];
-            if extra {
-                args.push(u64::from(u32::MAX));
-            }
-            if !self.run(native, &args) {
+            let args = [me[0], me[1], out.ptr(), u64::from(u32::MAX)];
+            if !self.run(native, if extra { &args } else { &args[..3] }) {
                 continue;
             }
             for e in self.managed_list(out.0[0]) {
